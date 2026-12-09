@@ -1,0 +1,157 @@
+{
+  "channel": "web",
+  "created": 1790785436.076173,
+  "field_keys": [
+    "q",
+    "travel",
+    "canadian_citizen",
+    "uspr",
+    "purpose_of_travel",
+    "travel_document",
+    "lb-filter",
+    "nonimmigrant_visa",
+    "travel_document_israel",
+    "travel_document_romania",
+    "travel_document_taiwan",
+    "citizenship_uae",
+    "transit",
+    "transit_length",
+    "family",
+    "study",
+    "work",
+    "study-vi-march2024",
+    "work-vi-march2024",
+    "details"
+  ],
+  "fills": 1,
+  "fingerprint": "f1_fe6dea9b88ec998e7bccc275",
+  "geometry": [],
+  "mappings": {
+    "canadian_citizen": {
+      "fact_key": "form.no_i_m_not_a_canadian_citizen_or_permanent_resident_of_canada",
+      "hits": 1,
+      "label": "No, I’m not a Canadian citizen or permanent resident of Canada",
+      "updated": 1790785436.1011899
+    },
+    "citizenship_uae": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785436.1333172
+    },
+    "details": {
+      "fact_key": "event.description",
+      "hits": 1,
+      "label": "Please provide more details",
+      "updated": 1790785436.161532
+    },
+    "family": {
+      "fact_key": "form.yes_and_i_plan_to_visit_for_6_months_or_less",
+      "hits": 1,
+      "label": "Yes, and I plan to visit for 6 months or less",
+      "updated": 1790785436.143442
+    },
+    "lb-filter": {
+      "fact_key": "form.filter",
+      "hits": 1,
+      "label": "Filter",
+      "updated": 1790785436.1156821
+    },
+    "nonimmigrant_visa": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785436.1192589
+    },
+    "purpose_of_travel": {
+      "fact_key": "form.visit_as_a_tourist",
+      "hits": 1,
+      "label": "Visit as a tourist",
+      "updated": 1790785436.108442
+    },
+    "q": {
+      "fact_key": "form.search_ircc",
+      "hits": 1,
+      "label": "Search IRCC",
+      "updated": 1790785436.089088
+    },
+    "study": {
+      "fact_key": "form.i_m_applying_for_my_first_study_permit",
+      "hits": 1,
+      "label": "I’m applying for my first study permit",
+      "updated": 1790785436.146882
+    },
+    "study-vi-march2024": {
+      "fact_key": "form.my_study_permit_was_approved_before_march_1_2024",
+      "hits": 1,
+      "label": "My study permit was approved before March 1, 2024",
+      "updated": 1790785436.154047
+    },
+    "transit": {
+      "fact_key": "form.by_air_between_2_international_flights_at_canadian_airports",
+      "hits": 1,
+      "label": "By air, between 2 international flights at Canadian airports",
+      "updated": 1790785436.1368861
+    },
+    "transit_length": {
+      "fact_key": "form.yes_and_i_m_transiting_only_i_will_not_visit_canada",
+      "hits": 1,
+      "label": "Yes, and I’m transiting only (I will not visit Canada)",
+      "updated": 1790785436.139982
+    },
+    "travel": {
+      "fact_key": "form.by_air_arriving_at_a_canadian_airport",
+      "hits": 1,
+      "label": "By air, arriving at a Canadian airport",
+      "updated": 1790785436.0974588
+    },
+    "travel_document": {
+      "fact_key": "form.passport",
+      "hits": 1,
+      "label": "Passport",
+      "updated": 1790785436.112054
+    },
+    "travel_document_israel": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785436.1227179
+    },
+    "travel_document_romania": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785436.126197
+    },
+    "travel_document_taiwan": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785436.129919
+    },
+    "uspr": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785436.104737
+    },
+    "work": {
+      "fact_key": "form.i_m_applying_for_my_first_work_permit",
+      "hits": 1,
+      "label": "I’m applying for my first work permit",
+      "updated": 1790785436.1503282
+    },
+    "work-vi-march2024": {
+      "fact_key": "form.my_work_permit_was_approved_before_march_1_2024",
+      "hits": 1,
+      "label": "My work permit was approved before March 1, 2024",
+      "updated": 1790785436.1578372
+    }
+  },
+  "name": "Check if you need a visa or eTA to travel to Canada - Canada.ca",
+  "schema": 1,
+  "sources": [
+    "https://ircc.canada.ca/english/visit/visas.asp"
+  ],
+  "updated": 1790785436.1615329
+}

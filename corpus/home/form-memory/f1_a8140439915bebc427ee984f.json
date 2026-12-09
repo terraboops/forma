@@ -1,0 +1,325 @@
+{
+  "channel": "web",
+  "created": 1790785451.681893,
+  "field_keys": [
+    "q39_iHave[]",
+    "q75_yourSupervisors[first]",
+    "q75_yourSupervisors[last]",
+    "q85_yourName[first]",
+    "q85_yourName[last]",
+    "q44_departmentName",
+    "q45_departmentOrg",
+    "q46_projectName",
+    "q56_anticipatedProject[month]",
+    "q56_anticipatedProject[day]",
+    "q56_anticipatedProject[year]",
+    "lite_mode_56",
+    "q47_totalAmount",
+    "q50_classificationcheck[]",
+    "q50_classificationcheck[]#14",
+    "q50_classificationcheck[]#15",
+    "q50_classificationcheck[other]",
+    "q50_classificationcheck[other]#17",
+    "q51_alignmentcheck[]",
+    "q51_alignmentcheck[]#19",
+    "q51_alignmentcheck[]#20",
+    "q21_7Purpose21",
+    "q53_describeYour",
+    "q55_isYour[]",
+    "q55_isYour[]#24",
+    "q81_whatIs",
+    "q80_howMany",
+    "q54_ifYou",
+    "q57_dateFunding[month]",
+    "q57_dateFunding[day]",
+    "q57_dateFunding[year]",
+    "lite_mode_57",
+    "q59_howWould[]",
+    "q59_howWould[]#33",
+    "q41_vendorcompany",
+    "q62_pointOf",
+    "q63_email63",
+    "q64_phoneNumber64",
+    "file",
+    "q70_accounting[first]",
+    "q70_accounting[last]",
+    "q72_cfo[first]",
+    "q72_cfo[last]",
+    "q74_fpampampa[first]",
+    "q74_fpampampa[last]",
+    "q68_slt[first]",
+    "q68_slt[last]",
+    "q69_foundation69[first]",
+    "q69_foundation69[last]",
+    "q11_grant",
+    "q32_fund",
+    "q10_payee",
+    "q33_amount",
+    "q12_check",
+    "q34_notes",
+    "website"
+  ],
+  "fills": 1,
+  "fingerprint": "f1_a8140439915bebc427ee984f",
+  "geometry": [],
+  "mappings": {
+    "lite_mode_56": {
+      "fact_key": "form.anticipated_project_start_date_date",
+      "hits": 1,
+      "label": "ANTICIPATED PROJECT START DATE* Date",
+      "updated": 1790785451.71255
+    },
+    "lite_mode_57": {
+      "fact_key": "form.date_funding_or_supplies_needed_by_date",
+      "hits": 1,
+      "label": "DATE FUNDING OR SUPPLIES NEEDED BY* Date",
+      "updated": 1790785451.76642
+    },
+    "q10_payee": {
+      "fact_key": "form.payee",
+      "hits": 1,
+      "label": "Payee",
+      "updated": 1790785451.825706
+    },
+    "q11_grant": {
+      "fact_key": "form.grant",
+      "hits": 1,
+      "label": "Grant #",
+      "updated": 1790785451.817004
+    },
+    "q12_check": {
+      "fact_key": "form.check",
+      "hits": 1,
+      "label": "Check #",
+      "updated": 1790785451.834901
+    },
+    "q21_7Purpose21": {
+      "fact_key": "form.describe_the_project_you_are_seeking_support_for_and_how_it_aligns_with_smmc_s_mission_and_priorities",
+      "hits": 1,
+      "label": "Describe the project you are seeking support for and how it aligns with SMMC’s mission and priorities.*",
+      "updated": 1790785451.7480261
+    },
+    "q32_fund": {
+      "fact_key": "form.fund",
+      "hits": 1,
+      "label": "Fund",
+      "updated": 1790785451.8209448
+    },
+    "q33_amount": {
+      "fact_key": "form.amount",
+      "hits": 1,
+      "label": "Amount",
+      "updated": 1790785451.829793
+    },
+    "q34_notes": {
+      "fact_key": "form.notes",
+      "hits": 1,
+      "label": "Notes",
+      "updated": 1790785451.839481
+    },
+    "q39_iHave[]": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785451.6859891
+    },
+    "q44_departmentName": {
+      "fact_key": "form.department_name",
+      "hits": 1,
+      "label": "DEPARTMENT NAME*",
+      "updated": 1790785451.70259
+    },
+    "q45_departmentOrg": {
+      "fact_key": "form.department_org",
+      "hits": 1,
+      "label": "DEPARTMENT ORG #*",
+      "updated": 1790785451.705906
+    },
+    "q46_projectName": {
+      "fact_key": "form.project_name",
+      "hits": 1,
+      "label": "PROJECT NAME*",
+      "updated": 1790785451.709242
+    },
+    "q47_totalAmount": {
+      "fact_key": "form.total_amount_of_grant_requested_please_allot_for_all_associated_fees_e.g._service_charge_tax_shipping_etc",
+      "hits": 1,
+      "label": "TOTAL AMOUNT OF GRANT REQUESTED* Please allot for all associated fees (e.g., service charge, tax, shipping, etc.)",
+      "updated": 1790785451.716095
+    },
+    "q50_classificationcheck[]": {
+      "fact_key": "form.patient_care",
+      "hits": 1,
+      "label": "Patient care",
+      "updated": 1790785451.71946
+    },
+    "q50_classificationcheck[]#14": {
+      "fact_key": "form.medical_equipment",
+      "hits": 1,
+      "label": "Medical equipment",
+      "updated": 1790785451.7227561
+    },
+    "q50_classificationcheck[]#15": {
+      "fact_key": "form.staff_well-being_engagement",
+      "hits": 1,
+      "label": "Staff well-being/engagement",
+      "updated": 1790785451.726191
+    },
+    "q50_classificationcheck[other]": {
+      "fact_key": "form.other",
+      "hits": 1,
+      "label": "Other",
+      "updated": 1790785451.7296581
+    },
+    "q50_classificationcheck[other]#17": {
+      "fact_key": "form.please_type_another_option_here",
+      "hits": 1,
+      "label": "Please type another option here",
+      "updated": 1790785451.73337
+    },
+    "q51_alignmentcheck[]": {
+      "fact_key": "form.mission",
+      "hits": 1,
+      "label": "Mission",
+      "updated": 1790785451.737303
+    },
+    "q51_alignmentcheck[]#19": {
+      "fact_key": "form.strategic",
+      "hits": 1,
+      "label": "Strategic",
+      "updated": 1790785451.7410471
+    },
+    "q51_alignmentcheck[]#20": {
+      "fact_key": "form.operational",
+      "hits": 1,
+      "label": "Operational",
+      "updated": 1790785451.7445362
+    },
+    "q53_describeYour": {
+      "fact_key": "form.describe_your_project_s_impact_including_the_beneficiaries_and_estimated_number_of_patients_or_staff_affected._how_will_you_measure_its_success",
+      "hits": 1,
+      "label": "Describe your project's impact, including the beneficiaries and estimated number of patients or staff affected. How will you measure its success?*",
+      "updated": 1790785451.751629
+    },
+    "q54_ifYou": {
+      "fact_key": "form.if_you_would_like_the_foundation_to_purchase_the_supplies_needed_e.g._amazon_provide_full_details_below_with_direct_links_quantity_color_and_specific_options_needed._your_total_must_include_all",
+      "hits": 1,
+      "label": "If you would like the Foundation to purchase the supplies needed (e.g., Amazon), provide full details below with direct links, quantity, color, and specific options needed. Your total must include all",
+      "updated": 1790785451.7626638
+    },
+    "q55_isYour[]": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785451.755319
+    },
+    "q55_isYour[]#24": {
+      "fact_key": "form.no",
+      "hits": 1,
+      "label": "No",
+      "updated": 1790785451.758965
+    },
+    "q59_howWould[]": {
+      "fact_key": "form.i_will_handle_payment_and_submit_a_reimbursement_request_with_receipts_to_the_foundation_via_the_provided_link",
+      "hits": 1,
+      "label": "I will handle payment and submit a reimbursement request with receipts to the Foundation via the provided link.",
+      "updated": 1790785451.7702742
+    },
+    "q59_howWould[]#33": {
+      "fact_key": "form.i_would_like_the_foundation_to_pay_the_vendor_directly._i_will_include_the_vendor_s_information_below._we_will_let_you_know_if_we_require_a_copy_of_their_current_w-9",
+      "hits": 1,
+      "label": "I would like the Foundation to pay the vendor directly. I will include the vendor's information below. **We will let you know if we require a copy of their current W-9.",
+      "updated": 1790785451.774034
+    },
+    "q68_slt[first]": {
+      "fact_key": "form.approved_by",
+      "hits": 1,
+      "label": "Approved By",
+      "updated": 1790785451.800937
+    },
+    "q68_slt[last]": {
+      "fact_key": "form.date",
+      "hits": 1,
+      "label": "Date",
+      "updated": 1790785451.8046908
+    },
+    "q69_foundation69[first]": {
+      "fact_key": "form.approved_by",
+      "hits": 1,
+      "label": "Approved By",
+      "updated": 1790785451.8092191
+    },
+    "q69_foundation69[last]": {
+      "fact_key": "form.date",
+      "hits": 1,
+      "label": "Date",
+      "updated": 1790785451.813021
+    },
+    "q70_accounting[first]": {
+      "fact_key": "form.approved_by",
+      "hits": 1,
+      "label": "Approved By",
+      "updated": 1790785451.777816
+    },
+    "q70_accounting[last]": {
+      "fact_key": "form.date",
+      "hits": 1,
+      "label": "Date",
+      "updated": 1790785451.781512
+    },
+    "q72_cfo[first]": {
+      "fact_key": "form.approved_by",
+      "hits": 1,
+      "label": "Approved By",
+      "updated": 1790785451.785218
+    },
+    "q72_cfo[last]": {
+      "fact_key": "form.date",
+      "hits": 1,
+      "label": "Date",
+      "updated": 1790785451.7889202
+    },
+    "q74_fpampampa[first]": {
+      "fact_key": "form.approved_by",
+      "hits": 1,
+      "label": "Approved By",
+      "updated": 1790785451.792614
+    },
+    "q74_fpampampa[last]": {
+      "fact_key": "form.date",
+      "hits": 1,
+      "label": "Date",
+      "updated": 1790785451.796316
+    },
+    "q75_yourSupervisors[first]": {
+      "fact_key": "person.first_name",
+      "hits": 1,
+      "label": "First Name",
+      "updated": 1790785451.689434
+    },
+    "q75_yourSupervisors[last]": {
+      "fact_key": "person.last_name",
+      "hits": 1,
+      "label": "Last Name",
+      "updated": 1790785451.692805
+    },
+    "q85_yourName[first]": {
+      "fact_key": "person.first_name",
+      "hits": 1,
+      "label": "First Name",
+      "updated": 1790785451.696012
+    },
+    "q85_yourName[last]": {
+      "fact_key": "person.last_name",
+      "hits": 1,
+      "label": "Last Name",
+      "updated": 1790785451.699253
+    }
+  },
+  "name": "GRANT REQUEST FORM",
+  "schema": 1,
+  "sources": [
+    "https://form.jotform.com/232286710601045"
+  ],
+  "updated": 1790785451.839482
+}

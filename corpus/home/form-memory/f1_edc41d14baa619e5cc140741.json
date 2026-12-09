@@ -1,0 +1,199 @@
+{
+  "channel": "web",
+  "created": 1790785334.437761,
+  "field_keys": [
+    "q",
+    "topic_retirement",
+    "topic_jobless",
+    "topic_disability",
+    "topic_health",
+    "topic_job",
+    "topic_school",
+    "topic_housing",
+    "topic_family",
+    "topic_business",
+    "topic_marriage",
+    "topic_separation",
+    "topic_death",
+    "audience_seniors",
+    "audience_disability",
+    "audience_youth",
+    "audience_students",
+    "audience_parents",
+    "audience_caregivers",
+    "audience_indigenous",
+    "audience_military",
+    "audience_newcomer",
+    "audience_canadians",
+    "audience_victims",
+    "location",
+    "details"
+  ],
+  "fills": 1,
+  "fingerprint": "f1_edc41d14baa619e5cc140741",
+  "geometry": [],
+  "mappings": {
+    "audience_canadians": {
+      "fact_key": "form.canadians_living_abroad",
+      "hits": 1,
+      "label": "Canadians living abroad",
+      "updated": 1790785334.5799592
+    },
+    "audience_caregivers": {
+      "fact_key": "form.caregivers",
+      "hits": 1,
+      "label": "Caregivers",
+      "updated": 1790785334.5467
+    },
+    "audience_disability": {
+      "fact_key": "form.people_with_disabilities",
+      "hits": 1,
+      "label": "People with disabilities",
+      "updated": 1790785334.51509
+    },
+    "audience_indigenous": {
+      "fact_key": "form.indigenous_peoples",
+      "hits": 1,
+      "label": "Indigenous Peoples",
+      "updated": 1790785334.558825
+    },
+    "audience_military": {
+      "fact_key": "form.military_veterans",
+      "hits": 1,
+      "label": "Military/Veterans",
+      "updated": 1790785334.568188
+    },
+    "audience_newcomer": {
+      "fact_key": "form.newcomer_to_canada",
+      "hits": 1,
+      "label": "Newcomer to Canada",
+      "updated": 1790785334.5757701
+    },
+    "audience_parents": {
+      "fact_key": "form.parents_legal_guardians",
+      "hits": 1,
+      "label": "Parents/Legal guardians",
+      "updated": 1790785334.537876
+    },
+    "audience_seniors": {
+      "fact_key": "form.seniors_and_retirees_60",
+      "hits": 1,
+      "label": "Seniors and retirees (60+)",
+      "updated": 1790785334.5117178
+    },
+    "audience_students": {
+      "fact_key": "form.students",
+      "hits": 1,
+      "label": "Students",
+      "updated": 1790785334.534257
+    },
+    "audience_victims": {
+      "fact_key": "form.victims_of_crime",
+      "hits": 1,
+      "label": "Victims of crime",
+      "updated": 1790785334.586719
+    },
+    "audience_youth": {
+      "fact_key": "form.youth",
+      "hits": 1,
+      "label": "Youth",
+      "updated": 1790785334.526942
+    },
+    "details": {
+      "fact_key": "event.description",
+      "hits": 1,
+      "label": "Please provide more details",
+      "updated": 1790785334.597146
+    },
+    "location": {
+      "fact_key": "form.select_your_province_or_territory",
+      "hits": 1,
+      "label": "Select your province or territory",
+      "updated": 1790785334.592449
+    },
+    "q": {
+      "fact_key": "form.search_canada.ca",
+      "hits": 1,
+      "label": "Search Canada.ca",
+      "updated": 1790785334.442627
+    },
+    "topic_business": {
+      "fact_key": "form.starting_or_owning_a_business",
+      "hits": 1,
+      "label": "Starting or owning a business",
+      "updated": 1790785334.4939368
+    },
+    "topic_death": {
+      "fact_key": "form.what_to_do_when_someone_dies",
+      "hits": 1,
+      "label": "What to do when someone dies",
+      "updated": 1790785334.5077288
+    },
+    "topic_disability": {
+      "fact_key": "form.disability",
+      "hits": 1,
+      "label": "Disability",
+      "updated": 1790785334.454876
+    },
+    "topic_family": {
+      "fact_key": "form.starting_a_family_raising_children",
+      "hits": 1,
+      "label": "Starting a family/Raising children",
+      "updated": 1790785334.489103
+    },
+    "topic_health": {
+      "fact_key": "form.health_mental_wellness_dental",
+      "hits": 1,
+      "label": "Health/Mental wellness/Dental",
+      "updated": 1790785334.45876
+    },
+    "topic_housing": {
+      "fact_key": "form.renting_buying_owning_a_home",
+      "hits": 1,
+      "label": "Renting/Buying/Owning a home",
+      "updated": 1790785334.47876
+    },
+    "topic_job": {
+      "fact_key": "form.jobs_volunteering_training",
+      "hits": 1,
+      "label": "Jobs/Volunteering/Training",
+      "updated": 1790785334.4697092
+    },
+    "topic_jobless": {
+      "fact_key": "form.job_loss_unable_to_work",
+      "hits": 1,
+      "label": "Job loss/Unable to work",
+      "updated": 1790785334.450751
+    },
+    "topic_marriage": {
+      "fact_key": "form.marriage_common-law",
+      "hits": 1,
+      "label": "Marriage/Common-law",
+      "updated": 1790785334.4972422
+    },
+    "topic_retirement": {
+      "fact_key": "form.retirement",
+      "hits": 1,
+      "label": "Retirement",
+      "updated": 1790785334.4469938
+    },
+    "topic_school": {
+      "fact_key": "form.going_to_school",
+      "hits": 1,
+      "label": "Going to school",
+      "updated": 1790785334.47545
+    },
+    "topic_separation": {
+      "fact_key": "form.divorce_or_separation",
+      "hits": 1,
+      "label": "Divorce or separation",
+      "updated": 1790785334.504241
+    }
+  },
+  "name": "Benefits Finder | Find benefits and financial help - Canada.ca",
+  "schema": 1,
+  "sources": [
+    "https://www.canada.ca/en/services/benefits/finder.html"
+  ],
+  "updated": 1790785334.597148
+}

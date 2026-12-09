@@ -1,0 +1,446 @@
+{
+  "channel": "pdf",
+  "fingerprint": "f1_bac1cf78571bcb9f1a795463",
+  "harvest": {
+    "counts": {
+      "conflict": 0,
+      "new": 47,
+      "same": 0
+    },
+    "empty_fields": 0,
+    "form": {
+      "channel": "pdf",
+      "fingerprint": "f1_bac1cf78571bcb9f1a795463",
+      "source": "corpus/out/bc-es-due-diligence-filled.pdf",
+      "title": "Due Diligence Search Request"
+    },
+    "learned": [
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.contact_person_s_first_name",
+        "field_key": "Contact persons first name",
+        "label": "Contact person’s first name:",
+        "status": "new",
+        "value": "Avery"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.contact_person_s_last_name",
+        "field_key": "Contact persons last name",
+        "label": "Contact person’s last name:",
+        "status": "new",
+        "value": "Lindqvist"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.law_firm_or_business_requesting_the_search_if_applicable",
+        "field_key": "Law firm or business requesting the search if applicable",
+        "label": "Law firm or business requesting the search (if applicable):",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "person.email",
+        "field_key": "Email address",
+        "label": "Email address:",
+        "status": "new",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "person.phone",
+        "field_key": "Telephone number",
+        "label": "Telephone number:",
+        "status": "new",
+        "value": "250-352-4417"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.street",
+        "field_key": "Street address",
+        "label": "Street address",
+        "status": "new",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.apartment_suite_unit_floor_etc",
+        "field_key": "Apartment suite unit floor etc",
+        "label": "Apartment, suite, unit, floor etc.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.city",
+        "field_key": "City",
+        "label": "City",
+        "status": "new",
+        "value": "Nelson"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.province",
+        "field_key": "ProvinceTerritoryState",
+        "label": "Province/Territory/State",
+        "status": "new",
+        "value": "BC"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.country",
+        "field_key": "Country",
+        "label": "Country",
+        "status": "new",
+        "value": "Canada"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.postal_code",
+        "field_key": "Postal Code",
+        "label": "Postal Code",
+        "status": "new",
+        "value": "V1L 4K5"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "org.legal_name",
+        "field_key": "Legal Name",
+        "label": "Legal Name",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.operating_name_for_reference_only",
+        "field_key": "Operating Name for reference only",
+        "label": "Operating Name (for reference only)",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.search1",
+        "field_key": "Search1",
+        "label": "Search1",
+        "status": "new",
+        "value": "Corporation"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.street",
+        "field_key": "Street address_2",
+        "label": "Street address",
+        "status": "new",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.apartment_suite_unit_floor_etc",
+        "field_key": "Apartment suite unit floor etc_2",
+        "label": "Apartment, suite, unit, floor etc.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.city",
+        "field_key": "City_2",
+        "label": "City",
+        "status": "new",
+        "value": "Nelson"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.province",
+        "field_key": "ProvinceTerritoryState_2",
+        "label": "Province/Territory/State",
+        "status": "new",
+        "value": "BC"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.country",
+        "field_key": "Country_2",
+        "label": "Country",
+        "status": "new",
+        "value": "Canada"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.postal_code",
+        "field_key": "Postal Code_2",
+        "label": "Postal Code",
+        "status": "new",
+        "value": "V1L 4K5"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "org.legal_name",
+        "field_key": "Legal Name_2",
+        "label": "Legal Name",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.operating_name_for_reference_only",
+        "field_key": "Operating Name for reference only_2",
+        "label": "Operating Name (for reference only)",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.search2",
+        "field_key": "Search2",
+        "label": "Search2",
+        "status": "new",
+        "value": "Corporation"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.street",
+        "field_key": "Street address_3",
+        "label": "Street address",
+        "status": "new",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.apartment_suite_unit_floor_etc",
+        "field_key": "Apartment suite unit floor etc_3",
+        "label": "Apartment, suite, unit, floor etc.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.city",
+        "field_key": "City_3",
+        "label": "City",
+        "status": "new",
+        "value": "Nelson"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.province",
+        "field_key": "ProvinceTerritoryState_3",
+        "label": "Province/Territory/State",
+        "status": "new",
+        "value": "BC"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.country",
+        "field_key": "Country_3",
+        "label": "Country",
+        "status": "new",
+        "value": "Canada"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.postal_code",
+        "field_key": "Postal Code_3",
+        "label": "Postal Code",
+        "status": "new",
+        "value": "V1L 4K5"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "org.legal_name",
+        "field_key": "Legal Name_3",
+        "label": "Legal Name",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.operating_name_for_reference_only",
+        "field_key": "Operating Name for reference only_3",
+        "label": "Operating Name (for reference only)",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.search3",
+        "field_key": "Search3",
+        "label": "Search3",
+        "status": "new",
+        "value": "Corporation"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.street",
+        "field_key": "Street address_4",
+        "label": "Street address",
+        "status": "new",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.apartment_suite_unit_floor_etc",
+        "field_key": "Apartment suite unit floor etc_4",
+        "label": "Apartment, suite, unit, floor etc.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.city",
+        "field_key": "City_4",
+        "label": "City",
+        "status": "new",
+        "value": "Nelson"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.province",
+        "field_key": "ProvinceTerritoryState_4",
+        "label": "Province/Territory/State",
+        "status": "new",
+        "value": "BC"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.country",
+        "field_key": "Country_4",
+        "label": "Country",
+        "status": "new",
+        "value": "Canada"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.postal_code",
+        "field_key": "Postal Code_4",
+        "label": "Postal Code",
+        "status": "new",
+        "value": "V1L 4K5"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "org.legal_name",
+        "field_key": "Legal Name_4",
+        "label": "Legal Name",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.operating_name_for_reference_only",
+        "field_key": "Operating Name for reference only_4",
+        "label": "Operating Name (for reference only)",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.search4",
+        "field_key": "Search4",
+        "label": "Search4",
+        "status": "new",
+        "value": "Corporation"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.street",
+        "field_key": "Street address_5",
+        "label": "Street address",
+        "status": "new",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.apartment_suite_unit_floor_etc",
+        "field_key": "Apartment suite unit floor etc_5",
+        "label": "Apartment, suite, unit, floor etc.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.city",
+        "field_key": "City_5",
+        "label": "City",
+        "status": "new",
+        "value": "Nelson"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.province",
+        "field_key": "ProvinceTerritoryState_5",
+        "label": "Province/Territory/State",
+        "status": "new",
+        "value": "BC"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.country",
+        "field_key": "Country_5",
+        "label": "Country",
+        "status": "new",
+        "value": "Canada"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.postal_code",
+        "field_key": "Postal Code_5",
+        "label": "Postal Code",
+        "status": "new",
+        "value": "V1L 4K5"
+      }
+    ],
+    "rejected": [],
+    "reviewed": true
+  },
+  "source": "corpus/out/bc-es-due-diligence-filled.pdf"
+}

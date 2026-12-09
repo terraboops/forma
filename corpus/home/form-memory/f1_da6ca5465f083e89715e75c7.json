@@ -1,0 +1,379 @@
+{
+  "channel": "web",
+  "created": 1790785543.633284,
+  "field_keys": [
+    "q44_monthyearGrant44",
+    "q41_area",
+    "q8_applicantsocietyName",
+    "q46_projectTitle",
+    "q17_contactName[first]",
+    "q17_contactName[last]",
+    "q10_websiteif",
+    "q11_phoneNumber11[full]",
+    "q43_email",
+    "q18_projectStart[year]",
+    "q18_projectStart[month]",
+    "q18_projectStart[day]",
+    "lite_mode_18",
+    "q19_projectEnd[year]",
+    "q19_projectEnd[month]",
+    "q19_projectEnd[day]",
+    "lite_mode_19",
+    "q24_pleaseDiscuss",
+    "q26_revenue[0][]",
+    "q26_revenue[0][]#19",
+    "q26_revenue[1][]",
+    "q26_revenue[1][]#21",
+    "q26_revenue[2][]",
+    "q26_revenue[2][]#23",
+    "q26_revenue[3][]",
+    "q26_revenue[3][]#25",
+    "q26_revenue[4][]",
+    "q26_revenue[4][]#27",
+    "q29_expenditures[0][]",
+    "q29_expenditures[0][]#29",
+    "q29_expenditures[0][]#30",
+    "q29_expenditures[1][]",
+    "q29_expenditures[1][]#32",
+    "q29_expenditures[1][]#33",
+    "q29_expenditures[2][]",
+    "q29_expenditures[2][]#35",
+    "q29_expenditures[2][]#36",
+    "q29_expenditures[3][]",
+    "q29_expenditures[3][]#38",
+    "q29_expenditures[3][]#39",
+    "q29_expenditures[4][]",
+    "q29_expenditures[4][]#41",
+    "q29_expenditures[4][]#42",
+    "q29_expenditures[5][]",
+    "q29_expenditures[5][]#44",
+    "q29_expenditures[5][]#45",
+    "q29_expenditures[6][]",
+    "q29_expenditures[6][]#47",
+    "q29_expenditures[6][]#48",
+    "q29_expenditures[7][]",
+    "q29_expenditures[7][]#50",
+    "q29_expenditures[7][]#51",
+    "file",
+    "file#53",
+    "q39_iAcknowledge[]",
+    "q37_date37[year]",
+    "q37_date37[month]",
+    "q37_date37[day]",
+    "lite_mode_37",
+    "q40_fullName[first]",
+    "q40_fullName[last]",
+    "website"
+  ],
+  "fills": 1,
+  "fingerprint": "f1_da6ca5465f083e89715e75c7",
+  "geometry": [],
+  "mappings": {
+    "lite_mode_18": {
+      "fact_key": "form.project_start_date_date",
+      "hits": 1,
+      "label": "Project Start Date:* Date",
+      "updated": 1790785543.7069252
+    },
+    "lite_mode_19": {
+      "fact_key": "form.project_end_date_date",
+      "hits": 1,
+      "label": "Project End Date:* Date",
+      "updated": 1790785543.714279
+    },
+    "lite_mode_37": {
+      "fact_key": "form.date_date",
+      "hits": 1,
+      "label": "Date: Date",
+      "updated": 1790785544.002613
+    },
+    "q10_websiteif": {
+      "fact_key": "form.website_if_applicable",
+      "hits": 1,
+      "label": "Website (if applicable):",
+      "updated": 1790785543.6852539
+    },
+    "q11_phoneNumber11[full]": {
+      "fact_key": "person.phone",
+      "hits": 1,
+      "label": "Phone Number:",
+      "updated": 1790785543.692628
+    },
+    "q17_contactName[first]": {
+      "fact_key": "person.first_name",
+      "hits": 1,
+      "label": "First Name",
+      "updated": 1790785543.670859
+    },
+    "q17_contactName[last]": {
+      "fact_key": "person.last_name",
+      "hits": 1,
+      "label": "Last Name",
+      "updated": 1790785543.67812
+    },
+    "q24_pleaseDiscuss": {
+      "fact_key": "form.please_discuss_the_level_of_success_this_project_attained_with_respect_to_the_goal_or_goal_set_out_in_your_original_project_application",
+      "hits": 1,
+      "label": "Please discuss the level of success this project attained with respect to the goal or goal set out in your original project application?*",
+      "updated": 1790785543.7214668
+    },
+    "q26_revenue[0][]": {
+      "fact_key": "form.community_development_grant_funds_amount",
+      "hits": 1,
+      "label": "Community Development Grant Funds Amount",
+      "updated": 1790785543.7286599
+    },
+    "q26_revenue[0][]#19": {
+      "fact_key": "form.community_development_grant_funds_comments",
+      "hits": 1,
+      "label": "Community Development Grant Funds Comments",
+      "updated": 1790785543.735939
+    },
+    "q26_revenue[1][]": {
+      "fact_key": "form.other_grants_amount",
+      "hits": 1,
+      "label": "Other Grants Amount",
+      "updated": 1790785543.743218
+    },
+    "q26_revenue[1][]#21": {
+      "fact_key": "form.other_grants_comments",
+      "hits": 1,
+      "label": "Other Grants Comments",
+      "updated": 1790785543.750767
+    },
+    "q26_revenue[2][]": {
+      "fact_key": "form.other_amount",
+      "hits": 1,
+      "label": "Other Amount",
+      "updated": 1790785543.758375
+    },
+    "q26_revenue[2][]#23": {
+      "fact_key": "form.other_comments",
+      "hits": 1,
+      "label": "Other Comments",
+      "updated": 1790785543.7659771
+    },
+    "q26_revenue[3][]": {
+      "fact_key": "form.other_amount",
+      "hits": 1,
+      "label": "Other Amount",
+      "updated": 1790785543.778035
+    },
+    "q26_revenue[3][]#25": {
+      "fact_key": "form.other_comments",
+      "hits": 1,
+      "label": "Other Comments",
+      "updated": 1790785543.7854102
+    },
+    "q26_revenue[4][]": {
+      "fact_key": "form.total_revenue_amount",
+      "hits": 1,
+      "label": "TOTAL REVENUE: Amount",
+      "updated": 1790785543.792894
+    },
+    "q26_revenue[4][]#27": {
+      "fact_key": "form.total_revenue_comments",
+      "hits": 1,
+      "label": "TOTAL REVENUE: Comments",
+      "updated": 1790785543.8002172
+    },
+    "q29_expenditures[0][]": {
+      "fact_key": "form.expense_expense_description",
+      "hits": 1,
+      "label": "Expense Expense Description",
+      "updated": 1790785543.807521
+    },
+    "q29_expenditures[0][]#29": {
+      "fact_key": "form.expense_amount",
+      "hits": 1,
+      "label": "Expense Amount",
+      "updated": 1790785543.814904
+    },
+    "q29_expenditures[0][]#30": {
+      "fact_key": "form.expense_comments",
+      "hits": 1,
+      "label": "Expense Comments",
+      "updated": 1790785543.822755
+    },
+    "q29_expenditures[1][]": {
+      "fact_key": "form.expense_expense_description",
+      "hits": 1,
+      "label": "Expense Expense Description",
+      "updated": 1790785543.83038
+    },
+    "q29_expenditures[1][]#32": {
+      "fact_key": "form.expense_amount",
+      "hits": 1,
+      "label": "Expense Amount",
+      "updated": 1790785543.8377469
+    },
+    "q29_expenditures[1][]#33": {
+      "fact_key": "form.expense_comments",
+      "hits": 1,
+      "label": "Expense Comments",
+      "updated": 1790785543.845403
+    },
+    "q29_expenditures[2][]": {
+      "fact_key": "form.expense_expense_description",
+      "hits": 1,
+      "label": "Expense Expense Description",
+      "updated": 1790785543.852864
+    },
+    "q29_expenditures[2][]#35": {
+      "fact_key": "form.expense_amount",
+      "hits": 1,
+      "label": "Expense Amount",
+      "updated": 1790785543.8603451
+    },
+    "q29_expenditures[2][]#36": {
+      "fact_key": "form.expense_comments",
+      "hits": 1,
+      "label": "Expense Comments",
+      "updated": 1790785543.873136
+    },
+    "q29_expenditures[3][]": {
+      "fact_key": "form.expense_expense_description",
+      "hits": 1,
+      "label": "Expense Expense Description",
+      "updated": 1790785543.880542
+    },
+    "q29_expenditures[3][]#38": {
+      "fact_key": "form.expense_amount",
+      "hits": 1,
+      "label": "Expense Amount",
+      "updated": 1790785543.888015
+    },
+    "q29_expenditures[3][]#39": {
+      "fact_key": "form.expense_comments",
+      "hits": 1,
+      "label": "Expense Comments",
+      "updated": 1790785543.8956091
+    },
+    "q29_expenditures[4][]": {
+      "fact_key": "form.expense_expense_description",
+      "hits": 1,
+      "label": "Expense Expense Description",
+      "updated": 1790785543.9031832
+    },
+    "q29_expenditures[4][]#41": {
+      "fact_key": "form.expense_amount",
+      "hits": 1,
+      "label": "Expense Amount",
+      "updated": 1790785543.910836
+    },
+    "q29_expenditures[4][]#42": {
+      "fact_key": "form.expense_comments",
+      "hits": 1,
+      "label": "Expense Comments",
+      "updated": 1790785543.9184499
+    },
+    "q29_expenditures[5][]": {
+      "fact_key": "form.expense_expense_description",
+      "hits": 1,
+      "label": "Expense Expense Description",
+      "updated": 1790785543.925934
+    },
+    "q29_expenditures[5][]#44": {
+      "fact_key": "form.expense_amount",
+      "hits": 1,
+      "label": "Expense Amount",
+      "updated": 1790785543.93353
+    },
+    "q29_expenditures[5][]#45": {
+      "fact_key": "form.expense_comments",
+      "hits": 1,
+      "label": "Expense Comments",
+      "updated": 1790785543.941327
+    },
+    "q29_expenditures[6][]": {
+      "fact_key": "form.expense_expense_description",
+      "hits": 1,
+      "label": "Expense Expense Description",
+      "updated": 1790785543.9489431
+    },
+    "q29_expenditures[6][]#47": {
+      "fact_key": "form.expense_amount",
+      "hits": 1,
+      "label": "Expense Amount",
+      "updated": 1790785543.9567301
+    },
+    "q29_expenditures[6][]#48": {
+      "fact_key": "form.expense_comments",
+      "hits": 1,
+      "label": "Expense Comments",
+      "updated": 1790785543.9643142
+    },
+    "q29_expenditures[7][]": {
+      "fact_key": "form.total_expenditures_expense_description",
+      "hits": 1,
+      "label": "TOTAL EXPENDITURES: Expense Description",
+      "updated": 1790785543.97207
+    },
+    "q29_expenditures[7][]#50": {
+      "fact_key": "form.total_expenditures_amount",
+      "hits": 1,
+      "label": "TOTAL EXPENDITURES: Amount",
+      "updated": 1790785543.979646
+    },
+    "q29_expenditures[7][]#51": {
+      "fact_key": "form.total_expenditures_comments",
+      "hits": 1,
+      "label": "TOTAL EXPENDITURES: Comments",
+      "updated": 1790785543.987343
+    },
+    "q39_iAcknowledge[]": {
+      "fact_key": "form.i_have_read_understood_the_above_and_consent_to_the_information_herein_provided",
+      "hits": 1,
+      "label": "I have read, understood the above and consent to the information herein provided.",
+      "updated": 1790785543.994975
+    },
+    "q40_fullName[first]": {
+      "fact_key": "person.first_name",
+      "hits": 1,
+      "label": "First Name",
+      "updated": 1790785544.010445
+    },
+    "q40_fullName[last]": {
+      "fact_key": "person.last_name",
+      "hits": 1,
+      "label": "Last Name",
+      "updated": 1790785544.018223
+    },
+    "q41_area": {
+      "fact_key": "form.area",
+      "hits": 1,
+      "label": "Area*",
+      "updated": 1790785543.648588
+    },
+    "q43_email": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "Email* example@example.com",
+      "updated": 1790785543.699717
+    },
+    "q44_monthyearGrant44": {
+      "fact_key": "form.month_year_grant_received",
+      "hits": 1,
+      "label": "Month/Year Grant Received*",
+      "updated": 1790785543.6414359
+    },
+    "q46_projectTitle": {
+      "fact_key": "form.project_title",
+      "hits": 1,
+      "label": "Project title*",
+      "updated": 1790785543.663191
+    },
+    "q8_applicantsocietyName": {
+      "fact_key": "form.applicant_society_name_if_applicable",
+      "hits": 1,
+      "label": "Applicant/Society Name (if applicable):*",
+      "updated": 1790785543.65592
+    }
+  },
+  "name": "Community Development Grant - Financial Report",
+  "schema": 1,
+  "sources": [
+    "https://rdck.jotform.com/211086574870864"
+  ],
+  "updated": 1790785544.018223
+}

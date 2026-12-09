@@ -1,0 +1,192 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_95f1ec8054c73b9bb7ba449b",
+  "source": "corpus/mutation/t1235-e-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/t1235-e-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/t1235-e-scan-150.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "etal",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "tateuletadetilet_tbu",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p1_slot",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_2",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_3",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_4",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_5",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_6",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_7",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_8",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_9",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_10",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_11",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_12",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_13",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_14",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_15",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_16",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_17",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_18",
+        "read_back": false,
+        "value": false
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 20,
+      "fingerprint": "g1_95f1ec8054c73b9bb7ba449b",
+      "source": "corpus/mutation/t1235-e-scan-150.pdf",
+      "title": "t1235-e-scan-150"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {
+      "etal": {
+        "changed": true,
+        "changed_pixels": 6026,
+        "key": "etal",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "‘Kooténay |Riversidg Aris Society %",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.001,
+        "overprinted": false,
+        "rect": [
+          116.7,
+          753.9,
+          274.5,
+          769.9
+        ],
+        "similarity": 1.0
+      },
+      "tateuletadetilet_tbu": {
+        "changed": true,
+        "changed_pixels": 6069,
+        "key": "tateuletadetilet_tbu",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Afts Societye |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.002,
+        "overprinted": false,
+        "rect": [
+          281.3,
+          753.9,
+          439.1,
+          769.9
+        ],
+        "similarity": 1.0
+      }
+    },
+    "skipped": [],
+    "sources": {
+      "etal": "interview",
+      "p1_slot": "interview",
+      "p1_slot_10": "interview",
+      "p1_slot_11": "interview",
+      "p1_slot_12": "interview",
+      "p1_slot_13": "interview",
+      "p1_slot_14": "interview",
+      "p1_slot_15": "interview",
+      "p1_slot_16": "interview",
+      "p1_slot_17": "interview",
+      "p1_slot_18": "interview",
+      "p1_slot_2": "interview",
+      "p1_slot_3": "interview",
+      "p1_slot_4": "interview",
+      "p1_slot_5": "interview",
+      "p1_slot_6": "interview",
+      "p1_slot_7": "interview",
+      "p1_slot_8": "interview",
+      "p1_slot_9": "interview",
+      "tateuletadetilet_tbu": "interview"
+    },
+    "submitted": true,
+    "warnings": []
+  }
+}

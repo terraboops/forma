@@ -1,0 +1,194 @@
+{
+  "channel": "pdf",
+  "fingerprint": "f1_96d38750a7514ad0b0c6dcce",
+  "harvest": {
+    "counts": {
+      "conflict": 0,
+      "new": 15,
+      "same": 4
+    },
+    "empty_fields": 12,
+    "form": {
+      "channel": "pdf",
+      "fingerprint": "f1_96d38750a7514ad0b0c6dcce",
+      "source": "corpus/out/gst44-fill-filled.pdf",
+      "title": "GST/HST Election Concerning the Acquisition of a Business or Part of a Business"
+    },
+    "learned": [
+      {
+        "accepted": true,
+        "existing_value": "S0071882",
+        "fact_key": "form.clear_data",
+        "field_key": "form1[0].#pageSet[0].MP1[0].ClearData_EN[0]",
+        "label": "Clear Data",
+        "status": "same",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_a._identification._recipient._name",
+        "field_key": "form1[0].P1[0].PartA[0].PartA_Name[0].Name[0]",
+        "label": "Part A. Identification. Recipient. Name.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_a._identification._recipient._trading_name_if_different_from_name",
+        "field_key": "form1[0].P1[0].PartA[0].PartATradingName[0].Name[0]",
+        "label": "Part A. Identification. Recipient. Trading name if different from name.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_a._identification._recipient._type_of_business",
+        "field_key": "form1[0].P1[0].PartA[0].PartABusinessType[0].Name[0]",
+        "label": "Part A. Identification. Recipient. Type of business.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_b._identification._supplier._name",
+        "field_key": "form1[0].P1[0].PartB[0].PartB_Name[0].Name[0]",
+        "label": "Part B. Identification. Supplier. Name.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_b._identification._supplier._trading_name_if_different_from_name",
+        "field_key": "form1[0].P1[0].PartB[0].PartBTradingName[0].Name[0]",
+        "label": "Part B. Identification. Supplier. Trading name if different from name.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_b._identification._supplier._type_of_business",
+        "field_key": "form1[0].P1[0].PartB[0].PartBBusinessType[0].Name[0]",
+        "label": "Part B. Identification. Supplier. Type of business.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": "S0071882",
+        "fact_key": "form.clear_data",
+        "field_key": "form1[0].#pageSet[0].MP1[1].ClearData_EN[0]",
+        "label": "Clear Data",
+        "status": "same",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_c._election._description_of_property_acquired._if_you_need_more_space_attach_a_separate_sheet_of_paper",
+        "field_key": "form1[0].P2[0].PartC[0].PartC_DescriptionGRP[0].PartG_OtherDesc[0]",
+        "label": "Part C. Election. Description of property acquired. If you need more space, attach a separate sheet of paper.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_d._certification._recipient._name",
+        "field_key": "form1[0].P2[0].PartD[0].Name[0]",
+        "label": "Part D. Certification. Recipient. Name.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_d._certification._recipient._title",
+        "field_key": "form1[0].P2[0].PartD[0].Title[0]",
+        "label": "Part D. Certification. Recipient. Title.",
+        "status": "new",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_d._certification._recipient._telephone_number._10_digits",
+        "field_key": "form1[0].P2[0].PartD[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]",
+        "label": "Part D. Certification. Recipient. Telephone number. 10 digits.",
+        "status": "new",
+        "value": "250-352-4417"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_d._certification._recipient._extension._maximum_8_digits",
+        "field_key": "form1[0].P2[0].PartD[0].Phone_Ext[0].Ext[0]",
+        "label": "Part D. Certification. Recipient. Extension. Maximum 8 digits.",
+        "status": "new",
+        "value": "250-352-4417"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_e._certification._supplier._name",
+        "field_key": "form1[0].P2[0].PartE[0].Name[0]",
+        "label": "Part E. Certification. Supplier. Name.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_e._certification._supplier._title",
+        "field_key": "form1[0].P2[0].PartE[0].Title[0]",
+        "label": "Part E. Certification. Supplier. Title.",
+        "status": "new",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_e._certification._supplier._telephone_number._10_digits",
+        "field_key": "form1[0].P2[0].PartE[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]",
+        "label": "Part E. Certification. Supplier. Telephone number. 10 digits.",
+        "status": "new",
+        "value": "250-352-4417"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.part_e._certification._supplier._extension._maximum_8_digits",
+        "field_key": "form1[0].P2[0].PartE[0].Phone_Ext[0].Ext[0]",
+        "label": "Part E. Certification. Supplier. Extension. Maximum 8 digits.",
+        "status": "new",
+        "value": "250-352-4417"
+      },
+      {
+        "accepted": true,
+        "existing_value": "S0071882",
+        "fact_key": "form.clear_data",
+        "field_key": "form1[0].#pageSet[0].MP1[2].ClearData_EN[0]",
+        "label": "Clear Data",
+        "status": "same",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": "S0071882",
+        "fact_key": "form.clear_data",
+        "field_key": "form1[0].#pageSet[0].MP1[3].ClearData_EN[0]",
+        "label": "Clear Data",
+        "status": "same",
+        "value": "S0071882"
+      }
+    ],
+    "rejected": [],
+    "reviewed": true
+  },
+  "source": "corpus/out/gst44-fill-filled.pdf"
+}

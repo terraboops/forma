@@ -1,0 +1,14 @@
+{
+  "forms": {
+    "f1_d6b359b413a2669a3e9adcc4": {
+      "channel": "pdf",
+      "fills": 0,
+      "name": "Application for Talent Agency Licence",
+      "sources": [
+        "corpus/out/bc-es-talent-agency-filled.pdf"
+      ],
+      "updated": 1790573931.346209
+    }
+  },
+  "schema": 1
+}

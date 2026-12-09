@@ -1,0 +1,84 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_30478fc23b30d3cda4b49bcb",
+  "source": "corpus/mutation/bc-name-request-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/bc-name-request-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/bc-name-request-scan-150.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "other_information_services_on_provided_how_to_by",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "the_corporate_registry_s_website_for_information",
+        "read_back": "h",
+        "value": "h"
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 2,
+      "fingerprint": "g1_30478fc23b30d3cda4b49bcb",
+      "source": "corpus/mutation/bc-name-request-scan-150.pdf",
+      "title": "bc-name-request-scan-150"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {
+      "other_information_services_on_provided_how_to_by": {
+        "changed": true,
+        "changed_pixels": 1318,
+        "key": "other_information_services_on_provided_how_to_by",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "iKRAS~",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          386.0,
+          414.6,
+          428.2,
+          430.6
+        ],
+        "similarity": 1.0
+      },
+      "the_corporate_registry_s_website_for_information": {
+        "changed": true,
+        "changed_pixels": 252,
+        "key": "the_corporate_registry_s_website_for_information",
+        "legible": true,
+        "ocr_ink_only": "h",
+        "ocr_raw": "ho",
+        "ocr_text": "h",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          352.4,
+          404.5,
+          373.0,
+          420.5
+        ],
+        "similarity": 1.0
+      }
+    },
+    "skipped": [],
+    "sources": {
+      "other_information_services_on_provided_how_to_by": "interview",
+      "the_corporate_registry_s_website_for_information": "interview"
+    },
+    "submitted": true,
+    "warnings": []
+  }
+}

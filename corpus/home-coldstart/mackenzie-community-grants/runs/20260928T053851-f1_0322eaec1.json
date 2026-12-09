@@ -1,0 +1,959 @@
+{
+  "channel": "pdf",
+  "fingerprint": "f1_0322eaec1e3302e97190cff0",
+  "source": "corpus/pdf/mackenzie-community-grants.pdf",
+  "summary": {
+    "commit": {
+      "flattened": false,
+      "output": "corpus/out/coldstart/mackenzie-community-grants-coldstart.pdf",
+      "source": "corpus/pdf/mackenzie-community-grants.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "CONTACT INFORMATION 1",
+        "read_back": "Avery Lindqvist",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "key": "CONTACT INFORMATION 2",
+        "read_back": "Avery Lindqvist",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "key": "1",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "3",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "1_2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "2_2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Text1",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "How long has the organization operated in the community",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Pres",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Vice Pres",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Secretary",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Treasurer",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "undefined",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Text8.0",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Text8.1",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Text8.2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Text8.3",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Text8.4.0",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Text9.0",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Text9.1",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Text9.2.0",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Text9.2.1",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Text9.2.2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Text10.0",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Text10.1",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "undefined_2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "undefined_3",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Text13",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "DescriptionRow1",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1.0",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "SECURED FUNDSRow1",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Secured Amount 1",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "DescriptionRow2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1.1",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "SECURED FUNDSRow2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Secured Amount 2",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "DescriptionRow3",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1.2",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "SECURED FUNDSRow3",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Secured Amount 3",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "DescriptionRow4",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1.3",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "SECURED FUNDSRow4",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Secured Amount 4",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "DescriptionRow5",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1.4",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "SECURED FUNDSRow5",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Secured Amount 5",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "DescriptionRow6",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1.5",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Secured TOTAL",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "DescriptionRow7",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1.6",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "DescriptionRow8",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1.7",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "ANTICIPATED FUNDSRow1",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row9",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "DescriptionRow9",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1.8",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "ANTICIPATED FUNDSRow2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row10",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "DescriptionRow10",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1.9",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "ANTICIPATED FUNDSRow3",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row11",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "DescriptionRow11",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1.10",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "ANTICIPATED FUNDSRow4",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row12",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "DescriptionRow12",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1.11",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "ANTICIPATED FUNDSRow5",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row13",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "DescriptionRow13",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1.12",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Anticipated TOTAL",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "DescriptionRow14",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1.13",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Amount TOTAL FUNDING",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Amount TOTAL EXPENDITURES",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Date",
+        "read_back": "2026-09-26",
+        "value": "2026-09-26"
+      }
+    ],
+    "form": {
+      "channel": "pdf",
+      "fields": 97,
+      "fingerprint": "f1_0322eaec1e3302e97190cff0",
+      "source": "corpus/pdf/mackenzie-community-grants.pdf",
+      "title": "mackenzie-community-grants"
+    },
+    "needs_signature": [
+      "Applicant Signature"
+    ],
+    "ok": true,
+    "recognition_score": 1.0,
+    "recognized": true,
+    "render_evidence": {
+      "1": {
+        "ok": true,
+        "page_shows": "___________________________________________________________________________ Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "1_2": {
+        "ok": true,
+        "page_shows": "___________________________________________________________________________ Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "2": {
+        "ok": true,
+        "page_shows": "___________________________________________________________________________ ___________________________________________________________________________ Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "2_2": {
+        "ok": true,
+        "page_shows": "___________________________________________________________________________ ___________________________________________________________________________ Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "3": {
+        "ok": true,
+        "page_shows": "___________________________________________________________________________ ___________________________________________________________________________ Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "ANTICIPATED FUNDSRow1": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "ANTICIPATED FUNDSRow2": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "ANTICIPATED FUNDSRow3": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "ANTICIPATED FUNDSRow4": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "ANTICIPATED FUNDSRow5": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Amount Row1.0": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row1.1": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row1.10": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row1.11": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row1.12": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row1.13": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row1.2": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row1.3": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row1.4": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row1.5": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row1.6": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row1.7": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row1.8": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row1.9": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row10": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row11": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row12": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row13": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row9": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount TOTAL EXPENDITURES": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount TOTAL FUNDING": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Anticipated TOTAL": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "CONTACT INFORMATION 1": {
+        "ok": true,
+        "page_shows": "CONTACT INFORMATION ___________________________________________________________________________ Avery Lindqvist",
+        "wrote": "Avery Lindqvist"
+      },
+      "CONTACT INFORMATION 2": {
+        "ok": true,
+        "page_shows": "___________________________________________________________________________ Avery Lindqvist",
+        "wrote": "Avery Lindqvist"
+      },
+      "Date": {
+        "ok": true,
+        "page_shows": "___________________________________________ 2026-09-26 2026-09-26",
+        "wrote": "2026-09-26"
+      },
+      "DescriptionRow1": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "DescriptionRow10": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "DescriptionRow11": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "DescriptionRow12": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "DescriptionRow13": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "DescriptionRow14": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "DescriptionRow2": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "DescriptionRow3": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "DescriptionRow4": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "DescriptionRow5": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "DescriptionRow6": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "DescriptionRow7": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "DescriptionRow8": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "DescriptionRow9": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "How long has the organization operated in the community": {
+        "ok": true,
+        "page_shows": "_____________________________________________ Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Pres": {
+        "ok": true,
+        "page_shows": "Name: Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "SECURED FUNDSRow1": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "SECURED FUNDSRow2": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "SECURED FUNDSRow3": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "SECURED FUNDSRow4": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "SECURED FUNDSRow5": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Secretary": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Secured Amount 1": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Secured Amount 2": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Secured Amount 3": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Secured Amount 4": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Secured Amount 5": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Secured TOTAL": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Text1": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Text10.0": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Text10.1": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Text13": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Text8.0": {
+        "ok": true,
+        "page_shows": "If your organization charges user fees/memberships/admission, attach your current fee structure: Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Text8.1": {
+        "ok": true,
+        "page_shows": "What are your organization's specific goals and objectives for this year? How do they differ from Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Text8.2": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Text8.3": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Text8.4.0": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Text9.0": {
+        "ok": true,
+        "page_shows": "Does your organization use District owned facilities? If so, which ones? Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Text9.1": {
+        "ok": true,
+        "page_shows": "Does your organization use District owned facilities? If so, which ones? How will you indicate that the District is contributing to your organization? Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Text9.2.0": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Text9.2.1": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Text9.2.2": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Treasurer": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Vice Pres": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "undefined": {
+        "ok": true,
+        "page_shows": "Grant Amount Requested ___________________________ Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "undefined_2": {
+        "ok": true,
+        "page_shows": "______________________________________________________________________ Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "undefined_3": {
+        "ok": true,
+        "page_shows": "______________________________________________________________________ Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      }
+    },
+    "skipped": [
+      "Check Box2",
+      "Check Box3",
+      "Check Box4",
+      "Check Box5",
+      "Check Box6",
+      "Check Box7",
+      "Check Box12",
+      "Check Box11",
+      "Check Box14",
+      "Check Box15",
+      "Check Box16",
+      "Check Box17",
+      "Check Box18",
+      "Check Box19",
+      "Applicant Signature"
+    ],
+    "sources": {
+      "1": "fact:form.1",
+      "1_2": "fact:form.1",
+      "2": "fact:form.2",
+      "2_2": "fact:form.2",
+      "3": "fact:form.3",
+      "ANTICIPATED FUNDSRow1": "fact:form.anticipated_funds_row_1",
+      "ANTICIPATED FUNDSRow2": "fact:form.anticipated_funds_row_2",
+      "ANTICIPATED FUNDSRow3": "fact:form.anticipated_funds_row_3",
+      "ANTICIPATED FUNDSRow4": "fact:form.anticipated_funds_row_4",
+      "ANTICIPATED FUNDSRow5": "fact:form.anticipated_funds_row_5",
+      "Amount Row1.0": "fact:form.amount__row_1",
+      "Amount Row1.1": "fact:form.amount__row_1",
+      "Amount Row1.10": "fact:form.amount__row_1",
+      "Amount Row1.11": "fact:form.amount__row_1",
+      "Amount Row1.12": "fact:form.amount__row_1",
+      "Amount Row1.13": "fact:form.amount__row_1",
+      "Amount Row1.2": "fact:form.amount__row_1",
+      "Amount Row1.3": "fact:form.amount__row_1",
+      "Amount Row1.4": "fact:form.amount__row_1",
+      "Amount Row1.5": "fact:form.amount__row_1",
+      "Amount Row1.6": "fact:form.amount__row_1",
+      "Amount Row1.7": "fact:form.amount__row_1",
+      "Amount Row1.8": "fact:form.amount__row_1",
+      "Amount Row1.9": "fact:form.amount__row_1",
+      "Amount Row10": "fact:form.amount__row_10",
+      "Amount Row11": "fact:form.amount__row_11",
+      "Amount Row12": "fact:form.amount__row_12",
+      "Amount Row13": "fact:form.amount__row_13",
+      "Amount Row9": "fact:form.amount__row_9",
+      "Amount TOTAL EXPENDITURES": "fact:form.amount__total_expenditures",
+      "Amount TOTAL FUNDING": "fact:form.amount__total_funding",
+      "Anticipated TOTAL": "fact:form.amount__anticipated_funds_subtotal",
+      "CONTACT INFORMATION 1": "fact:form.contact_information_1",
+      "CONTACT INFORMATION 2": "fact:form.contact_information_2",
+      "Date": "fact:form.date",
+      "DescriptionRow1": "fact:form.description_row_1",
+      "DescriptionRow10": "fact:form.description_row_10",
+      "DescriptionRow11": "fact:form.description_row_11",
+      "DescriptionRow12": "fact:form.description_row_12",
+      "DescriptionRow13": "fact:form.description_row_13",
+      "DescriptionRow14": "fact:form.description_row_14",
+      "DescriptionRow2": "fact:form.description_row_2",
+      "DescriptionRow3": "fact:form.description_row_3",
+      "DescriptionRow4": "fact:form.description_row_4",
+      "DescriptionRow5": "fact:form.description_row_5",
+      "DescriptionRow6": "fact:form.description_row_6",
+      "DescriptionRow7": "fact:form.description_row_7",
+      "DescriptionRow8": "fact:form.description_row_8",
+      "DescriptionRow9": "fact:form.description_row_9",
+      "How long has the organization operated in the community": "fact:form.how_long_has_the_organization_operated_in_the_community",
+      "Pres": "fact:form.pres",
+      "SECURED FUNDSRow1": "fact:form.secured_funds_row_1",
+      "SECURED FUNDSRow2": "fact:form.secured_funds_row_2",
+      "SECURED FUNDSRow3": "fact:form.secured_funds_row_3",
+      "SECURED FUNDSRow4": "fact:form.secured_funds_row_4",
+      "SECURED FUNDSRow5": "fact:form.secured_funds_row_5",
+      "Secretary": "fact:form.secretary",
+      "Secured Amount 1": "fact:form.amount__row_2",
+      "Secured Amount 2": "fact:form.amount__row_3",
+      "Secured Amount 3": "fact:form.amount__row_4",
+      "Secured Amount 4": "fact:form.amount__row_5",
+      "Secured Amount 5": "fact:form.amount__row_6",
+      "Secured TOTAL": "fact:form.amount__secured_funds_subtotal",
+      "Text1": "fact:form.text1",
+      "Text10.0": "fact:form.text10.0",
+      "Text10.1": "fact:form.text10.1",
+      "Text13": "fact:form.text13",
+      "Text8.0": "fact:form.text8.0",
+      "Text8.1": "fact:form.text8.1",
+      "Text8.2": "fact:form.text8.2",
+      "Text8.3": "fact:form.text8.3",
+      "Text8.4.0": "fact:form.text8.4.0",
+      "Text9.0": "fact:form.text9.0",
+      "Text9.1": "fact:form.text9.1",
+      "Text9.2.0": "fact:form.text9.2.0",
+      "Text9.2.1": "fact:form.text9.2.1",
+      "Text9.2.2": "fact:form.text9.2.2",
+      "Treasurer": "fact:form.treasurer",
+      "Vice Pres": "fact:form.vice_pres",
+      "undefined": "fact:form.undefined",
+      "undefined_2": "fact:form.undefined",
+      "undefined_3": "fact:form.undefined"
+    },
+    "submitted": true,
+    "warnings": [
+      {
+        "key": "undefined",
+        "warning": "shrank text to 8.3pt to fit a 123pt box (width estimated: SegoeUI cannot be measured here)"
+      }
+    ]
+  }
+}

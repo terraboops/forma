@@ -1,0 +1,1796 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_51a198eb5d373ade99fd2602",
+  "source": "corpus/mutation/golden-redi-projects-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/golden-redi-projects-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/golden-redi-projects-scan-150.pdf",
+      "submitted": true,
+      "withdrawn": [
+        "eee_i",
+        "p1_slot_7",
+        "p1_slot_9",
+        "we_i"
+      ]
+    },
+    "failed": [
+      {
+        "error": "verify mismatch: wrote 'KRAS', form reads '(printed over existing text on the form)'",
+        "key": "eee_i"
+      },
+      {
+        "error": "verify mismatch: wrote 'KRAS', form reads '(printed over existing text on the form)'",
+        "key": "p1_slot_7"
+      },
+      {
+        "error": "verify mismatch: wrote 'KRAS', form reads '(printed over existing text on the form)'",
+        "key": "p1_slot_9"
+      },
+      {
+        "error": "verify mismatch: wrote 'KRAS', form reads '(printed over existing text on the form)'",
+        "key": "we_i"
+      }
+    ],
+    "filled": [
+      {
+        "key": "golden",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "65_790_00",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "7",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "16_900_00",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "association",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "la",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "wok",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "vth_quality_educapon_506_4",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "3ed_good_health_ang_weebeing_sog_2",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "1",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "y",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "vth_quality_educapon_506_4_2",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "13",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "communes_s00_11",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "5_ate_ee_3nd_good_heath",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "ba",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "1_2",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "j",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "2_roots",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "jaton",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "ov",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "roop",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "golden_2",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_2",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "oth_clmrute_action_06_1_14",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "wr_sy",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_3",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_4",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "ay_bs",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_5",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "snowmobile_club",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "p1_slot_6",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "golden_3",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "ate_ee",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "at_i",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "ay",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "1th_quality_education_506_41_and_production_1_0g",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "5",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "ma",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "yet_god_hestth_an_wellbeing_0_3",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "p1_slot_8",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "ov_2",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "5_2",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "soa",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "rn",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "why",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "golden_district",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_10",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "506_8",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "here_needs",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "44_700_00_strue_liteon",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "p1_slot_11",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_12",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "community_communication_pall",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "0_wikdsight",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "od",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "22_000_00_22_000_00",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "food",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "cwb",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "7_2",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "jertay_and_equipment_14_600_00",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "senior_freezer_replacing",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "600_00_9_000_00",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "tr",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "light_rodeo_ready",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 70,
+      "fingerprint": "g1_51a198eb5d373ade99fd2602",
+      "source": "corpus/mutation/golden-redi-projects-scan-150.pdf",
+      "title": "golden-redi-projects-scan-150"
+    },
+    "needs_signature": [],
+    "ok": false,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {
+      "0_wikdsight": {
+        "changed": true,
+        "changed_pixels": 1344,
+        "key": "0_wikdsight",
+        "legible": true,
+        "ocr_ink_only": "KRAS |",
+        "ocr_raw": "KRAS |",
+        "ocr_text": "KRAS |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          0.0,
+          1144.6,
+          41.6,
+          1160.6
+        ],
+        "similarity": 1.0
+      },
+      "1": {
+        "changed": true,
+        "changed_pixels": 1232,
+        "key": "1",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "S—_ Fr ate",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          760.2,
+          734.0,
+          802.4,
+          750.0
+        ],
+        "similarity": 1.0
+      },
+      "13": {
+        "changed": true,
+        "changed_pixels": 1337,
+        "key": "13",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "‘KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          544.6,
+          951.2,
+          586.8,
+          967.2
+        ],
+        "similarity": 1.0
+      },
+      "16_900_00": {
+        "changed": true,
+        "changed_pixels": 1034,
+        "key": "16_900_00",
+        "legible": true,
+        "ocr_ink_only": "1500",
+        "ocr_raw": "1500",
+        "ocr_text": "1500",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          196.6,
+          140.6,
+          233.8,
+          156.6
+        ],
+        "similarity": 1.0
+      },
+      "1_2": {
+        "changed": true,
+        "changed_pixels": 1270,
+        "key": "1_2",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          601.8,
+          731.0,
+          644.0,
+          747.0
+        ],
+        "similarity": 1.0
+      },
+      "1th_quality_education_506_41_and_production_1_0g": {
+        "changed": true,
+        "changed_pixels": 918,
+        "key": "1th_quality_education_506_41_and_production_1_0g",
+        "legible": true,
+        "ocr_ink_only": "1500",
+        "ocr_raw": "1500",
+        "ocr_text": "1500",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          545.6,
+          889.0,
+          582.8,
+          905.0
+        ],
+        "similarity": 1.0
+      },
+      "22_000_00_22_000_00": {
+        "changed": true,
+        "changed_pixels": 1046,
+        "key": "22_000_00_22_000_00",
+        "legible": true,
+        "ocr_ink_only": "1500",
+        "ocr_raw": "1500",
+        "ocr_text": "1500",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          226.7,
+          677.0,
+          263.9,
+          693.0
+        ],
+        "similarity": 1.0
+      },
+      "2_roots": {
+        "changed": true,
+        "changed_pixels": 1323,
+        "key": "2_roots",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          11.6,
+          136.7,
+          53.8,
+          152.7
+        ],
+        "similarity": 1.0
+      },
+      "3ed_good_health_ang_weebeing_sog_2": {
+        "changed": true,
+        "changed_pixels": 1349,
+        "key": "3ed_good_health_ang_weebeing_sog_2",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          712.6,
+          482.0,
+          754.8,
+          498.0
+        ],
+        "similarity": 1.0
+      },
+      "44_700_00_strue_liteon": {
+        "changed": true,
+        "changed_pixels": 1023,
+        "key": "44_700_00_strue_liteon",
+        "legible": true,
+        "ocr_ink_only": "1500",
+        "ocr_raw": "1500\"",
+        "ocr_text": "1500",
+        "ok": true,
+        "overprint": 0.002,
+        "overprinted": false,
+        "rect": [
+          369.8,
+          309.1,
+          407.0,
+          325.1
+        ],
+        "similarity": 1.0
+      },
+      "5": {
+        "changed": true,
+        "changed_pixels": 1259,
+        "key": "5",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          647.7,
+          1048.5,
+          689.9,
+          1064.5
+        ],
+        "similarity": 1.0
+      },
+      "506_8": {
+        "changed": true,
+        "changed_pixels": 1250,
+        "key": "506_8",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          547.5,
+          782.8,
+          589.7,
+          798.8
+        ],
+        "similarity": 1.0
+      },
+      "5_2": {
+        "changed": true,
+        "changed_pixels": 1232,
+        "key": "5_2",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "7 - As",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          753.2,
+          1050.7,
+          795.4,
+          1066.7
+        ],
+        "similarity": 1.0
+      },
+      "5_ate_ee_3nd_good_heath": {
+        "changed": true,
+        "changed_pixels": 1305,
+        "key": "5_ate_ee_3nd_good_heath",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "‘KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.01,
+        "overprinted": false,
+        "rect": [
+          647.1,
+          1111.8,
+          689.3,
+          1127.8
+        ],
+        "similarity": 1.0
+      },
+      "600_00_9_000_00": {
+        "changed": true,
+        "changed_pixels": 1040,
+        "key": "600_00_9_000_00",
+        "legible": true,
+        "ocr_ink_only": "1500",
+        "ocr_raw": "1500",
+        "ocr_text": "1500",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          261.1,
+          361.2,
+          298.3,
+          377.2
+        ],
+        "similarity": 1.0
+      },
+      "65_790_00": {
+        "changed": true,
+        "changed_pixels": 1016,
+        "key": "65_790_00",
+        "legible": true,
+        "ocr_ink_only": "1500",
+        "ocr_raw": "1500",
+        "ocr_text": "1500",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          194.9,
+          305.1,
+          232.1,
+          321.1
+        ],
+        "similarity": 1.0
+      },
+      "7": {
+        "changed": true,
+        "changed_pixels": 1228,
+        "key": "7",
+        "legible": true,
+        "ocr_ink_only": "KRAS |",
+        "ocr_raw": "i —F KRAS",
+        "ocr_text": "KRAS |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          768.7,
+          313.2,
+          810.0,
+          329.2
+        ],
+        "similarity": 1.0
+      },
+      "7_2": {
+        "changed": true,
+        "changed_pixels": 1290,
+        "key": "7_2",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "\\4RAS™",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          448.1,
+          29.2,
+          490.3,
+          45.2
+        ],
+        "similarity": 1.0
+      },
+      "association": {
+        "changed": true,
+        "changed_pixels": 1355,
+        "key": "association",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "‘kRas °°",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          64.0,
+          722.1,
+          106.2,
+          738.1
+        ],
+        "similarity": 1.0
+      },
+      "at_i": {
+        "changed": true,
+        "changed_pixels": 1323,
+        "key": "at_i",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS.",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          702.9,
+          943.8,
+          745.1,
+          959.8
+        ],
+        "similarity": 1.0
+      },
+      "ate_ee": {
+        "changed": true,
+        "changed_pixels": 1538,
+        "key": "ate_ee",
+        "legible": true,
+        "ocr_ink_only": "KRAS |.",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS |.",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          615.7,
+          1105.3,
+          657.9,
+          1121.3
+        ],
+        "similarity": 1.0
+      },
+      "ay": {
+        "changed": true,
+        "changed_pixels": 1270,
+        "key": "ay",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          555.6,
+          414.6,
+          597.8,
+          430.6
+        ],
+        "similarity": 1.0
+      },
+      "ay_bs": {
+        "changed": true,
+        "changed_pixels": 1266,
+        "key": "ay_bs",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          551.2,
+          624.8,
+          593.4,
+          640.8
+        ],
+        "similarity": 1.0
+      },
+      "ba": {
+        "changed": true,
+        "changed_pixels": 1325,
+        "key": "ba",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          598.1,
+          940.5,
+          640.3,
+          956.5
+        ],
+        "similarity": 1.0
+      },
+      "communes_s00_11": {
+        "changed": true,
+        "changed_pixels": 1357,
+        "key": "communes_s00_11",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          543.8,
+          992.3,
+          586.0,
+          1008.3
+        ],
+        "similarity": 1.0
+      },
+      "community_communication_pall": {
+        "changed": true,
+        "changed_pixels": 1339,
+        "key": "community_communication_pall",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          127.3,
+          252.9,
+          169.5,
+          268.9
+        ],
+        "similarity": 1.0
+      },
+      "cwb": {
+        "changed": true,
+        "changed_pixels": 1335,
+        "key": "cwb",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          54.1,
+          298.7,
+          96.4,
+          314.7
+        ],
+        "similarity": 1.0
+      },
+      "eee_i": {
+        "changed": true,
+        "changed_pixels": 1248,
+        "key": "eee_i",
+        "legible": false,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "Krasi",
+        "ocr_text": "KRAS",
+        "ok": false,
+        "overprint": 0.121,
+        "overprinted": true,
+        "rect": [
+          765.1,
+          469.8,
+          807.3,
+          485.8
+        ],
+        "similarity": 1.0
+      },
+      "food": {
+        "changed": true,
+        "changed_pixels": 1334,
+        "key": "food",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          54.8,
+          462.4,
+          97.0,
+          478.4
+        ],
+        "similarity": 1.0
+      },
+      "golden": {
+        "changed": true,
+        "changed_pixels": 1336,
+        "key": "golden",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          3.0,
+          512.0,
+          45.2,
+          528.0
+        ],
+        "similarity": 1.0
+      },
+      "golden_2": {
+        "changed": true,
+        "changed_pixels": 1326,
+        "key": "golden_2",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "‘KRAG",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          659.3,
+          532.7,
+          701.5,
+          548.7
+        ],
+        "similarity": 1.0
+      },
+      "golden_3": {
+        "changed": true,
+        "changed_pixels": 1363,
+        "key": "golden_3",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          612.8,
+          212.4,
+          655.0,
+          228.4
+        ],
+        "similarity": 1.0
+      },
+      "golden_district": {
+        "changed": true,
+        "changed_pixels": 1773,
+        "key": "golden_district",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "Aa ae ‘KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          715.6,
+          322.5,
+          757.8,
+          338.5
+        ],
+        "similarity": 1.0
+      },
+      "here_needs": {
+        "changed": true,
+        "changed_pixels": 1364,
+        "key": "here_needs",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          110.2,
+          138.7,
+          152.4,
+          154.7
+        ],
+        "similarity": 1.0
+      },
+      "j": {
+        "changed": true,
+        "changed_pixels": 1219,
+        "key": "j",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "xi ike",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          715.1,
+          365.0,
+          757.3,
+          381.0
+        ],
+        "similarity": 1.0
+      },
+      "jaton": {
+        "changed": true,
+        "changed_pixels": 1363,
+        "key": "jaton",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          766.3,
+          428.8,
+          808.5,
+          444.8
+        ],
+        "similarity": 1.0
+      },
+      "jertay_and_equipment_14_600_00": {
+        "changed": true,
+        "changed_pixels": 1035,
+        "key": "jertay_and_equipment_14_600_00",
+        "legible": true,
+        "ocr_ink_only": "1500",
+        "ocr_raw": "1500",
+        "ocr_text": "1500",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          170.4,
+          359.3,
+          207.6,
+          375.3
+        ],
+        "similarity": 1.0
+      },
+      "la": {
+        "changed": true,
+        "changed_pixels": 1264,
+        "key": "la",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          614.2,
+          143.2,
+          656.4,
+          159.2
+        ],
+        "similarity": 1.0
+      },
+      "light_rodeo_ready": {
+        "changed": true,
+        "changed_pixels": 2345,
+        "key": "light_rodeo_ready",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society",
+        "ocr_raw": "Kootenay Riverside Arts Society",
+        "ocr_text": "Kootenay Riverside Arts Society",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          71.7,
+          517.5,
+          172.4,
+          529.5
+        ],
+        "similarity": 1.0
+      },
+      "ma": {
+        "changed": true,
+        "changed_pixels": 1275,
+        "key": "ma",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          540.0,
+          1152.1,
+          582.2,
+          1168.1
+        ],
+        "similarity": 1.0
+      },
+      "od": {
+        "changed": true,
+        "changed_pixels": 1232,
+        "key": "od",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          652.4,
+          7.9,
+          694.6,
+          23.9
+        ],
+        "similarity": 1.0
+      },
+      "oth_clmrute_action_06_1_14": {
+        "changed": true,
+        "changed_pixels": 946,
+        "key": "oth_clmrute_action_06_1_14",
+        "legible": true,
+        "ocr_ink_only": "1500",
+        "ocr_raw": "1500|",
+        "ocr_text": "1500",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          559.0,
+          252.6,
+          596.2,
+          268.6
+        ],
+        "similarity": 1.0
+      },
+      "ov": {
+        "changed": true,
+        "changed_pixels": 1267,
+        "key": "ov",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          553.7,
+          519.7,
+          595.9,
+          535.7
+        ],
+        "similarity": 1.0
+      },
+      "ov_2": {
+        "changed": true,
+        "changed_pixels": 1792,
+        "key": "ov_2",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          553.2,
+          529.8,
+          595.4,
+          545.8
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot": {
+        "changed": true,
+        "changed_pixels": 1333,
+        "key": "p1_slot",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          714.1,
+          428.0,
+          756.3,
+          444.0
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_10": {
+        "changed": true,
+        "changed_pixels": 1517,
+        "key": "p1_slot_10",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "‘KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          553.9,
+          478.3,
+          596.1,
+          494.3
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_11": {
+        "changed": true,
+        "changed_pixels": 1222,
+        "key": "p1_slot_11",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          440.3,
+          40.6,
+          482.5,
+          56.6
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_12": {
+        "changed": true,
+        "changed_pixels": 1345,
+        "key": "p1_slot_12",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          270.0,
+          517.7,
+          312.2,
+          533.7
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_2": {
+        "changed": true,
+        "changed_pixels": 1378,
+        "key": "p1_slot_2",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          665.7,
+          213.5,
+          707.9,
+          229.5
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_3": {
+        "changed": true,
+        "changed_pixels": 1283,
+        "key": "p1_slot_3",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          717.7,
+          256.0,
+          759.9,
+          272.0
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_4": {
+        "changed": true,
+        "changed_pixels": 1305,
+        "key": "p1_slot_4",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          716.2,
+          312.1,
+          758.4,
+          328.1
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_5": {
+        "changed": true,
+        "changed_pixels": 1334,
+        "key": "p1_slot_5",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          705.9,
+          798.4,
+          748.1,
+          814.4
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_6": {
+        "changed": true,
+        "changed_pixels": 1276,
+        "key": "p1_slot_6",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          612.8,
+          195.4,
+          655.0,
+          211.4
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_7": {
+        "changed": true,
+        "changed_pixels": 1272,
+        "key": "p1_slot_7",
+        "legible": false,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "IkRASLE",
+        "ocr_text": "KRAS",
+        "ok": false,
+        "overprint": 0.196,
+        "overprinted": true,
+        "rect": [
+          606.0,
+          517.9,
+          648.2,
+          533.9
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_8": {
+        "changed": true,
+        "changed_pixels": 1219,
+        "key": "p1_slot_8",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "Se are",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.008,
+        "overprinted": false,
+        "rect": [
+          608.2,
+          413.9,
+          650.4,
+          429.9
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_9": {
+        "changed": true,
+        "changed_pixels": 1226,
+        "key": "p1_slot_9",
+        "legible": false,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "",
+        "ocr_text": "KRAS",
+        "ok": false,
+        "overprint": 0.253,
+        "overprinted": true,
+        "rect": [
+          658.5,
+          520.8,
+          700.7,
+          536.8
+        ],
+        "similarity": 1.0
+      },
+      "rn": {
+        "changed": true,
+        "changed_pixels": 1246,
+        "key": "rn",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          755.4,
+          944.9,
+          797.6,
+          960.9
+        ],
+        "similarity": 1.0
+      },
+      "roop": {
+        "changed": true,
+        "changed_pixels": 1345,
+        "key": "roop",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          663.3,
+          310.6,
+          705.5,
+          326.6
+        ],
+        "similarity": 1.0
+      },
+      "senior_freezer_replacing": {
+        "changed": true,
+        "changed_pixels": 1346,
+        "key": "senior_freezer_replacing",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "yKRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          59.5,
+          188.8,
+          101.7,
+          204.8
+        ],
+        "similarity": 1.0
+      },
+      "snowmobile_club": {
+        "changed": true,
+        "changed_pixels": 2335,
+        "key": "snowmobile_club",
+        "legible": true,
+        "ocr_ink_only": "250-352-4417",
+        "ocr_raw": "250-352-4417",
+        "ocr_text": "250-352-4417",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          35.9,
+          778.8,
+          108.8,
+          794.1
+        ],
+        "similarity": 1.0
+      },
+      "soa": {
+        "changed": true,
+        "changed_pixels": 1242,
+        "key": "soa",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          559.5,
+          195.4,
+          601.7,
+          211.4
+        ],
+        "similarity": 1.0
+      },
+      "tr": {
+        "changed": true,
+        "changed_pixels": 1260,
+        "key": "tr",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          726.9,
+          41.6,
+          769.1,
+          57.6
+        ],
+        "similarity": 1.0
+      },
+      "vth_quality_educapon_506_4": {
+        "changed": true,
+        "changed_pixels": 1268,
+        "key": "vth_quality_educapon_506_4",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          660.3,
+          468.3,
+          702.5,
+          484.3
+        ],
+        "similarity": 1.0
+      },
+      "vth_quality_educapon_506_4_2": {
+        "changed": true,
+        "changed_pixels": 1232,
+        "key": "vth_quality_educapon_506_4_2",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "| Pina | |",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          554.9,
+          466.1,
+          597.1,
+          482.1
+        ],
+        "similarity": 1.0
+      },
+      "we_i": {
+        "changed": true,
+        "changed_pixels": 1232,
+        "key": "we_i",
+        "legible": false,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "",
+        "ocr_text": "KRAS",
+        "ok": false,
+        "overprint": 0.239,
+        "overprinted": true,
+        "rect": [
+          600.4,
+          783.9,
+          642.6,
+          799.9
+        ],
+        "similarity": 1.0
+      },
+      "why": {
+        "changed": true,
+        "changed_pixels": 1320,
+        "key": "why",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          700.4,
+          1060.0,
+          742.6,
+          1076.0
+        ],
+        "similarity": 1.0
+      },
+      "wok": {
+        "changed": true,
+        "changed_pixels": 1341,
+        "key": "wok",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          600.5,
+          847.3,
+          642.7,
+          863.3
+        ],
+        "similarity": 1.0
+      },
+      "wr_sy": {
+        "changed": true,
+        "changed_pixels": 1331,
+        "key": "wr_sy",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          664.5,
+          253.4,
+          706.7,
+          269.4
+        ],
+        "similarity": 1.0
+      },
+      "y": {
+        "changed": true,
+        "changed_pixels": 1375,
+        "key": "y",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          60.2,
+          137.7,
+          102.4,
+          153.7
+        ],
+        "similarity": 1.0
+      },
+      "yet_god_hestth_an_wellbeing_0_3": {
+        "changed": true,
+        "changed_pixels": 1034,
+        "key": "yet_god_hestth_an_wellbeing_0_3",
+        "legible": true,
+        "ocr_ink_only": "1500",
+        "ocr_raw": "1500—",
+        "ocr_text": "1500",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          716.7,
+          269.6,
+          753.9,
+          285.6
+        ],
+        "similarity": 1.0
+      }
+    },
+    "skipped": [],
+    "sources": {
+      "0_wikdsight": "interview",
+      "1": "interview",
+      "13": "interview",
+      "16_900_00": "interview",
+      "1_2": "interview",
+      "1th_quality_education_506_41_and_production_1_0g": "interview",
+      "22_000_00_22_000_00": "interview",
+      "2_roots": "interview",
+      "3ed_good_health_ang_weebeing_sog_2": "interview",
+      "44_700_00_strue_liteon": "interview",
+      "5": "interview",
+      "506_8": "interview",
+      "5_2": "interview",
+      "5_ate_ee_3nd_good_heath": "interview",
+      "600_00_9_000_00": "interview",
+      "65_790_00": "interview",
+      "7": "interview",
+      "7_2": "interview",
+      "association": "interview",
+      "at_i": "interview",
+      "ate_ee": "interview",
+      "ay": "interview",
+      "ay_bs": "interview",
+      "ba": "interview",
+      "communes_s00_11": "interview",
+      "community_communication_pall": "interview",
+      "cwb": "interview",
+      "eee_i": "interview",
+      "food": "interview",
+      "golden": "interview",
+      "golden_2": "interview",
+      "golden_3": "interview",
+      "golden_district": "interview",
+      "here_needs": "interview",
+      "j": "interview",
+      "jaton": "interview",
+      "jertay_and_equipment_14_600_00": "interview",
+      "la": "interview",
+      "light_rodeo_ready": "interview",
+      "ma": "interview",
+      "od": "interview",
+      "oth_clmrute_action_06_1_14": "interview",
+      "ov": "interview",
+      "ov_2": "interview",
+      "p1_slot": "interview",
+      "p1_slot_10": "interview",
+      "p1_slot_11": "interview",
+      "p1_slot_12": "interview",
+      "p1_slot_2": "interview",
+      "p1_slot_3": "interview",
+      "p1_slot_4": "interview",
+      "p1_slot_5": "interview",
+      "p1_slot_6": "interview",
+      "p1_slot_7": "interview",
+      "p1_slot_8": "interview",
+      "p1_slot_9": "interview",
+      "rn": "interview",
+      "roop": "interview",
+      "senior_freezer_replacing": "interview",
+      "snowmobile_club": "interview",
+      "soa": "interview",
+      "tr": "interview",
+      "vth_quality_educapon_506_4": "interview",
+      "vth_quality_educapon_506_4_2": "interview",
+      "we_i": "interview",
+      "why": "interview",
+      "wok": "interview",
+      "wr_sy": "interview",
+      "y": "interview",
+      "yet_god_hestth_an_wellbeing_0_3": "interview"
+    },
+    "submitted": true,
+    "warnings": [
+      {
+        "key": "snowmobile_club",
+        "warning": "shrank text to 9.3pt to fit a 62pt line"
+      },
+      {
+        "key": "light_rodeo_ready",
+        "warning": "shrank text to 6.0pt to fit a 91pt line"
+      }
+    ]
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "channel": "pdf",
+  "fingerprint": "f1_bac1cf78571bcb9f1a795463",
+  "source": "corpus/pdf/bc-es-due-diligence.pdf",
+  "summary": {
+    "commit": {
+      "flattened": false,
+      "output": "corpus/out/coldstart/bc-es-due-diligence-coldstart.pdf",
+      "source": "corpus/pdf/bc-es-due-diligence.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "Contact persons first name",
+        "read_back": "Avery",
+        "value": "Avery"
+      },
+      {
+        "key": "Contact persons last name",
+        "read_back": "Lindqvist",
+        "value": "Lindqvist"
+      },
+      {
+        "key": "Law firm or business requesting the search if applicable",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Email address",
+        "read_back": "avery@kootenayriversidearts.ca",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "key": "Telephone number",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "Street address",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "Apartment suite unit floor etc",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "City",
+        "read_back": "Nelson",
+        "value": "Nelson"
+      },
+      {
+        "key": "ProvinceTerritoryState",
+        "read_back": "BC",
+        "value": "BC"
+      },
+      {
+        "key": "Country",
+        "read_back": "Canada",
+        "value": "Canada"
+      },
+      {
+        "key": "Postal Code",
+        "read_back": "V1L 4K5",
+        "value": "V1L 4K5"
+      },
+      {
+        "key": "Legal Name",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Operating Name for reference only",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Search1",
+        "read_back": "Corporation",
+        "value": "Corporation"
+      },
+      {
+        "key": "Street address_2",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "Apartment suite unit floor etc_2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "City_2",
+        "read_back": "Nelson",
+        "value": "Nelson"
+      },
+      {
+        "key": "ProvinceTerritoryState_2",
+        "read_back": "BC",
+        "value": "BC"
+      },
+      {
+        "key": "Country_2",
+        "read_back": "Canada",
+        "value": "Canada"
+      },
+      {
+        "key": "Postal Code_2",
+        "read_back": "V1L 4K5",
+        "value": "V1L 4K5"
+      },
+      {
+        "key": "Legal Name_2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Operating Name for reference only_2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Search2",
+        "read_back": "Corporation",
+        "value": "Corporation"
+      },
+      {
+        "key": "Street address_3",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "Apartment suite unit floor etc_3",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "City_3",
+        "read_back": "Nelson",
+        "value": "Nelson"
+      },
+      {
+        "key": "ProvinceTerritoryState_3",
+        "read_back": "BC",
+        "value": "BC"
+      },
+      {
+        "key": "Country_3",
+        "read_back": "Canada",
+        "value": "Canada"
+      },
+      {
+        "key": "Postal Code_3",
+        "read_back": "V1L 4K5",
+        "value": "V1L 4K5"
+      },
+      {
+        "key": "Legal Name_3",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Operating Name for reference only_3",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Search3",
+        "read_back": "Corporation",
+        "value": "Corporation"
+      },
+      {
+        "key": "Street address_4",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "Apartment suite unit floor etc_4",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "City_4",
+        "read_back": "Nelson",
+        "value": "Nelson"
+      },
+      {
+        "key": "ProvinceTerritoryState_4",
+        "read_back": "BC",
+        "value": "BC"
+      },
+      {
+        "key": "Country_4",
+        "read_back": "Canada",
+        "value": "Canada"
+      },
+      {
+        "key": "Postal Code_4",
+        "read_back": "V1L 4K5",
+        "value": "V1L 4K5"
+      },
+      {
+        "key": "Legal Name_4",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Operating Name for reference only_4",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Search4",
+        "read_back": "Corporation",
+        "value": "Corporation"
+      },
+      {
+        "key": "Street address_5",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "Apartment suite unit floor etc_5",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "City_5",
+        "read_back": "Nelson",
+        "value": "Nelson"
+      },
+      {
+        "key": "ProvinceTerritoryState_5",
+        "read_back": "BC",
+        "value": "BC"
+      },
+      {
+        "key": "Country_5",
+        "read_back": "Canada",
+        "value": "Canada"
+      },
+      {
+        "key": "Postal Code_5",
+        "read_back": "V1L 4K5",
+        "value": "V1L 4K5"
+      }
+    ],
+    "form": {
+      "channel": "pdf",
+      "fields": 47,
+      "fingerprint": "f1_bac1cf78571bcb9f1a795463",
+      "source": "corpus/pdf/bc-es-due-diligence.pdf",
+      "title": "Due Diligence Search Request"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 1.0,
+    "recognized": true,
+    "render_evidence": {
+      "Apartment suite unit floor etc": {
+        "ok": true,
+        "page_shows": "Apartment, suite, unit, floor etc. Country Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Apartment suite unit floor etc_2": {
+        "ok": true,
+        "page_shows": "Apartment, suite, unit, floor etc. Country Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Apartment suite unit floor etc_3": {
+        "ok": true,
+        "page_shows": "Apartment, suite, unit, floor etc. Country Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Apartment suite unit floor etc_4": {
+        "ok": true,
+        "page_shows": "Apartment, suite, unit, floor etc. Country Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Apartment suite unit floor etc_5": {
+        "ok": true,
+        "page_shows": "Apartment, suite, unit, floor etc. Country Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "City": {
+        "ok": true,
+        "page_shows": "City Postal Code Nelson",
+        "wrote": "Nelson"
+      },
+      "City_2": {
+        "ok": true,
+        "page_shows": "City Postal Code Nelson",
+        "wrote": "Nelson"
+      },
+      "City_3": {
+        "ok": true,
+        "page_shows": "City Postal Code Nelson",
+        "wrote": "Nelson"
+      },
+      "City_4": {
+        "ok": true,
+        "page_shows": "City Postal Code Nelson",
+        "wrote": "Nelson"
+      },
+      "City_5": {
+        "ok": true,
+        "page_shows": "City Postal Code Nelson",
+        "wrote": "Nelson"
+      },
+      "Contact persons first name": {
+        "ok": true,
+        "page_shows": "Contact person’s first name: Law firm or business requesting the search (if applicable): Avery",
+        "wrote": "Avery"
+      },
+      "Contact persons last name": {
+        "ok": true,
+        "page_shows": "Contact person’s last name: Lindqvist",
+        "wrote": "Lindqvist"
+      },
+      "Country": {
+        "ok": true,
+        "page_shows": "Country Canada",
+        "wrote": "Canada"
+      },
+      "Country_2": {
+        "ok": true,
+        "page_shows": "Country Canada",
+        "wrote": "Canada"
+      },
+      "Country_3": {
+        "ok": true,
+        "page_shows": "Country Canada",
+        "wrote": "Canada"
+      },
+      "Country_4": {
+        "ok": true,
+        "page_shows": "Country Canada",
+        "wrote": "Canada"
+      },
+      "Country_5": {
+        "ok": true,
+        "page_shows": "Country Canada",
+        "wrote": "Canada"
+      },
+      "Email address": {
+        "ok": true,
+        "page_shows": "Email address: Street address Apartment, suite, unit, floor etc. avery@kootenayriversidearts.ca",
+        "wrote": "avery@kootenayriversidearts.ca"
+      },
+      "Law firm or business requesting the search if applicable": {
+        "ok": true,
+        "page_shows": "Law firm or business requesting the search (if applicable): Email address: Telephone number: Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Legal Name": {
+        "ok": true,
+        "page_shows": "Legal Name Operating Name (for reference only) Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Legal Name_2": {
+        "ok": true,
+        "page_shows": "Legal Name Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Legal Name_3": {
+        "ok": true,
+        "page_shows": "Legal Name Operating Name (for reference only) Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Legal Name_4": {
+        "ok": true,
+        "page_shows": "Legal Name Operating Name (for reference only) Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Operating Name for reference only": {
+        "ok": true,
+        "page_shows": "Operating Name (for reference only) What type of business are you searching for? Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Operating Name for reference only_2": {
+        "ok": true,
+        "page_shows": "Operating Name (for reference only) What type of business are you searching for? Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Operating Name for reference only_3": {
+        "ok": true,
+        "page_shows": "Operating Name (for reference only) What type of business are you searching for? Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Operating Name for reference only_4": {
+        "ok": true,
+        "page_shows": "Operating Name (for reference only) What type of business are you searching for? Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Postal Code": {
+        "ok": true,
+        "page_shows": "Postal Code V1L 4K5",
+        "wrote": "V1L 4K5"
+      },
+      "Postal Code_2": {
+        "ok": true,
+        "page_shows": "Postal Code V1L 4K5",
+        "wrote": "V1L 4K5"
+      },
+      "Postal Code_3": {
+        "ok": true,
+        "page_shows": "Postal Code V1L 4K5",
+        "wrote": "V1L 4K5"
+      },
+      "Postal Code_4": {
+        "ok": true,
+        "page_shows": "Postal Code V1L 4K5",
+        "wrote": "V1L 4K5"
+      },
+      "Postal Code_5": {
+        "ok": true,
+        "page_shows": "Postal Code V1L 4K5",
+        "wrote": "V1L 4K5"
+      },
+      "ProvinceTerritoryState": {
+        "ok": true,
+        "page_shows": "Province/Territory/State BC",
+        "wrote": "BC"
+      },
+      "ProvinceTerritoryState_2": {
+        "ok": true,
+        "page_shows": "Province/Territory/State BC",
+        "wrote": "BC"
+      },
+      "ProvinceTerritoryState_3": {
+        "ok": true,
+        "page_shows": "Province/Territory/State BC",
+        "wrote": "BC"
+      },
+      "ProvinceTerritoryState_4": {
+        "ok": true,
+        "page_shows": "Province/Territory/State BC",
+        "wrote": "BC"
+      },
+      "ProvinceTerritoryState_5": {
+        "ok": true,
+        "page_shows": "Province/Territory/State BC",
+        "wrote": "BC"
+      },
+      "Street address": {
+        "ok": true,
+        "page_shows": "Street address Province/Territory/State 412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "Street address_2": {
+        "ok": true,
+        "page_shows": "Street address Province/Territory/State 412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "Street address_3": {
+        "ok": true,
+        "page_shows": "Street address Province/Territory/State 412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "Street address_4": {
+        "ok": true,
+        "page_shows": "Street address Province/Territory/State 412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "Street address_5": {
+        "ok": true,
+        "page_shows": "Street address Province/Territory/State 412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "Telephone number": {
+        "ok": true,
+        "page_shows": "Telephone number: City 250-352-4417",
+        "wrote": "250-352-4417"
+      }
+    },
+    "skipped": [],
+    "sources": {
+      "Apartment suite unit floor etc": "fact:form.apartment_suite_unit_floor_etc",
+      "Apartment suite unit floor etc_2": "fact:form.apartment_suite_unit_floor_etc",
+      "Apartment suite unit floor etc_3": "fact:form.apartment_suite_unit_floor_etc",
+      "Apartment suite unit floor etc_4": "fact:form.apartment_suite_unit_floor_etc",
+      "Apartment suite unit floor etc_5": "fact:form.apartment_suite_unit_floor_etc",
+      "City": "fact:address.city",
+      "City_2": "fact:address.city",
+      "City_3": "fact:address.city",
+      "City_4": "fact:address.city",
+      "City_5": "fact:address.city",
+      "Contact persons first name": "fact:form.contact_person_s_first_name",
+      "Contact persons last name": "fact:form.contact_person_s_last_name",
+      "Country": "fact:address.country",
+      "Country_2": "fact:address.country",
+      "Country_3": "fact:address.country",
+      "Country_4": "fact:address.country",
+      "Country_5": "fact:address.country",
+      "Email address": "fact:person.email",
+      "Law firm or business requesting the search if applicable": "fact:form.law_firm_or_business_requesting_the_search_if_applicable",
+      "Legal Name": "fact:org.legal_name",
+      "Legal Name_2": "fact:org.legal_name",
+      "Legal Name_3": "fact:org.legal_name",
+      "Legal Name_4": "fact:org.legal_name",
+      "Operating Name for reference only": "fact:form.operating_name_for_reference_only",
+      "Operating Name for reference only_2": "fact:form.operating_name_for_reference_only",
+      "Operating Name for reference only_3": "fact:form.operating_name_for_reference_only",
+      "Operating Name for reference only_4": "fact:form.operating_name_for_reference_only",
+      "Postal Code": "fact:address.postal_code",
+      "Postal Code_2": "fact:address.postal_code",
+      "Postal Code_3": "fact:address.postal_code",
+      "Postal Code_4": "fact:address.postal_code",
+      "Postal Code_5": "fact:address.postal_code",
+      "ProvinceTerritoryState": "fact:address.province",
+      "ProvinceTerritoryState_2": "fact:address.province",
+      "ProvinceTerritoryState_3": "fact:address.province",
+      "ProvinceTerritoryState_4": "fact:address.province",
+      "ProvinceTerritoryState_5": "fact:address.province",
+      "Search1": "fact:form.search1",
+      "Search2": "fact:form.search2",
+      "Search3": "fact:form.search3",
+      "Search4": "fact:form.search4",
+      "Street address": "fact:address.street",
+      "Street address_2": "fact:address.street",
+      "Street address_3": "fact:address.street",
+      "Street address_4": "fact:address.street",
+      "Street address_5": "fact:address.street",
+      "Telephone number": "fact:person.phone"
+    },
+    "submitted": true,
+    "warnings": []
+  }
+}

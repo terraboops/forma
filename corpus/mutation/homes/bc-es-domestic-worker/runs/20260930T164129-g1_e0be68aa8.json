@@ -1,0 +1,245 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_e0be68aa87bc808f077d45cd",
+  "source": "corpus/mutation/bc-es-domestic-worker-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/bc-es-domestic-worker-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/bc-es-domestic-worker-scan-150.pdf",
+      "submitted": true,
+      "withdrawn": [
+        "p2_slot",
+        "p2_slot_4"
+      ]
+    },
+    "failed": [
+      {
+        "error": "verify mismatch: wrote 'Kootenay Riverside Arts Society', form reads '(printed over existing text on the form)'",
+        "key": "p2_slot"
+      },
+      {
+        "error": "verify mismatch: wrote 'Kootenay Riverside Arts Society', form reads '(printed over existing text on the form)'",
+        "key": "p2_slot_4"
+      }
+    ],
+    "filled": [
+      {
+        "key": "to",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_2",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p2_slot_3",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p2_slot_5",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "to_2",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_6",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_7",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_8",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_9",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_10",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_11",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_12",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_13",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_14",
+        "read_back": false,
+        "value": false
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 18,
+      "fingerprint": "g1_e0be68aa87bc808f077d45cd",
+      "source": "corpus/mutation/bc-es-domestic-worker-scan-150.pdf",
+      "title": "bc-es-domestic-worker-scan-150"
+    },
+    "needs_signature": [],
+    "ok": false,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {
+      "p2_slot": {
+        "changed": true,
+        "changed_pixels": 1981,
+        "key": "p2_slot",
+        "legible": false,
+        "ocr_ink_only": "Keotenay Riverside Ads Society",
+        "ocr_raw": "‘KCQMP RE EB e THES ON) C",
+        "ocr_text": "Keotenay Riverside Ads Society",
+        "ok": false,
+        "overprint": 0.323,
+        "overprinted": true,
+        "rect": [
+          37.8,
+          213.8,
+          147.1,
+          226.4
+        ],
+        "similarity": 0.909
+      },
+      "p2_slot_2": {
+        "changed": true,
+        "changed_pixels": 6276,
+        "key": "p2_slot_2",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "ey Ve Kootenay Riverside Arts Society _",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.002,
+        "overprinted": false,
+        "rect": [
+          367.4,
+          203.9,
+          525.2,
+          219.9
+        ],
+        "similarity": 1.0
+      },
+      "p2_slot_3": {
+        "changed": true,
+        "changed_pixels": 6246,
+        "key": "p2_slot_3",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "‘Kootenay Riverside Arts Society”",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.004,
+        "overprinted": false,
+        "rect": [
+          38.4,
+          197.4,
+          196.2,
+          213.4
+        ],
+        "similarity": 1.0
+      },
+      "p2_slot_4": {
+        "changed": true,
+        "changed_pixels": 4887,
+        "key": "p2_slot_4",
+        "legible": false,
+        "ocr_ink_only": "nootenay Riverside Arts Society |",
+        "ocr_raw": "WOdeNEWEREDdeAMA Saget |",
+        "ocr_text": "nootenay Riverside Arts Society |",
+        "ok": false,
+        "overprint": 0.256,
+        "overprinted": true,
+        "rect": [
+          228.9,
+          214.7,
+          386.7,
+          230.7
+        ],
+        "similarity": 0.964
+      },
+      "p2_slot_5": {
+        "changed": true,
+        "changed_pixels": 6204,
+        "key": "p2_slot_5",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "‘Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          36.8,
+          257.9,
+          194.6,
+          273.9
+        ],
+        "similarity": 1.0
+      }
+    },
+    "skipped": [],
+    "sources": {
+      "p1_slot": "interview",
+      "p1_slot_2": "interview",
+      "p2_slot": "interview",
+      "p2_slot_10": "interview",
+      "p2_slot_11": "interview",
+      "p2_slot_12": "interview",
+      "p2_slot_13": "interview",
+      "p2_slot_14": "interview",
+      "p2_slot_2": "interview",
+      "p2_slot_3": "interview",
+      "p2_slot_4": "interview",
+      "p2_slot_5": "interview",
+      "p2_slot_6": "interview",
+      "p2_slot_7": "interview",
+      "p2_slot_8": "interview",
+      "p2_slot_9": "interview",
+      "to": "interview",
+      "to_2": "interview"
+    },
+    "submitted": true,
+    "warnings": [
+      {
+        "key": "p2_slot",
+        "warning": "shrank text to 6.6pt to fit a 99pt line"
+      }
+    ]
+  }
+}

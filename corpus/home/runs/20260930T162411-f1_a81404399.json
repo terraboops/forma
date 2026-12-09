@@ -1,0 +1,355 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_a8140439915bebc427ee984f",
+  "source": "https://form.jotform.com/232286710601045",
+  "summary": {
+    "commit": {
+      "submitted": false,
+      "url": "https://form.jotform.com/232286710601045"
+    },
+    "failed": [
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q56_anticipatedProject[month]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q56_anticipatedProject[day]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q56_anticipatedProject[year]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q81_whatIs"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q80_howMany"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q57_dateFunding[month]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q57_dateFunding[day]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q57_dateFunding[year]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q41_vendorcompany"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q62_pointOf"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q63_email63"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q64_phoneNumber64"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "website"
+      }
+    ],
+    "filled": [
+      {
+        "key": "q39_iHave[]",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q75_yourSupervisors[first]",
+        "read_back": "Avery",
+        "value": "Avery"
+      },
+      {
+        "key": "q75_yourSupervisors[last]",
+        "read_back": "Lindqvist",
+        "value": "Lindqvist"
+      },
+      {
+        "key": "q85_yourName[first]",
+        "read_back": "Avery",
+        "value": "Avery"
+      },
+      {
+        "key": "q85_yourName[last]",
+        "read_back": "Lindqvist",
+        "value": "Lindqvist"
+      },
+      {
+        "key": "q44_departmentName",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q45_departmentOrg",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q46_projectName",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "lite_mode_56",
+        "read_back": "11-01-2026",
+        "value": "11-01-2026"
+      },
+      {
+        "key": "q47_totalAmount",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q50_classificationcheck[]",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q50_classificationcheck[]#14",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q50_classificationcheck[]#15",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q50_classificationcheck[other]",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q50_classificationcheck[other]#17",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q51_alignmentcheck[]",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q51_alignmentcheck[]#19",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q51_alignmentcheck[]#20",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q21_7Purpose21",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "q53_describeYour",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q55_isYour[]",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q55_isYour[]#24",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q54_ifYou",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "lite_mode_57",
+        "read_back": "09-26-2026",
+        "value": "09-26-2026"
+      },
+      {
+        "key": "q59_howWould[]",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q59_howWould[]#33",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "file",
+        "read_back": 1,
+        "value": "corpus/attachments/budget.pdf"
+      },
+      {
+        "key": "q70_accounting[first]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q70_accounting[last]",
+        "read_back": "2026-09-26",
+        "value": "2026-09-26"
+      },
+      {
+        "key": "q72_cfo[first]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q72_cfo[last]",
+        "read_back": "2026-09-26",
+        "value": "2026-09-26"
+      },
+      {
+        "key": "q74_fpampampa[first]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q74_fpampampa[last]",
+        "read_back": "2026-09-26",
+        "value": "2026-09-26"
+      },
+      {
+        "key": "q68_slt[first]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q68_slt[last]",
+        "read_back": "2026-09-26",
+        "value": "2026-09-26"
+      },
+      {
+        "key": "q69_foundation69[first]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q69_foundation69[last]",
+        "read_back": "2026-09-26",
+        "value": "2026-09-26"
+      },
+      {
+        "key": "q11_grant",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q32_fund",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q10_payee",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q33_amount",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q12_check",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q34_notes",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      }
+    ],
+    "form": {
+      "channel": "web",
+      "fields": 56,
+      "fingerprint": "f1_a8140439915bebc427ee984f",
+      "source": "https://form.jotform.com/232286710601045",
+      "title": "GRANT REQUEST FORM"
+    },
+    "needs_signature": [],
+    "ok": false,
+    "recognition_score": 0.012,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "file": "attachment",
+      "lite_mode_56": "interview",
+      "lite_mode_57": "interview",
+      "q10_payee": "interview",
+      "q11_grant": "interview",
+      "q12_check": "interview",
+      "q21_7Purpose21": "interview",
+      "q32_fund": "interview",
+      "q33_amount": "interview",
+      "q34_notes": "interview",
+      "q39_iHave[]": "interview",
+      "q41_vendorcompany": "interview",
+      "q44_departmentName": "interview",
+      "q45_departmentOrg": "interview",
+      "q46_projectName": "interview",
+      "q47_totalAmount": "interview",
+      "q50_classificationcheck[]": "interview",
+      "q50_classificationcheck[]#14": "interview",
+      "q50_classificationcheck[]#15": "interview",
+      "q50_classificationcheck[other]": "interview",
+      "q50_classificationcheck[other]#17": "interview",
+      "q51_alignmentcheck[]": "interview",
+      "q51_alignmentcheck[]#19": "interview",
+      "q51_alignmentcheck[]#20": "interview",
+      "q53_describeYour": "interview",
+      "q54_ifYou": "interview",
+      "q55_isYour[]": "interview",
+      "q55_isYour[]#24": "interview",
+      "q56_anticipatedProject[day]": "interview",
+      "q56_anticipatedProject[month]": "interview",
+      "q56_anticipatedProject[year]": "interview",
+      "q57_dateFunding[day]": "interview",
+      "q57_dateFunding[month]": "interview",
+      "q57_dateFunding[year]": "interview",
+      "q59_howWould[]": "interview",
+      "q59_howWould[]#33": "interview",
+      "q62_pointOf": "interview",
+      "q63_email63": "interview",
+      "q64_phoneNumber64": "interview",
+      "q68_slt[first]": "interview",
+      "q68_slt[last]": "interview",
+      "q69_foundation69[first]": "interview",
+      "q69_foundation69[last]": "interview",
+      "q70_accounting[first]": "interview",
+      "q70_accounting[last]": "interview",
+      "q72_cfo[first]": "interview",
+      "q72_cfo[last]": "interview",
+      "q74_fpampampa[first]": "interview",
+      "q74_fpampampa[last]": "interview",
+      "q75_yourSupervisors[first]": "interview",
+      "q75_yourSupervisors[last]": "interview",
+      "q80_howMany": "interview",
+      "q81_whatIs": "interview",
+      "q85_yourName[first]": "interview",
+      "q85_yourName[last]": "interview",
+      "website": "interview"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_edc41d14baa619e5cc140741",
+  "source": "https://www.canada.ca/en/services/benefits/finder.html",
+  "summary": {
+    "commit": {
+      "submitted": false,
+      "url": "https://www.canada.ca/en/services/benefits/finder.html"
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "q",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "topic_retirement",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "topic_jobless",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "topic_disability",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "topic_health",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "topic_job",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "topic_school",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "topic_housing",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "topic_family",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "topic_business",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "topic_marriage",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "topic_separation",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "topic_death",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "audience_seniors",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "audience_disability",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "audience_youth",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "audience_students",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "audience_parents",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "audience_caregivers",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "audience_indigenous",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "audience_military",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "audience_newcomer",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "audience_canadians",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "audience_victims",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "location",
+        "read_back": "Alberta",
+        "value": "Alberta"
+      },
+      {
+        "key": "details",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      }
+    ],
+    "form": {
+      "channel": "web",
+      "fields": 26,
+      "fingerprint": "f1_edc41d14baa619e5cc140741",
+      "source": "https://www.canada.ca/en/services/benefits/finder.html",
+      "title": "Benefits Finder | Find benefits and financial help - Canada.ca"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "audience_canadians": "interview",
+      "audience_caregivers": "interview",
+      "audience_disability": "interview",
+      "audience_indigenous": "interview",
+      "audience_military": "interview",
+      "audience_newcomer": "interview",
+      "audience_parents": "interview",
+      "audience_seniors": "interview",
+      "audience_students": "interview",
+      "audience_victims": "interview",
+      "audience_youth": "interview",
+      "details": "interview",
+      "location": "interview",
+      "q": "interview",
+      "topic_business": "interview",
+      "topic_death": "interview",
+      "topic_disability": "interview",
+      "topic_family": "interview",
+      "topic_health": "interview",
+      "topic_housing": "interview",
+      "topic_job": "interview",
+      "topic_jobless": "interview",
+      "topic_marriage": "interview",
+      "topic_retirement": "interview",
+      "topic_school": "interview",
+      "topic_separation": "interview"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

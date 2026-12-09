@@ -1,0 +1,600 @@
+[
+  {
+    "form": "bc-com-amalgamation-filled",
+    "fields": 144,
+    "proposals": 111,
+    "from_persona": 93,
+    "right_key": 0,
+    "form_scoped": 93,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 111
+  },
+  {
+    "form": "bc-com-annual-report-filled",
+    "fields": 33,
+    "proposals": 33,
+    "from_persona": 33,
+    "right_key": 0,
+    "form_scoped": 33,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 33
+  },
+  {
+    "form": "bc-com-director-change-filled",
+    "fields": 102,
+    "proposals": 101,
+    "from_persona": 101,
+    "right_key": 0,
+    "form_scoped": 101,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 101
+  },
+  {
+    "form": "bc-com-dissolution-filled",
+    "fields": 23,
+    "proposals": 21,
+    "from_persona": 18,
+    "right_key": 0,
+    "form_scoped": 18,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 21
+  },
+  {
+    "form": "bc-com-incorporation-filled",
+    "fields": 153,
+    "proposals": 134,
+    "from_persona": 102,
+    "right_key": 0,
+    "form_scoped": 102,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 134
+  },
+  {
+    "form": "bc-conversion-to-society-filled",
+    "fields": 81,
+    "proposals": 71,
+    "from_persona": 71,
+    "right_key": 0,
+    "form_scoped": 71,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 71
+  },
+  {
+    "form": "bc-coop-annual-report-filled",
+    "error": "NotFillable: bc-coop-annual-report-filled.pdf has no AcroForm fields. If it stil"
+  },
+  {
+    "form": "bc-coop-director-change-filled",
+    "error": "NotFillable: bc-coop-director-change-filled.pdf has no AcroForm fields. If it st"
+  },
+  {
+    "form": "bc-coop-dissolution-filled",
+    "fields": 18,
+    "proposals": 16,
+    "from_persona": 16,
+    "right_key": 0,
+    "form_scoped": 16,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 16
+  },
+  {
+    "form": "bc-coop-incorporation-filled",
+    "fields": 71,
+    "proposals": 68,
+    "from_persona": 68,
+    "right_key": 0,
+    "form_scoped": 68,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 68
+  },
+  {
+    "form": "bc-coop-inspect-request-filled",
+    "fields": 68,
+    "proposals": 34,
+    "from_persona": 34,
+    "right_key": 1,
+    "form_scoped": 33,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 33
+  },
+  {
+    "form": "bc-coop-special-resolution-filled",
+    "fields": 7,
+    "proposals": 7,
+    "from_persona": 7,
+    "right_key": 1,
+    "form_scoped": 6,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 6
+  },
+  {
+    "form": "bc-es-complaint-filled",
+    "fields": 118,
+    "proposals": 87,
+    "from_persona": 63,
+    "right_key": 34,
+    "form_scoped": 29,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 57
+  },
+  {
+    "form": "bc-es-domestic-worker-filled",
+    "fields": 73,
+    "proposals": 60,
+    "from_persona": 60,
+    "right_key": 36,
+    "form_scoped": 24,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 30
+  },
+  {
+    "form": "bc-es-due-diligence-filled",
+    "fields": 47,
+    "proposals": 47,
+    "from_persona": 43,
+    "right_key": 31,
+    "form_scoped": 12,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 21
+  },
+  {
+    "form": "bc-es-employment-agency-filled",
+    "fields": 105,
+    "proposals": 93,
+    "from_persona": 72,
+    "right_key": 37,
+    "form_scoped": 35,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 61
+  },
+  {
+    "form": "bc-es-farm-labour-filled",
+    "fields": 123,
+    "proposals": 109,
+    "from_persona": 81,
+    "right_key": 35,
+    "form_scoped": 46,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 77
+  },
+  {
+    "form": "bc-es-parent-declaration-filled",
+    "fields": 30,
+    "proposals": 29,
+    "from_persona": 27,
+    "right_key": 16,
+    "form_scoped": 11,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 15
+  },
+  {
+    "form": "bc-es-talent-agency-filled",
+    "fields": 75,
+    "proposals": 75,
+    "from_persona": 70,
+    "right_key": 35,
+    "form_scoped": 35,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 45
+  },
+  {
+    "form": "bc-es-variance-filled",
+    "fields": 47,
+    "proposals": 26,
+    "from_persona": 25,
+    "right_key": 6,
+    "form_scoped": 19,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 21
+  },
+  {
+    "form": "bc-gaming-grants-info-filled",
+    "error": "NotFillable: bc-gaming-grants-info-filled.pdf has no AcroForm fields. If it stil"
+  },
+  {
+    "form": "bc-name-request-filled",
+    "fields": 22,
+    "proposals": 19,
+    "from_persona": 19,
+    "right_key": 0,
+    "form_scoped": 19,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 19
+  },
+  {
+    "form": "bc-soc-address-change-filled",
+    "fields": 29,
+    "proposals": 21,
+    "from_persona": 21,
+    "right_key": 0,
+    "form_scoped": 21,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 21
+  },
+  {
+    "form": "bc-soc-amalgamation-filled",
+    "fields": 111,
+    "proposals": 99,
+    "from_persona": 99,
+    "right_key": 0,
+    "form_scoped": 99,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 99
+  },
+  {
+    "form": "bc-soc-annual-report-filled",
+    "fields": 93,
+    "proposals": 82,
+    "from_persona": 82,
+    "right_key": 0,
+    "form_scoped": 82,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 82
+  },
+  {
+    "form": "bc-soc-constitution-alteration-filled",
+    "fields": 26,
+    "proposals": 18,
+    "from_persona": 18,
+    "right_key": 0,
+    "form_scoped": 18,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 18
+  },
+  {
+    "form": "bc-soc-continuation-filled",
+    "fields": 84,
+    "proposals": 75,
+    "from_persona": 75,
+    "right_key": 0,
+    "form_scoped": 75,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 75
+  },
+  {
+    "form": "bc-soc-director-change-filled",
+    "fields": 95,
+    "proposals": 90,
+    "from_persona": 90,
+    "right_key": 0,
+    "form_scoped": 90,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 90
+  },
+  {
+    "form": "bc-soc-full-restoration-filled",
+    "fields": 36,
+    "proposals": 29,
+    "from_persona": 29,
+    "right_key": 0,
+    "form_scoped": 29,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 29
+  },
+  {
+    "form": "bc-soc-incorp-form-filled",
+    "fields": 81,
+    "proposals": 72,
+    "from_persona": 72,
+    "right_key": 0,
+    "form_scoped": 72,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 72
+  },
+  {
+    "form": "bc-soc-limited-restoration-filled",
+    "fields": 41,
+    "proposals": 30,
+    "from_persona": 30,
+    "right_key": 0,
+    "form_scoped": 30,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 30
+  },
+  {
+    "form": "bc-soc-record-keeper-filled",
+    "fields": 26,
+    "proposals": 21,
+    "from_persona": 21,
+    "right_key": 0,
+    "form_scoped": 21,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 21
+  },
+  {
+    "form": "bc-soc-register-correction-filled",
+    "fields": 11,
+    "proposals": 9,
+    "from_persona": 9,
+    "right_key": 0,
+    "form_scoped": 9,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 9
+  },
+  {
+    "form": "bc-soc-remove-director-filled",
+    "fields": 27,
+    "proposals": 15,
+    "from_persona": 15,
+    "right_key": 1,
+    "form_scoped": 14,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 14
+  },
+  {
+    "form": "bc-society-incorporation-filled",
+    "fields": 83,
+    "proposals": 74,
+    "from_persona": 74,
+    "right_key": 0,
+    "form_scoped": 74,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 74
+  },
+  {
+    "form": "bc-xca-annual-report-filled",
+    "fields": 43,
+    "proposals": 39,
+    "from_persona": 38,
+    "right_key": 0,
+    "form_scoped": 38,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 39
+  },
+  {
+    "form": "bc-xca-registration-filled",
+    "fields": 85,
+    "proposals": 85,
+    "from_persona": 71,
+    "right_key": 0,
+    "form_scoped": 71,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 85
+  },
+  {
+    "form": "castlegar-grants-in-aid-filled",
+    "fields": 35,
+    "proposals": 26,
+    "from_persona": 24,
+    "right_key": 6,
+    "form_scoped": 18,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 22
+  },
+  {
+    "form": "cbt-cultural-fire-worksheet-filled",
+    "error": "NotFillable: cbt-cultural-fire-worksheet-filled.pdf has no AcroForm fields. If i"
+  },
+  {
+    "form": "cvrd-sport-scholarship-2026-filled",
+    "fields": 26,
+    "proposals": 24,
+    "from_persona": 24,
+    "right_key": 9,
+    "form_scoped": 15,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 19
+  },
+  {
+    "form": "gst44-fill-filled",
+    "fields": 31,
+    "proposals": 19,
+    "from_persona": 19,
+    "right_key": 0,
+    "form_scoped": 19,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 19
+  },
+  {
+    "form": "gst66-fill-filled",
+    "fields": 50,
+    "proposals": 38,
+    "from_persona": 18,
+    "right_key": 1,
+    "form_scoped": 17,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 37
+  },
+  {
+    "form": "halifax-community-grants-filled",
+    "fields": 64,
+    "proposals": 43,
+    "from_persona": 27,
+    "right_key": 3,
+    "form_scoped": 24,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 41
+  },
+  {
+    "form": "mackenzie-community-grants-filled",
+    "fields": 97,
+    "proposals": 82,
+    "from_persona": 54,
+    "right_key": 0,
+    "form_scoped": 54,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 82
+  },
+  {
+    "form": "nanaimo-culture-project-grant-filled",
+    "fields": 94,
+    "proposals": 82,
+    "from_persona": 80,
+    "right_key": 5,
+    "form_scoped": 75,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 78
+  },
+  {
+    "form": "nanaimo-event-revitalization-filled",
+    "fields": 96,
+    "proposals": 81,
+    "from_persona": 77,
+    "right_key": 7,
+    "form_scoped": 70,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 75
+  },
+  {
+    "form": "rc1-e-filled",
+    "error": "NotFillable: rc1-e-filled.pdf has no AcroForm fields. If it still has a text lay"
+  },
+  {
+    "form": "rc1-fill-filled",
+    "fields": 257,
+    "proposals": 163,
+    "from_persona": 147,
+    "right_key": 0,
+    "form_scoped": 147,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 163
+  },
+  {
+    "form": "rc4288-fill-filled",
+    "fields": 49,
+    "proposals": 32,
+    "from_persona": 29,
+    "right_key": 0,
+    "form_scoped": 29,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 32
+  },
+  {
+    "form": "rc66-fill-filled",
+    "fields": 70,
+    "proposals": 34,
+    "from_persona": 27,
+    "right_key": 0,
+    "form_scoped": 27,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 34
+  },
+  {
+    "form": "rdck-redi-2026-guide-filled",
+    "error": "NotFillable: rdck-redi-2026-guide-filled.pdf has no AcroForm fields. If it still"
+  },
+  {
+    "form": "rdck-redi-guide-filled",
+    "error": "NotFillable: rdck-redi-guide-filled.pdf has no AcroForm fields. If it still has "
+  },
+  {
+    "form": "sshrc-institutional-grant-filled",
+    "fields": 166,
+    "proposals": 93,
+    "from_persona": 82,
+    "right_key": 1,
+    "form_scoped": 81,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 92
+  },
+  {
+    "form": "t1044-e-filled",
+    "error": "NotFillable: t1044-e-filled.pdf has no AcroForm fields. If it still has a text l"
+  },
+  {
+    "form": "t1044-fill-filled",
+    "fields": 62,
+    "proposals": 57,
+    "from_persona": 49,
+    "right_key": 1,
+    "form_scoped": 48,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 56
+  },
+  {
+    "form": "t1235-e-filled",
+    "error": "NotFillable: t1235-e-filled.pdf has no AcroForm fields. If it still has a text l"
+  },
+  {
+    "form": "t1236-e-filled",
+    "error": "NotFillable: t1236-e-filled.pdf has no AcroForm fields. If it still has a text l"
+  },
+  {
+    "form": "t1261-fill-filled",
+    "fields": 32,
+    "proposals": 22,
+    "from_persona": 20,
+    "right_key": 2,
+    "form_scoped": 18,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 22
+  },
+  {
+    "form": "t2-e-filled",
+    "error": "NotFillable: t2-e-filled.pdf has no AcroForm fields. If it still has a text laye"
+  },
+  {
+    "form": "t2-fill-filled",
+    "fields": 340,
+    "proposals": 250,
+    "from_persona": 71,
+    "right_key": 0,
+    "form_scoped": 71,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 250
+  },
+  {
+    "form": "t2200-fill-filled",
+    "fields": 84,
+    "proposals": 48,
+    "from_persona": 25,
+    "right_key": 2,
+    "form_scoped": 23,
+    "miskeyed": 0,
+    "conflicts": 0,
+    "new": 46
+  },
+  {
+    "form": "t3010-24e-filled",
+    "error": "NotFillable: t3010-24e-filled.pdf has no AcroForm fields. If it still has a text"
+  }
+]

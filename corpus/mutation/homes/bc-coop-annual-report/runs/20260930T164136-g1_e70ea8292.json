@@ -1,0 +1,1116 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_e70ea8292db034b873d14737",
+  "source": "corpus/mutation/bc-coop-annual-report-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/bc-coop-annual-report-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/bc-coop-annual-report-scan-150.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "p1_slot",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_2",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_3",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "mailing",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "oirectors_list_full_names",
+        "read_back": "Avery Lindqvist",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "key": "p1_slot_4",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_5",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_6",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "yayt_ame_mitials_uf_ant",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_7",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_8",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_9",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "bc",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "bc_2",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_10",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "year_end",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_11",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "rewoential",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "last_mam",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p1_slot_12",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p1_slot_13",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p1_slot_14",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p1_slot_15",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p1_slot_16",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p1_slot_17",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p1_slot_18",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "tt_am_00",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "tryy_abt",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p1_slot_19",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "to_street_locate_names_the_office_o_numbers_prov",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "sociation_please_print",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "the_regnitry_v8w_sennces_1677_526_1526_box_9431_",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "instructions",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p1_slot_20",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p1_slot_21",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "name_of_cooperative_association",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "majority_of_the_directors_must_be_individuals_or",
+        "read_back": "Avery Lindqvist",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "key": "association_yt_aw_do",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "delivery_full_physical_address_of_registered_off",
+        "read_back": "V1L 4K5",
+        "value": "V1L 4K5"
+      },
+      {
+        "key": "p1_slot_22",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p1_slot_23",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "services_bc_registry_cooperative_annual_associat",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "not_mail",
+        "read_back": false,
+        "value": false
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 43,
+      "fingerprint": "g1_e70ea8292db034b873d14737",
+      "source": "corpus/mutation/bc-coop-annual-report-scan-150.pdf",
+      "title": "bc-coop-annual-report-scan-150"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {
+      "association_yt_aw_do": {
+        "changed": true,
+        "changed_pixels": 6225,
+        "key": "association_yt_aw_do",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Béotenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.018,
+        "overprinted": false,
+        "rect": [
+          246.9,
+          728.6,
+          404.7,
+          744.6
+        ],
+        "similarity": 1.0
+      },
+      "bc": {
+        "changed": true,
+        "changed_pixels": 1380,
+        "key": "bc",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          500.9,
+          481.5,
+          543.1,
+          497.5
+        ],
+        "similarity": 1.0
+      },
+      "bc_2": {
+        "changed": true,
+        "changed_pixels": 1408,
+        "key": "bc_2",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          501.1,
+          457.0,
+          543.3,
+          473.0
+        ],
+        "similarity": 1.0
+      },
+      "delivery_full_physical_address_of_registered_off": {
+        "changed": true,
+        "changed_pixels": 1511,
+        "key": "delivery_full_physical_address_of_registered_off",
+        "legible": true,
+        "ocr_ink_only": "VIL 4K5",
+        "ocr_raw": "VIL 4K5",
+        "ocr_text": "VIL 4K5",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          19.5,
+          446.9,
+          72.9,
+          462.9
+        ],
+        "similarity": 0.833
+      },
+      "instructions": {
+        "changed": true,
+        "changed_pixels": 6236,
+        "key": "instructions",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "er Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          359.9,
+          130.3,
+          517.7,
+          146.3
+        ],
+        "similarity": 1.0
+      },
+      "last_mam": {
+        "changed": true,
+        "changed_pixels": 3759,
+        "key": "last_mam",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society K",
+        "ocr_raw": "Kootenay Riverside Arts Society K",
+        "ocr_text": "Kootenay Riverside Arts Society K",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          20.5,
+          522.1,
+          138.3,
+          535.3
+        ],
+        "similarity": 1.0
+      },
+      "mailing": {
+        "changed": true,
+        "changed_pixels": 1363,
+        "key": "mailing",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRASC",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.005,
+        "overprinted": false,
+        "rect": [
+          443.9,
+          455.8,
+          486.1,
+          471.8
+        ],
+        "similarity": 1.0
+      },
+      "majority_of_the_directors_must_be_individuals_or": {
+        "changed": true,
+        "changed_pixels": 2940,
+        "key": "majority_of_the_directors_must_be_individuals_or",
+        "legible": true,
+        "ocr_ink_only": "Avery Lindqvist",
+        "ocr_raw": "Avery Lindqvist",
+        "ocr_text": "Avery Lindqvist",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          28.5,
+          343.7,
+          111.3,
+          359.7
+        ],
+        "similarity": 1.0
+      },
+      "name_of_cooperative_association": {
+        "changed": true,
+        "changed_pixels": 6241,
+        "key": "name_of_cooperative_association",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          26.3,
+          380.8,
+          184.1,
+          396.8
+        ],
+        "similarity": 1.0
+      },
+      "oirectors_list_full_names": {
+        "changed": true,
+        "changed_pixels": 1858,
+        "key": "oirectors_list_full_names",
+        "legible": true,
+        "ocr_ink_only": "Avery Lindqvist |",
+        "ocr_raw": "Avery Bifadqvist |",
+        "ocr_text": "Avery Lindqvist |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          443.0,
+          482.4,
+          511.6,
+          496.3
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot": {
+        "changed": true,
+        "changed_pixels": 1375,
+        "key": "p1_slot",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          405.5,
+          551.8,
+          447.7,
+          567.8
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_10": {
+        "changed": true,
+        "changed_pixels": 2604,
+        "key": "p1_slot_10",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society",
+        "ocr_raw": "Kootenay Riverside Arts Society",
+        "ocr_text": "Kootenay Riverside Arts Society",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          224.3,
+          575.6,
+          327.9,
+          587.8
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_11": {
+        "changed": true,
+        "changed_pixels": 3506,
+        "key": "p1_slot_11",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society KI",
+        "ocr_raw": "Kootenay Riverside Arts Society KI",
+        "ocr_text": "Kootenay Riverside Arts Society KI",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          22.1,
+          667.5,
+          135.7,
+          680.4
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_12": {
+        "changed": true,
+        "changed_pixels": 3757,
+        "key": "p1_slot_12",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society K",
+        "ocr_raw": "Kootenay Riverside Arts Society K",
+        "ocr_text": "Kootenay Riverside Arts Society K",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          18.5,
+          618.5,
+          136.3,
+          631.7
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_13": {
+        "changed": true,
+        "changed_pixels": 3912,
+        "key": "p1_slot_13",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society K\\",
+        "ocr_raw": "Kootenay Riverside Arts Society K\\",
+        "ocr_text": "Kootenay Riverside Arts Society K\\",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          17.3,
+          642.2,
+          136.6,
+          655.5
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_14": {
+        "changed": true,
+        "changed_pixels": 3919,
+        "key": "p1_slot_14",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society K|",
+        "ocr_raw": "Kootenay Riverside Arts Society K|",
+        "ocr_text": "Kootenay Riverside Arts Society K|",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          17.3,
+          570.1,
+          138.0,
+          583.5
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_15": {
+        "changed": true,
+        "changed_pixels": 3921,
+        "key": "p1_slot_15",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society KI",
+        "ocr_raw": "Kootenay Riverside Arts Society KI",
+        "ocr_text": "Kootenay Riverside Arts Society KI",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          17.5,
+          546.3,
+          138.2,
+          559.7
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_16": {
+        "changed": true,
+        "changed_pixels": 3925,
+        "key": "p1_slot_16",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society KI",
+        "ocr_raw": "Kootenay Riverside Arts Society KI",
+        "ocr_text": "Kootenay Riverside Arts Society KI",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          16.5,
+          594.2,
+          137.2,
+          607.6
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_17": {
+        "changed": true,
+        "changed_pixels": 3776,
+        "key": "p1_slot_17",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          198.7,
+          645.7,
+          322.3,
+          659.3
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_18": {
+        "changed": true,
+        "changed_pixels": 6176,
+        "key": "p1_slot_18",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          200.7,
+          547.5,
+          358.5,
+          563.5
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_19": {
+        "changed": true,
+        "changed_pixels": 6251,
+        "key": "p1_slot_19",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          199.3,
+          595.4,
+          357.1,
+          611.4
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_2": {
+        "changed": true,
+        "changed_pixels": 1382,
+        "key": "p1_slot_2",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          362.1,
+          574.7,
+          404.3,
+          590.7
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_20": {
+        "changed": true,
+        "changed_pixels": 6238,
+        "key": "p1_slot_20",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          199.2,
+          619.5,
+          357.0,
+          635.5
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_21": {
+        "changed": true,
+        "changed_pixels": 6241,
+        "key": "p1_slot_21",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          313.1,
+          386.8,
+          470.9,
+          402.8
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_22": {
+        "changed": true,
+        "changed_pixels": 6250,
+        "key": "p1_slot_22",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          198.1,
+          668.1,
+          355.9,
+          684.1
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_23": {
+        "changed": true,
+        "changed_pixels": 6256,
+        "key": "p1_slot_23",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          24.4,
+          471.5,
+          182.2,
+          487.5
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_3": {
+        "changed": true,
+        "changed_pixels": 1375,
+        "key": "p1_slot_3",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          381.5,
+          647.1,
+          423.7,
+          663.1
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_4": {
+        "changed": true,
+        "changed_pixels": 1375,
+        "key": "p1_slot_4",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          127.1,
+          569.8,
+          169.3,
+          585.8
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_5": {
+        "changed": true,
+        "changed_pixels": 1362,
+        "key": "p1_slot_5",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          126.6,
+          593.9,
+          168.8,
+          609.9
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_6": {
+        "changed": true,
+        "changed_pixels": 1330,
+        "key": "p1_slot_6",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          125.1,
+          666.6,
+          167.3,
+          682.6
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_7": {
+        "changed": true,
+        "changed_pixels": 1390,
+        "key": "p1_slot_7",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          127.6,
+          546.0,
+          169.8,
+          562.0
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_8": {
+        "changed": true,
+        "changed_pixels": 1357,
+        "key": "p1_slot_8",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          126.1,
+          618.0,
+          168.3,
+          634.0
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_9": {
+        "changed": true,
+        "changed_pixels": 1356,
+        "key": "p1_slot_9",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          125.6,
+          641.8,
+          167.8,
+          657.8
+        ],
+        "similarity": 1.0
+      },
+      "rewoential": {
+        "changed": true,
+        "changed_pixels": 3445,
+        "key": "rewoential",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          231.8,
+          526.9,
+          349.6,
+          540.1
+        ],
+        "similarity": 1.0
+      },
+      "sociation_please_print": {
+        "changed": true,
+        "changed_pixels": 6238,
+        "key": "sociation_please_print",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          13.3,
+          723.7,
+          171.1,
+          739.7
+        ],
+        "similarity": 1.0
+      },
+      "the_regnitry_v8w_sennces_1677_526_1526_box_9431_": {
+        "changed": true,
+        "changed_pixels": 1331,
+        "key": "the_regnitry_v8w_sennces_1677_526_1526_box_9431_",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "\"KRAS *",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          529.3,
+          344.6,
+          571.6,
+          360.6
+        ],
+        "similarity": 1.0
+      },
+      "to_street_locate_names_the_office_o_numbers_prov": {
+        "changed": true,
+        "changed_pixels": 2236,
+        "key": "to_street_locate_names_the_office_o_numbers_prov",
+        "legible": true,
+        "ocr_ink_only": "$0071882 |",
+        "ocr_raw": "S0071882 |",
+        "ocr_text": "S0071882 |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          366.1,
+          283.5,
+          426.7,
+          299.5
+        ],
+        "similarity": 1.0
+      },
+      "tryy_abt": {
+        "changed": true,
+        "changed_pixels": 6222,
+        "key": "tryy_abt",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          127.5,
+          413.9,
+          285.3,
+          429.9
+        ],
+        "similarity": 1.0
+      },
+      "tt_am_00": {
+        "changed": true,
+        "changed_pixels": 6252,
+        "key": "tt_am_00",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          412.9,
+          419.9,
+          570.7,
+          435.9
+        ],
+        "similarity": 1.0
+      },
+      "yayt_ame_mitials_uf_ant": {
+        "changed": true,
+        "changed_pixels": 1396,
+        "key": "yayt_ame_mitials_uf_ant",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          128.1,
+          521.5,
+          170.3,
+          537.5
+        ],
+        "similarity": 1.0
+      },
+      "year_end": {
+        "changed": true,
+        "changed_pixels": 1340,
+        "key": "year_end",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "‘KRAS-",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.003,
+        "overprinted": false,
+        "rect": [
+          74.4,
+          402.1,
+          116.7,
+          418.1
+        ],
+        "similarity": 1.0
+      }
+    },
+    "skipped": [],
+    "sources": {
+      "association_yt_aw_do": "interview",
+      "bc": "interview",
+      "bc_2": "interview",
+      "delivery_full_physical_address_of_registered_off": "interview",
+      "instructions": "interview",
+      "last_mam": "interview",
+      "mailing": "interview",
+      "majority_of_the_directors_must_be_individuals_or": "interview",
+      "name_of_cooperative_association": "interview",
+      "not_mail": "interview",
+      "oirectors_list_full_names": "interview",
+      "p1_slot": "interview",
+      "p1_slot_10": "interview",
+      "p1_slot_11": "interview",
+      "p1_slot_12": "interview",
+      "p1_slot_13": "interview",
+      "p1_slot_14": "interview",
+      "p1_slot_15": "interview",
+      "p1_slot_16": "interview",
+      "p1_slot_17": "interview",
+      "p1_slot_18": "interview",
+      "p1_slot_19": "interview",
+      "p1_slot_2": "interview",
+      "p1_slot_20": "interview",
+      "p1_slot_21": "interview",
+      "p1_slot_22": "interview",
+      "p1_slot_23": "interview",
+      "p1_slot_3": "interview",
+      "p1_slot_4": "interview",
+      "p1_slot_5": "interview",
+      "p1_slot_6": "interview",
+      "p1_slot_7": "interview",
+      "p1_slot_8": "interview",
+      "p1_slot_9": "interview",
+      "rewoential": "interview",
+      "services_bc_registry_cooperative_annual_associat": "interview",
+      "sociation_please_print": "interview",
+      "the_regnitry_v8w_sennces_1677_526_1526_box_9431_": "interview",
+      "to_street_locate_names_the_office_o_numbers_prov": "interview",
+      "tryy_abt": "interview",
+      "tt_am_00": "interview",
+      "yayt_ame_mitials_uf_ant": "interview",
+      "year_end": "interview"
+    },
+    "submitted": true,
+    "warnings": [
+      {
+        "key": "oirectors_list_full_names",
+        "warning": "shrank text to 7.9pt to fit a 58pt line"
+      },
+      {
+        "key": "p1_slot_10",
+        "warning": "shrank text to 6.2pt to fit a 93pt line"
+      },
+      {
+        "key": "p1_slot_11",
+        "warning": "shrank text to 6.9pt to fit a 103pt line"
+      },
+      {
+        "key": "rewoential",
+        "warning": "shrank text to 7.2pt to fit a 107pt line"
+      },
+      {
+        "key": "last_mam",
+        "warning": "shrank text to 7.2pt to fit a 108pt line"
+      },
+      {
+        "key": "p1_slot_12",
+        "warning": "shrank text to 7.2pt to fit a 108pt line"
+      },
+      {
+        "key": "p1_slot_13",
+        "warning": "shrank text to 7.3pt to fit a 108pt line"
+      },
+      {
+        "key": "p1_slot_14",
+        "warning": "shrank text to 7.4pt to fit a 110pt line"
+      },
+      {
+        "key": "p1_slot_15",
+        "warning": "shrank text to 7.4pt to fit a 110pt line"
+      },
+      {
+        "key": "p1_slot_16",
+        "warning": "shrank text to 7.4pt to fit a 110pt line"
+      },
+      {
+        "key": "p1_slot_17",
+        "warning": "shrank text to 7.6pt to fit a 114pt line"
+      }
+    ]
+  }
+}

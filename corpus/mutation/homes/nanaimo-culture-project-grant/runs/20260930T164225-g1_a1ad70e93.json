@@ -1,0 +1,45 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_a1ad70e93a4d346c2f50e92f",
+  "source": "corpus/mutation/nanaimo-culture-project-grant-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/nanaimo-culture-project-grant-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/nanaimo-culture-project-grant-scan-150.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "of_nanaimo_culture_heritage_project",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "october_19_2021",
+        "read_back": false,
+        "value": false
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 2,
+      "fingerprint": "g1_a1ad70e93a4d346c2f50e92f",
+      "source": "corpus/mutation/nanaimo-culture-project-grant-scan-150.pdf",
+      "title": "nanaimo-culture-project-grant-scan-150"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "october_19_2021": "interview",
+      "of_nanaimo_culture_heritage_project": "interview"
+    },
+    "submitted": true,
+    "warnings": []
+  }
+}

@@ -1,0 +1,108 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Nelson Special Event Permit Application</title>
+<style>
+  body{font:14px system-ui;max-width:760px;margin:24px auto}
+  .field{margin:12px 0}
+  label{display:block;font-weight:600;margin-bottom:4px}
+  input,select,textarea{width:100%;padding:6px;box-sizing:border-box}
+  .combo{border:1px solid #999;padding:6px;cursor:pointer}
+</style>
+<h1>Special Event Permit Application</h1>
+<form id="permit">
+  <!-- 1. a CONTROLLED input: naive `el.value = x` is reverted by the render loop,
+          exactly like a React controlled component. -->
+  <div class="field">
+    <label for="organizer">Organizer / Society name</label>
+    <input id="organizer" name="organizer" type="text" required data-controlled>
+  </div>
+  <div class="field">
+    <label for="contact_email">Contact email</label>
+    <input id="contact_email" name="contact_email" type="email" required data-controlled>
+  </div>
+  <div class="field">
+    <label for="contact_phone">Contact phone</label>
+    <input id="contact_phone" name="contact_phone" type="tel">
+  </div>
+  <div class="field">
+    <label for="event_name">Name of event</label>
+    <input id="event_name" name="event_name" type="text" required>
+  </div>
+  <div class="field">
+    <label for="event_date">Event date</label>
+    <input id="event_date" name="event_date" type="date" required>
+  </div>
+  <div class="field">
+    <label for="attendance">Expected attendance</label>
+    <input id="attendance" name="attendance" type="number" min="1">
+  </div>
+  <div class="field">
+    <label for="venue">Venue</label>
+    <select id="venue" name="venue" required>
+      <option value="">-- choose --</option>
+      <option value="hall">Civic Hall</option>
+      <option value="park">Lakeside Park</option>
+      <option value="street">Baker Street</option>
+    </select>
+  </div>
+  <div class="field">
+    <label>Road closure required?</label>
+    <input type="radio" id="rc_yes" name="road_closure" value="yes"><label for="rc_yes">Yes</label>
+    <input type="radio" id="rc_no" name="road_closure" value="no"><label for="rc_no">No</label>
+  </div>
+  <div class="field">
+    <label for="alcohol">Alcohol served</label>
+    <input id="alcohol" name="alcohol" type="checkbox">
+  </div>
+  <div class="field">
+    <label for="description">Describe your event</label>
+    <textarea id="description" name="description" rows="3" required></textarea>
+  </div>
+  <div class="field">
+    <label for="site_plan">Site plan (PDF)</label>
+    <input id="site_plan" name="site_plan" type="file">
+  </div>
+
+  <!-- 2. a custom div-combobox: NOT a native control. Forma must escalate, not fake it. -->
+  <div class="field">
+    <label id="ward_label">Ward (custom widget)</label>
+    <div class="combo" role="combobox" aria-labelledby="ward_label" tabindex="0">choose a ward</div>
+  </div>
+
+  <!-- 3. shadow DOM -->
+  <div class="field"><div id="shadow-host"></div></div>
+
+  <!-- 4. same-origin iframe -->
+  <div class="field">
+    <iframe id="insurance" src="iframe_part.html" style="width:100%;height:80px;border:1px solid #ccc"></iframe>
+  </div>
+
+  <button type="submit">Submit application</button>
+</form>
+<div id="thanks" style="display:none"><h2>Application received</h2></div>
+
+<script>
+// --- controlled-input emulation (the React trap from Risk #1) -------------
+const state = {};
+document.querySelectorAll('[data-controlled]').forEach(el => {
+  state[el.name] = '';
+  el.addEventListener('input', e => { state[el.name] = e.target.value; });
+  // the "render loop": anything written without real input events is reverted
+  setInterval(() => { if (el.value !== state[el.name]) el.value = state[el.name]; }, 30);
+});
+
+// --- shadow DOM field ----------------------------------------------------
+const host = document.getElementById('shadow-host');
+const root = host.attachShadow({mode: 'open'});
+root.innerHTML = `
+  <label for="emergency" style="display:block;font-weight:600">Emergency contact name</label>
+  <input id="emergency" name="emergency" type="text" style="width:100%;padding:6px">`;
+
+// --- submit --------------------------------------------------------------
+document.getElementById('permit').addEventListener('submit', e => {
+  e.preventDefault();
+  document.getElementById('permit').style.display = 'none';
+  document.getElementById('thanks').style.display = 'block';
+  window.__formaSubmitted = true;
+});
+</script>

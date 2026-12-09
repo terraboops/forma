@@ -1,0 +1,239 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_d4b97343f39ec25a8e2a88ed",
+  "source": "corpus/mutation/bc-coop-special-resolution-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/bc-coop-special-resolution-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/bc-coop-special-resolution-scan-150.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "columbia_british_services",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "date_signed_yvvy_mmm_00",
+        "read_back": "2026-09-26",
+        "value": "2026-09-26"
+      },
+      {
+        "key": "ps_resolution_hiserttextof_special",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "victoriabc_vbw_3e6",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "services_m_cooperative",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "resotution_was_passed_the_undermentioned_associa",
+        "read_back": "2026-09-26",
+        "value": "2026-09-26"
+      },
+      {
+        "key": "p1_slot",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p1_slot_2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 8,
+      "fingerprint": "g1_d4b97343f39ec25a8e2a88ed",
+      "source": "corpus/mutation/bc-coop-special-resolution-scan-150.pdf",
+      "title": "bc-coop-special-resolution-scan-150"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {
+      "columbia_british_services": {
+        "changed": true,
+        "changed_pixels": 1345,
+        "key": "columbia_british_services",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS_",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          44.2,
+          58.9,
+          86.4,
+          74.9
+        ],
+        "similarity": 1.0
+      },
+      "date_signed_yvvy_mmm_00": {
+        "changed": true,
+        "changed_pixels": 2469,
+        "key": "date_signed_yvvy_mmm_00",
+        "legible": true,
+        "ocr_ink_only": "2026-09-26",
+        "ocr_raw": "2026-09-26",
+        "ocr_text": "2026-09-26",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          461.7,
+          717.6,
+          527.8,
+          733.6
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot": {
+        "changed": true,
+        "changed_pixels": 6223,
+        "key": "p1_slot",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          35.9,
+          335.9,
+          193.7,
+          351.9
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_2": {
+        "changed": true,
+        "changed_pixels": 6247,
+        "key": "p1_slot_2",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          27.5,
+          647.2,
+          185.3,
+          663.2
+        ],
+        "similarity": 1.0
+      },
+      "ps_resolution_hiserttextof_special": {
+        "changed": true,
+        "changed_pixels": 3978,
+        "key": "ps_resolution_hiserttextof_special",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          466.7,
+          347.2,
+          593.1,
+          361.0
+        ],
+        "similarity": 1.0
+      },
+      "resotution_was_passed_the_undermentioned_associa": {
+        "changed": true,
+        "changed_pixels": 2479,
+        "key": "resotution_was_passed_the_undermentioned_associa",
+        "legible": true,
+        "ocr_ink_only": "2026-09-26",
+        "ocr_raw": "12026-09-26",
+        "ocr_text": "2026-09-26",
+        "ok": true,
+        "overprint": 0.005,
+        "overprinted": false,
+        "rect": [
+          357.6,
+          289.3,
+          423.7,
+          305.3
+        ],
+        "similarity": 1.0
+      },
+      "services_m_cooperative": {
+        "changed": true,
+        "changed_pixels": 6252,
+        "key": "services_m_cooperative",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          111.8,
+          58.9,
+          269.6,
+          74.9
+        ],
+        "similarity": 1.0
+      },
+      "victoriabc_vbw_3e6": {
+        "changed": true,
+        "changed_pixels": 1311,
+        "key": "victoriabc_vbw_3e6",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "RRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.024,
+        "overprinted": false,
+        "rect": [
+          518.1,
+          93.9,
+          560.3,
+          109.9
+        ],
+        "similarity": 1.0
+      }
+    },
+    "skipped": [],
+    "sources": {
+      "columbia_british_services": "interview",
+      "date_signed_yvvy_mmm_00": "interview",
+      "p1_slot": "interview",
+      "p1_slot_2": "interview",
+      "ps_resolution_hiserttextof_special": "interview",
+      "resotution_was_passed_the_undermentioned_associa": "interview",
+      "services_m_cooperative": "interview",
+      "victoriabc_vbw_3e6": "interview"
+    },
+    "submitted": true,
+    "warnings": [
+      {
+        "key": "ps_resolution_hiserttextof_special",
+        "warning": "shrank text to 7.8pt to fit a 117pt line"
+      }
+    ]
+  }
+}

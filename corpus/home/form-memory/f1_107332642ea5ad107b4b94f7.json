@@ -1,0 +1,256 @@
+{
+  "channel": "web",
+  "created": 1790785473.809907,
+  "field_keys": [
+    "q9_projectCoordinator",
+    "q12_projectCoordinators",
+    "q76_secondaryContacts",
+    "q50_nameOf50",
+    "q48_isThis",
+    "q80_projectDirector80",
+    "q81_emailOf",
+    "q8_projectName",
+    "q51_typeOf[]",
+    "q51_typeOf[]#9",
+    "q51_typeOf[]#10",
+    "q51_typeOf[]#11",
+    "q51_typeOf[]#12",
+    "q51_typeOf[]#13",
+    "q51_typeOf[]#14",
+    "q51_typeOf[other]",
+    "q51_typeOf[other]#16",
+    "file",
+    "q56_pleaseProvide56",
+    "q52_requestedAmount",
+    "q53_projectStart[month]",
+    "q53_projectStart[day]",
+    "q53_projectStart[year]",
+    "q54_projectEnd[month]",
+    "q54_projectEnd[day]",
+    "q54_projectEnd[year]",
+    "q72_pleaseProvide72",
+    "q57_whatSpecific57",
+    "q58_pleaseExplain",
+    "q59_pleaseProvide",
+    "q60_ifThe",
+    "q69_whatOther",
+    "q61_ifThis",
+    "q62_ifYes62",
+    "q64_howWill64"
+  ],
+  "fills": 1,
+  "fingerprint": "f1_107332642ea5ad107b4b94f7",
+  "geometry": [],
+  "mappings": {
+    "q12_projectCoordinators": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "Project Coordinator's E-mail:* Email address for applicant/person responsible",
+      "updated": 1790785473.8240829
+    },
+    "q48_isThis": {
+      "fact_key": "form.yes_if_approved_verification_of_charter_required",
+      "hits": 1,
+      "label": "Yes (If approved, verification of Charter required)",
+      "updated": 1790785473.8480818
+    },
+    "q50_nameOf50": {
+      "fact_key": "form.name_of_group_department_unit_enter_department_unit_student_or_employee_organization",
+      "hits": 1,
+      "label": "Name of Group/Department/Unit:* Enter Department/Unit/Student or Employee Organization",
+      "updated": 1790785473.8353128
+    },
+    "q51_typeOf[]": {
+      "fact_key": "form.conference_attendance_entry_fees",
+      "hits": 1,
+      "label": "Conference Attendance/Entry Fees",
+      "updated": 1790785473.867508
+    },
+    "q51_typeOf[]#10": {
+      "fact_key": "form.equipment_attach_proof_of_other_funds_sought",
+      "hits": 1,
+      "label": "Equipment (attach proof of other funds sought)",
+      "updated": 1790785473.8767931
+    },
+    "q51_typeOf[]#11": {
+      "fact_key": "form.swc_on-campus_event_sponsorship",
+      "hits": 1,
+      "label": "SWC On-Campus Event Sponsorship",
+      "updated": 1790785473.8811562
+    },
+    "q51_typeOf[]#12": {
+      "fact_key": "form.food_refreshments_during_an_event_enhanced_educational_experience",
+      "hits": 1,
+      "label": "Food/Refreshments during an event/enhanced educational experience",
+      "updated": 1790785473.885749
+    },
+    "q51_typeOf[]#13": {
+      "fact_key": "form.enhanced_educational_experience_for_students",
+      "hits": 1,
+      "label": "Enhanced Educational Experience for Students",
+      "updated": 1790785473.890226
+    },
+    "q51_typeOf[]#14": {
+      "fact_key": "form.college_tours",
+      "hits": 1,
+      "label": "College Tours",
+      "updated": 1790785473.8947232
+    },
+    "q51_typeOf[]#9": {
+      "fact_key": "form.speakers",
+      "hits": 1,
+      "label": "Speakers",
+      "updated": 1790785473.872237
+    },
+    "q51_typeOf[other]": {
+      "fact_key": "form.please_list",
+      "hits": 1,
+      "label": "Please list",
+      "updated": 1790785473.8991392
+    },
+    "q51_typeOf[other]#16": {
+      "fact_key": "form.other_option",
+      "hits": 1,
+      "label": "Other Option",
+      "updated": 1790785473.904004
+    },
+    "q52_requestedAmount": {
+      "fact_key": "form.requested_amount_up_to_5_000",
+      "hits": 1,
+      "label": "Requested Amount:* Up to $5,000",
+      "updated": 1790785473.91329
+    },
+    "q53_projectStart[day]": {
+      "fact_key": "form.project_start_date_day",
+      "hits": 1,
+      "label": "Project Start Date* Day",
+      "updated": 1790785473.922667
+    },
+    "q53_projectStart[month]": {
+      "fact_key": "form.project_start_date_month",
+      "hits": 1,
+      "label": "Project Start Date* Month",
+      "updated": 1790785473.917971
+    },
+    "q53_projectStart[year]": {
+      "fact_key": "form.project_start_date_year",
+      "hits": 1,
+      "label": "Project Start Date* Year",
+      "updated": 1790785473.9273338
+    },
+    "q54_projectEnd[day]": {
+      "fact_key": "form.project_end_date_day",
+      "hits": 1,
+      "label": "Project End Date* Day",
+      "updated": 1790785473.9367712
+    },
+    "q54_projectEnd[month]": {
+      "fact_key": "form.project_end_date_month",
+      "hits": 1,
+      "label": "Project End Date* Month",
+      "updated": 1790785473.931872
+    },
+    "q54_projectEnd[year]": {
+      "fact_key": "form.project_end_date_year",
+      "hits": 1,
+      "label": "Project End Date* Year",
+      "updated": 1790785473.9416902
+    },
+    "q56_pleaseProvide56": {
+      "fact_key": "form.please_provide_a_brief_summary_of_your_proposed_project_in_25_words_or_less_how_will_the_funds_be_used_in_25_words_or_less",
+      "hits": 1,
+      "label": "Please provide a brief summary of your proposed project, in 25 words or less* How will the funds be used, in 25 words or less?",
+      "updated": 1790785473.9087
+    },
+    "q57_whatSpecific57": {
+      "fact_key": "form.what_specific_impact_will_this_project_have_on_swc_or_the_community_how_many_students_will_be_impacted_limit_350_words",
+      "hits": 1,
+      "label": "What specific impact will this project have on SWC or the community? How many students will be impacted? (Limit 350 words) *",
+      "updated": 1790785473.951435
+    },
+    "q58_pleaseExplain": {
+      "fact_key": "form.please_explain_how_your_project_supports_swc_s_strategic_plan_do_not_copy_and_paste_the_strategic_plan_here._limit_350_words_view_strategic_plan_https_www.swccd.edu_administration_institutio",
+      "hits": 1,
+      "label": "Please explain how your project supports SWC's strategic plan? (Do NOT copy and paste the strategic plan here.) (Limit 350 words) * View strategic plan: https://www.swccd.edu/administration/institutio",
+      "updated": 1790785473.956287
+    },
+    "q59_pleaseProvide": {
+      "fact_key": "form.please_provide_an_itemized_budget_for_the_total_funding_requested_list_each_item_and_cost",
+      "hits": 1,
+      "label": "Please provide an itemized budget for the total funding requested (list each item and cost)*",
+      "updated": 1790785473.96126
+    },
+    "q60_ifThe": {
+      "fact_key": "form.if_the_foundation_is_not_able_to_award_full_funding_what_parts_of_your_proposal_can_be_accomplished_for_less",
+      "hits": 1,
+      "label": "If the Foundation is not able to award full funding, what parts of your proposal can be accomplished for less? *",
+      "updated": 1790785473.9662561
+    },
+    "q61_ifThis": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785473.976305
+    },
+    "q62_ifYes62": {
+      "fact_key": "form.how_will_the_project_become_more_efficient_improve_or_expand_what_other_funding_sources_have_you_sought_will_you_seek_to_fund_this_project_how_do_you_plan_to_make_this_project_self-sustaining_in_th",
+      "hits": 1,
+      "label": "How will the project become more efficient, improve or expand? What other funding sources have you sought/will you seek to fund this project? How do you plan to make this project self-sustaining in th",
+      "updated": 1790785473.9812028
+    },
+    "q64_howWill64": {
+      "fact_key": "form.how_will_you_publicize_the_project_and_acknowledge_the_foundation_s_support_limit_100_words",
+      "hits": 1,
+      "label": "How will you publicize the project and acknowledge the Foundation's support? (Limit 100 words) *",
+      "updated": 1790785473.9860811
+    },
+    "q69_whatOther": {
+      "fact_key": "form.what_other_sources_of_funding_have_you_pursued_do_you_have_a_district_trust_fund",
+      "hits": 1,
+      "label": "What other sources of funding have you pursued? Do you have a District Trust Fund?*",
+      "updated": 1790785473.971402
+    },
+    "q72_pleaseProvide72": {
+      "fact_key": "form.please_provide_a_description_of_your_proposed_project_including_goals_objectives_and_how_they_will_be_achieved._limit_350_words",
+      "hits": 1,
+      "label": "Please provide a description of your proposed project, including goals, objectives and how they will be achieved. (Limit 350 words) *",
+      "updated": 1790785473.946508
+    },
+    "q76_secondaryContacts": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "Secondary Contact's E-mail: Optional additional contact person",
+      "updated": 1790785473.829972
+    },
+    "q80_projectDirector80": {
+      "fact_key": "form.name_of_dean_vp_or_club_advisor_whoever_you_report_to_club_advisor_only_applies_to_student_clubs",
+      "hits": 1,
+      "label": "Name of Dean, VP or Club Advisor (whoever you report to): * Club Advisor only applies to Student Clubs",
+      "updated": 1790785473.852988
+    },
+    "q81_emailOf": {
+      "fact_key": "form.email_of_dean_vp_or_club_advisor_club_advisor_only_applies_to_student_clubs",
+      "hits": 1,
+      "label": "Email of Dean, VP or Club Advisor: * Club Advisor only applies to Student Clubs",
+      "updated": 1790785473.85779
+    },
+    "q8_projectName": {
+      "fact_key": "form.project_name_minimum_10_and_maximum_40_characters",
+      "hits": 1,
+      "label": "Project Name:* Minimum 10 and Maximum 40 Characters",
+      "updated": 1790785473.8627222
+    },
+    "q9_projectCoordinator": {
+      "fact_key": "form.project_coordinator_name_and_title_applicant_responsible_for_reviewing_tracking_and_submitting_expenses",
+      "hits": 1,
+      "label": "Project Coordinator Name and Title: * Applicant responsible for reviewing, tracking and submitting expenses.",
+      "updated": 1790785473.817954
+    }
+  },
+  "name": "2026-2027 Mini Grant Application Form",
+  "schema": 1,
+  "sources": [
+    "https://form.jotform.com/SWCFoundation/2026-2027-mini-grant-application"
+  ],
+  "updated": 1790785473.9860811
+}

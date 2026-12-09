@@ -1,0 +1,85 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Multi-step grant report</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem; max-width: 40rem; }
+  .step { display: none; }
+  .step.active { display: block; }
+  .row { margin: .7rem 0; }
+  .err { color: #a00; font-size: .85rem; }
+  label { display: inline-block; min-width: 12rem; }
+</style>
+
+<form id="report">
+  <section class="step active" data-step="1">
+    <h2>Step 1 — Contact</h2>
+    <div class="row">
+      <label for="contact">Contact name</label>
+      <input id="contact" name="contact" required>
+    </div>
+    <div class="row">
+      <label for="phone">Organization phone</label>
+      <input id="phone" name="phone" type="tel" placeholder="(000) 000-0000" required>
+    </div>
+    <div class="row">
+      <label for="completed">Project completion date</label>
+      <input id="completed" name="completed" placeholder="MM-DD-YYYY" required>
+    </div>
+    <p class="err" id="err1" role="alert"></p>
+    <button type="button" class="next">Next</button>
+  </section>
+
+  <section class="step" data-step="2">
+    <h2>Step 2 — Project</h2>
+    <div class="row">
+      <label for="project">Project title</label>
+      <input id="project" name="project" required>
+    </div>
+    <div class="row">
+      <label for="participants">Participants</label>
+      <input id="participants" name="participants" type="number">
+    </div>
+    <p class="err" id="err2" role="alert"></p>
+    <button type="button" class="next">Next</button>
+  </section>
+
+  <section class="step" data-step="3">
+    <h2>Step 3 — Budget</h2>
+    <div class="row">
+      <label for="spent">Amount spent</label>
+      <input id="spent" name="spent" type="number">
+    </div>
+    <div class="row">
+      <label for="notes">Notes</label>
+      <textarea id="notes" name="notes"></textarea>
+    </div>
+    <!-- The last step's control SUBMITS. Advancing must never press it. -->
+    <button type="submit" id="send">Submit report</button>
+  </section>
+</form>
+
+<script>
+  // Validation the way a form builder ships it: Next refuses to move while a
+  // required field on this step is empty, and says which one.
+  document.querySelectorAll('.next').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const step = btn.closest('.step');
+      const bad = [...step.querySelectorAll('[required]')].filter(el => !el.value.trim());
+      const err = step.querySelector('.err');
+      if (bad.length) {
+        err.textContent = bad[0].previousElementSibling.textContent + ': This field is required.';
+        return;
+      }
+      err.textContent = '';
+      const next = step.nextElementSibling;
+      if (next && next.classList.contains('step')) {
+        step.classList.remove('active');
+        next.classList.add('active');
+      }
+    });
+  });
+  document.getElementById('report').addEventListener('submit', ev => {
+    ev.preventDefault();
+    document.title = 'SUBMITTED';     // a tripwire for the tests
+  });
+</script>

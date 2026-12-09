@@ -1,0 +1,39 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_ec60fb772e232ea8ef7c69db",
+  "source": "corpus/mutation/rdn-d69-recreation-grant-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/rdn-d69-recreation-grant-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/rdn-d69-recreation-grant-scan-150.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "p1_slot",
+        "read_back": false,
+        "value": false
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 1,
+      "fingerprint": "g1_ec60fb772e232ea8ef7c69db",
+      "source": "corpus/mutation/rdn-d69-recreation-grant-scan-150.pdf",
+      "title": "rdn-d69-recreation-grant-scan-150"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "p1_slot": "interview"
+    },
+    "submitted": true,
+    "warnings": []
+  }
+}

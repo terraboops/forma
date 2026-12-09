@@ -1,0 +1,367 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_05fb0e19227fee62114bea85",
+  "source": "https://form.jotform.com/260226150826148",
+  "summary": {
+    "commit": {
+      "submitted": false,
+      "url": "https://form.jotform.com/260226150826148"
+    },
+    "failed": [
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q22_programStart[month]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q22_programStart[day]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q22_programStart[year]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q23_programEnd[month]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q23_programEnd[day]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q23_programEnd[year]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "website"
+      }
+    ],
+    "filled": [
+      {
+        "key": "q4_applicant",
+        "read_back": "Avery Lindqvist",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "key": "q5_contactPerson[first]",
+        "read_back": "Avery",
+        "value": "Avery"
+      },
+      {
+        "key": "q5_contactPerson[last]",
+        "read_back": "Lindqvist",
+        "value": "Lindqvist"
+      },
+      {
+        "key": "q6_applicantsTax",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q47_ustaMember",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q7_mailingAddress[addr_line1]",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "q7_mailingAddress[addr_line2]",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "q7_mailingAddress[city]",
+        "read_back": "Nelson",
+        "value": "Nelson"
+      },
+      {
+        "key": "q7_mailingAddress[state]",
+        "read_back": "BC",
+        "value": "BC"
+      },
+      {
+        "key": "q7_mailingAddress[postal]",
+        "read_back": "V1L 4K5",
+        "value": "V1L 4K5"
+      },
+      {
+        "key": "q7_mailingAddress[country]",
+        "read_back": "Canada",
+        "value": "Canada"
+      },
+      {
+        "key": "q8_phone[area]",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "q8_phone[phone]",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "q9_email9",
+        "read_back": "avery@kootenayriversidearts.ca",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "key": "q11_weWish11",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q10_whatType",
+        "read_back": "Underserved Youth",
+        "value": "Underserved Youth"
+      },
+      {
+        "key": "q10_whatType[other]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q13_numberPlaying",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q42_numberPlaying42",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q14_numberOn",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q15_whatGeographic",
+        "read_back": "Nelson",
+        "value": "Nelson"
+      },
+      {
+        "key": "q16_howMany16",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q17_howMany",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q43_howMany43",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q48_haveYou48",
+        "read_back": "Yes",
+        "value": "Yes"
+      },
+      {
+        "key": "q18_whoWill18[first]",
+        "read_back": "Avery",
+        "value": "Avery"
+      },
+      {
+        "key": "q18_whoWill18[last]",
+        "read_back": "Lindqvist",
+        "value": "Lindqvist"
+      },
+      {
+        "key": "q19_whatAre",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q20_whatAre20",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "lite_mode_22",
+        "read_back": "11-01-2026",
+        "value": "11-01-2026"
+      },
+      {
+        "key": "lite_mode_23",
+        "read_back": "03-31-2027",
+        "value": "03-31-2027"
+      },
+      {
+        "key": "q21_willThe",
+        "read_back": "Yes",
+        "value": "Yes"
+      },
+      {
+        "key": "q24_howMuch",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q26_programOverview",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q51_isThis",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q34_useOf",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q33_facilityProgram",
+        "read_back": "2026-09-26",
+        "value": "2026-09-26"
+      },
+      {
+        "key": "q32_targetedAudience32",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q31_whatAre31",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q30_pleaseDescribe",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q29_describeHow",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q28_howWill",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q27_budgetFor27",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "file",
+        "read_back": 1,
+        "value": "corpus/attachments/budget.pdf"
+      },
+      {
+        "key": "q45_clickTo[0][]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q45_clickTo[0][]#51",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q45_clickTo[1][]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q45_clickTo[1][]#53",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q45_clickTo[2][]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q45_clickTo[2][]#55",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      }
+    ],
+    "form": {
+      "channel": "web",
+      "fields": 57,
+      "fingerprint": "f1_05fb0e19227fee62114bea85",
+      "source": "https://form.jotform.com/260226150826148",
+      "title": "2026 SCTF Community Program Grant"
+    },
+    "needs_signature": [],
+    "ok": false,
+    "recognition_score": 0.018,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "file": "attachment",
+      "lite_mode_22": "interview",
+      "lite_mode_23": "interview",
+      "q10_whatType": "interview",
+      "q10_whatType[other]": "interview",
+      "q11_weWish11": "interview",
+      "q13_numberPlaying": "interview",
+      "q14_numberOn": "interview",
+      "q15_whatGeographic": "interview",
+      "q16_howMany16": "interview",
+      "q17_howMany": "interview",
+      "q18_whoWill18[first]": "interview",
+      "q18_whoWill18[last]": "interview",
+      "q19_whatAre": "interview",
+      "q20_whatAre20": "interview",
+      "q21_willThe": "interview",
+      "q22_programStart[day]": "interview",
+      "q22_programStart[month]": "interview",
+      "q22_programStart[year]": "interview",
+      "q23_programEnd[day]": "interview",
+      "q23_programEnd[month]": "interview",
+      "q23_programEnd[year]": "interview",
+      "q24_howMuch": "interview",
+      "q26_programOverview": "interview",
+      "q27_budgetFor27": "interview",
+      "q28_howWill": "interview",
+      "q29_describeHow": "interview",
+      "q30_pleaseDescribe": "interview",
+      "q31_whatAre31": "interview",
+      "q32_targetedAudience32": "interview",
+      "q33_facilityProgram": "interview",
+      "q34_useOf": "interview",
+      "q42_numberPlaying42": "interview",
+      "q43_howMany43": "interview",
+      "q45_clickTo[0][]": "interview",
+      "q45_clickTo[0][]#51": "interview",
+      "q45_clickTo[1][]": "interview",
+      "q45_clickTo[1][]#53": "interview",
+      "q45_clickTo[2][]": "interview",
+      "q45_clickTo[2][]#55": "interview",
+      "q47_ustaMember": "interview",
+      "q48_haveYou48": "interview",
+      "q4_applicant": "interview",
+      "q51_isThis": "interview",
+      "q5_contactPerson[first]": "interview",
+      "q5_contactPerson[last]": "interview",
+      "q6_applicantsTax": "interview",
+      "q7_mailingAddress[addr_line1]": "interview",
+      "q7_mailingAddress[addr_line2]": "interview",
+      "q7_mailingAddress[city]": "interview",
+      "q7_mailingAddress[country]": "interview",
+      "q7_mailingAddress[postal]": "interview",
+      "q7_mailingAddress[state]": "interview",
+      "q8_phone[area]": "interview",
+      "q8_phone[phone]": "interview",
+      "q9_email9": "interview",
+      "website": "interview"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

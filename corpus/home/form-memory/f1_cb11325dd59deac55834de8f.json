@@ -1,0 +1,88 @@
+{
+  "channel": "web",
+  "created": 1790785359.823124,
+  "field_keys": [
+    "s",
+    "s#1",
+    "input_10",
+    "input_1.3",
+    "input_1.6",
+    "input_2",
+    "input_6",
+    "input_5",
+    "input_9",
+    "input_3",
+    "g-recaptcha-response"
+  ],
+  "fills": 1,
+  "fingerprint": "f1_cb11325dd59deac55834de8f",
+  "geometry": [],
+  "mappings": {
+    "input_1.3": {
+      "fact_key": "form.first",
+      "hits": 1,
+      "label": "First",
+      "updated": 1790785359.834744
+    },
+    "input_1.6": {
+      "fact_key": "form.last",
+      "hits": 1,
+      "label": "Last",
+      "updated": 1790785359.837451
+    },
+    "input_10": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "Email",
+      "updated": 1790785359.831981
+    },
+    "input_2": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "Email*",
+      "updated": 1790785359.84044
+    },
+    "input_3": {
+      "fact_key": "form.message",
+      "hits": 1,
+      "label": "Message*",
+      "updated": 1790785359.8511
+    },
+    "input_5": {
+      "fact_key": "form.community_of_residence",
+      "hits": 1,
+      "label": "Community of Residence",
+      "updated": 1790785359.8456802
+    },
+    "input_6": {
+      "fact_key": "person.phone",
+      "hits": 1,
+      "label": "Phone",
+      "updated": 1790785359.843043
+    },
+    "input_9": {
+      "fact_key": "form.subject",
+      "hits": 1,
+      "label": "Subject",
+      "updated": 1790785359.8483388
+    },
+    "s": {
+      "fact_key": "form.search",
+      "hits": 1,
+      "label": "Search",
+      "updated": 1790785359.826388
+    },
+    "s#1": {
+      "fact_key": "form.search",
+      "hits": 1,
+      "label": "Search",
+      "updated": 1790785359.829144
+    }
+  },
+  "name": "Contact Us - Columbia Basin Trust",
+  "schema": 1,
+  "sources": [
+    "https://ourtrust.org/contact-us/"
+  ],
+  "updated": 1790785359.851101
+}

@@ -1,0 +1,18 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Server-driven wizard</title>
+<form id="w">
+  <label for="applicant">Applicant</label><input id="applicant" name="applicant">
+  <button type="button" class="next">Next</button>
+  <!-- later steps are rendered by the server, so they are not here at all -->
+  <div id="later" style="display:none">
+    <label for="plate">Plate number</label><input id="plate" name="plate">
+  </div>
+</form>
+<script>
+  // The shape of an XForms wizard: Next posts to the server and waits for the
+  // next screen. Offline the post goes nowhere and the page simply stays.
+  document.querySelector('.next').addEventListener('click', () => {
+    fetch('/xforms-server', {method: 'POST', body: 'next'}).catch(() => {});
+  });
+</script>

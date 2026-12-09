@@ -1,0 +1,324 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_3020bb93472d74a6316d14dd",
+  "source": "corpus/mutation/rc1-e-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/rc1-e-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/rc1-e-scan-150.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "and_certain_program_accounts",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "purposes_of_you_are_already_registered",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "purposes_go_to",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "and_you_are_registering_for_gst_hst",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "want_to_register_for_bn_part",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "gst_hst_rt_following_pat_b_program",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "payroll_deductions_rp_part_i",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "corporation_income_tax_rc_part_d",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "talormation_retum_rz_parte",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "charity_rr_pant_f",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "partnership_trust_corporation_other_specity",
+        "read_back": "Nelson",
+        "value": "Nelson"
+      },
+      {
+        "key": "part_at_ownership_type_and_operation",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "individual",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "partnership",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "trust",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "corporation",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "other_specity",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "ne",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "copy_of_the_certificate_of_incorporation",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "sole_proprietor",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_2",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_3",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "society_sole_proprietor_i",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_4",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_5",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_6",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_7",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_8",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_9",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_10",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_11",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_12",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_13",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_14",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "hospital_religious_body",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "employer_sponsored_financial_institution_plan",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "diplomat_union",
+        "read_back": false,
+        "value": false
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 38,
+      "fingerprint": "g1_3020bb93472d74a6316d14dd",
+      "source": "corpus/mutation/rc1-e-scan-150.pdf",
+      "title": "rc1-e-scan-150"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {
+      "and_certain_program_accounts": {
+        "changed": true,
+        "changed_pixels": 5216,
+        "key": "and_certain_program_accounts",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society ; |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          461.2,
+          78.6,
+          606.2,
+          93.7
+        ],
+        "similarity": 1.0
+      },
+      "part_at_ownership_type_and_operation": {
+        "changed": true,
+        "changed_pixels": 6230,
+        "key": "part_at_ownership_type_and_operation",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          273.0,
+          449.0,
+          430.8,
+          465.0
+        ],
+        "similarity": 1.0
+      },
+      "partnership_trust_corporation_other_specity": {
+        "changed": true,
+        "changed_pixels": 1452,
+        "key": "partnership_trust_corporation_other_specity",
+        "legible": true,
+        "ocr_ink_only": "Nelson |",
+        "ocr_raw": "Nelson |",
+        "ocr_text": "Nelson |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          450.6,
+          494.5,
+          496.7,
+          510.5
+        ],
+        "similarity": 1.0
+      }
+    },
+    "skipped": [],
+    "sources": {
+      "and_certain_program_accounts": "interview",
+      "and_you_are_registering_for_gst_hst": "interview",
+      "charity_rr_pant_f": "interview",
+      "copy_of_the_certificate_of_incorporation": "interview",
+      "corporation": "interview",
+      "corporation_income_tax_rc_part_d": "interview",
+      "diplomat_union": "interview",
+      "employer_sponsored_financial_institution_plan": "interview",
+      "gst_hst_rt_following_pat_b_program": "interview",
+      "hospital_religious_body": "interview",
+      "individual": "interview",
+      "ne": "interview",
+      "other_specity": "interview",
+      "p2_slot": "interview",
+      "p2_slot_10": "interview",
+      "p2_slot_11": "interview",
+      "p2_slot_12": "interview",
+      "p2_slot_13": "interview",
+      "p2_slot_14": "interview",
+      "p2_slot_2": "interview",
+      "p2_slot_3": "interview",
+      "p2_slot_4": "interview",
+      "p2_slot_5": "interview",
+      "p2_slot_6": "interview",
+      "p2_slot_7": "interview",
+      "p2_slot_8": "interview",
+      "p2_slot_9": "interview",
+      "part_at_ownership_type_and_operation": "interview",
+      "partnership": "interview",
+      "partnership_trust_corporation_other_specity": "interview",
+      "payroll_deductions_rp_part_i": "interview",
+      "purposes_go_to": "interview",
+      "purposes_of_you_are_already_registered": "interview",
+      "society_sole_proprietor_i": "interview",
+      "sole_proprietor": "interview",
+      "talormation_retum_rz_parte": "interview",
+      "trust": "interview",
+      "want_to_register_for_bn_part": "interview"
+    },
+    "submitted": true,
+    "warnings": [
+      {
+        "key": "and_certain_program_accounts",
+        "warning": "shrank text to 9.1pt to fit a 135pt line"
+      }
+    ]
+  }
+}

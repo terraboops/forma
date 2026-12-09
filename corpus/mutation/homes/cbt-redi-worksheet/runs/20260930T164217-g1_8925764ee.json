@@ -1,0 +1,39 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_8925764ee2614a02c8c42881",
+  "source": "corpus/mutation/cbt-redi-worksheet-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/cbt-redi-worksheet-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/cbt-redi-worksheet-scan-150.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "details",
+        "read_back": false,
+        "value": false
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 1,
+      "fingerprint": "g1_8925764ee2614a02c8c42881",
+      "source": "corpus/mutation/cbt-redi-worksheet-scan-150.pdf",
+      "title": "cbt-redi-worksheet-scan-150"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "details": "interview"
+    },
+    "submitted": true,
+    "warnings": []
+  }
+}

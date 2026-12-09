@@ -1,0 +1,243 @@
+[
+  {
+    "extra_causes": {
+      "prose or instruction block": 13,
+      "author's silence: a column boxed on another row": 29,
+      "section heading band": 9,
+      "a rule with nothing to caption it": 1,
+      "near boxes but not on their line": 3,
+      "row the author boxed elsewhere": 3,
+      "text sits on it": 7,
+      "printed reference table": 3,
+      "a row answered by ticking, not writing": 2
+    },
+    "form": "rc1-e",
+    "author_boxes": 163,
+    "forma_blanks": 218,
+    "matched": 148,
+    "missed": 15,
+    "extra": 70,
+    "recall": 0.908,
+    "precision": 0.679,
+    "missed_sample": [
+      [
+        3,
+        406,
+        590,
+        248.0
+      ],
+      [
+        5,
+        76,
+        404,
+        629.0
+      ],
+      [
+        5,
+        406,
+        590,
+        629.0
+      ],
+      [
+        7,
+        22,
+        590,
+        170.0
+      ],
+      [
+        7,
+        508,
+        590,
+        260.0
+      ],
+      [
+        7,
+        508,
+        590,
+        320.0
+      ]
+    ],
+    "extra_sample": [
+      [
+        1,
+        20,
+        592,
+        722.0
+      ],
+      [
+        2,
+        519,
+        555,
+        324.5
+      ],
+      [
+        2,
+        555,
+        591,
+        324.5
+      ],
+      [
+        2,
+        555,
+        592,
+        207.5
+      ],
+      [
+        2,
+        483,
+        519,
+        207.5
+      ],
+      [
+        2,
+        489,
+        592,
+        447.5
+      ]
+    ]
+  },
+  {
+    "extra_causes": {
+      "prose or instruction block": 1,
+      "author's silence: a column boxed on another row": 5,
+      "near boxes but not on their line": 4,
+      "section heading band": 2,
+      "a rule with nothing to caption it": 2,
+      "a row answered by ticking, not writing": 1
+    },
+    "form": "t1044-e",
+    "author_boxes": 56,
+    "forma_blanks": 69,
+    "matched": 54,
+    "missed": 2,
+    "extra": 15,
+    "recall": 0.964,
+    "precision": 0.783,
+    "missed_sample": [
+      [
+        0,
+        304,
+        377,
+        329.0
+      ],
+      [
+        1,
+        25,
+        587,
+        226.6
+      ]
+    ],
+    "extra_sample": [
+      [
+        0,
+        450,
+        588,
+        183.5
+      ],
+      [
+        0,
+        18,
+        303,
+        297.5
+      ],
+      [
+        0,
+        387,
+        594,
+        510.5
+      ],
+      [
+        0,
+        144,
+        378,
+        204.5
+      ],
+      [
+        0,
+        282,
+        594,
+        369.5
+      ],
+      [
+        1,
+        294,
+        444,
+        597.5
+      ]
+    ]
+  },
+  {
+    "extra_causes": {
+      "near boxes but not on their line": 14,
+      "prose or instruction block": 6,
+      "author's silence: a column boxed on another row": 4,
+      "section heading band": 3
+    },
+    "form": "t2-e",
+    "author_boxes": 231,
+    "forma_blanks": 255,
+    "matched": 228,
+    "missed": 3,
+    "extra": 27,
+    "recall": 0.987,
+    "precision": 0.894,
+    "missed_sample": [
+      [
+        0,
+        372,
+        395,
+        179.0
+      ],
+      [
+        8,
+        106,
+        116,
+        479.0
+      ],
+      [
+        8,
+        472,
+        482,
+        743.0
+      ]
+    ],
+    "extra_sample": [
+      [
+        0,
+        372,
+        444,
+        162.5
+      ],
+      [
+        0,
+        264,
+        372,
+        162.5
+      ],
+      [
+        0,
+        468,
+        591,
+        138.5
+      ],
+      [
+        0,
+        156,
+        292,
+        291.5
+      ],
+      [
+        0,
+        156,
+        292,
+        423.5
+      ],
+      [
+        0,
+        156,
+        292,
+        546.5
+      ]
+    ]
+  }
+]

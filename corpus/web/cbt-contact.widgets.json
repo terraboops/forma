@@ -1,0 +1,7 @@
+{
+  "page": "https://ourtrust.org/contact-us/",
+  "widgets": {
+    "https://www.google.com/recaptcha/enterprise/anchor": "cbt-contact.widget0.html"
+  },
+  "assets": {}
+}

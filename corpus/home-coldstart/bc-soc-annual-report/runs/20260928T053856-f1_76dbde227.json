@@ -1,0 +1,761 @@
+{
+  "channel": "pdf",
+  "fingerprint": "f1_76dbde227273fb1a341a4e14",
+  "harvest": {
+    "counts": {
+      "conflict": 0,
+      "new": 82,
+      "same": 0
+    },
+    "empty_fields": 11,
+    "form": {
+      "channel": "pdf",
+      "fingerprint": "f1_76dbde227273fb1a341a4e14",
+      "source": "corpus/out/bc-soc-annual-report-filled.pdf",
+      "title": "Annual Report"
+    },
+    "learned": [
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_386",
+        "field_key": "Text Field 386",
+        "label": "Text Field 386",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_105",
+        "field_key": "Text Field 105",
+        "label": "Text Field 105",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_387",
+        "field_key": "Text Field 387",
+        "label": "Text Field 387",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_384",
+        "field_key": "Text Field 384",
+        "label": "Text Field 384",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_388",
+        "field_key": "Text Field 388",
+        "label": "Text Field 388",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_389",
+        "field_key": "Text Field 389",
+        "label": "Text Field 389",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_390",
+        "field_key": "Text Field 390",
+        "label": "Text Field 390",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_392",
+        "field_key": "Text Field 392",
+        "label": "Text Field 392",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_394",
+        "field_key": "Text Field 394",
+        "label": "Text Field 394",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_391",
+        "field_key": "Text Field 391",
+        "label": "Text Field 391",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_393",
+        "field_key": "Text Field 393",
+        "label": "Text Field 393",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_395",
+        "field_key": "Text Field 395",
+        "label": "Text Field 395",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1025",
+        "field_key": "Text Field 1025",
+        "label": "Text Field 1025",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1044",
+        "field_key": "Text Field 1044",
+        "label": "Text Field 1044",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_69",
+        "field_key": "Text Field 69",
+        "label": "Text Field 69",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_70",
+        "field_key": "Text Field 70",
+        "label": "Text Field 70",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_403",
+        "field_key": "Text Field 403",
+        "label": "Text Field 403",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_406",
+        "field_key": "Text Field 406",
+        "label": "Text Field 406",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_409",
+        "field_key": "Text Field 409",
+        "label": "Text Field 409",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_71",
+        "field_key": "Text Field 71",
+        "label": "Text Field 71",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1026",
+        "field_key": "Text Field 1026",
+        "label": "Text Field 1026",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1045",
+        "field_key": "Text Field 1045",
+        "label": "Text Field 1045",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_72",
+        "field_key": "Text Field 72",
+        "label": "Text Field 72",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_73",
+        "field_key": "Text Field 73",
+        "label": "Text Field 73",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_404",
+        "field_key": "Text Field 404",
+        "label": "Text Field 404",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_407",
+        "field_key": "Text Field 407",
+        "label": "Text Field 407",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_4010",
+        "field_key": "Text Field 4010",
+        "label": "Text Field 4010",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_74",
+        "field_key": "Text Field 74",
+        "label": "Text Field 74",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1028",
+        "field_key": "Text Field 1028",
+        "label": "Text Field 1028",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_208",
+        "field_key": "Text Field 208",
+        "label": "Text Field 208",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_475",
+        "field_key": "Text Field 475",
+        "label": "Text Field 475",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1029",
+        "field_key": "Text Field 1029",
+        "label": "Text Field 1029",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_209",
+        "field_key": "Text Field 209",
+        "label": "Text Field 209",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_476",
+        "field_key": "Text Field 476",
+        "label": "Text Field 476",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1030",
+        "field_key": "Text Field 1030",
+        "label": "Text Field 1030",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_2010",
+        "field_key": "Text Field 2010",
+        "label": "Text Field 2010",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_477",
+        "field_key": "Text Field 477",
+        "label": "Text Field 477",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1031",
+        "field_key": "Text Field 1031",
+        "label": "Text Field 1031",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_2011",
+        "field_key": "Text Field 2011",
+        "label": "Text Field 2011",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_478",
+        "field_key": "Text Field 478",
+        "label": "Text Field 478",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_415",
+        "field_key": "Text Field 415",
+        "label": "Text Field 415",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_474",
+        "field_key": "Text Field 474",
+        "label": "Text Field 474",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_419",
+        "field_key": "Text Field 419",
+        "label": "Text Field 419",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_420",
+        "field_key": "Text Field 420",
+        "label": "Text Field 420",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_421",
+        "field_key": "Text Field 421",
+        "label": "Text Field 421",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1058",
+        "field_key": "Text Field 1058",
+        "label": "Text Field 1058",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_458",
+        "field_key": "Text Field 458",
+        "label": "Text Field 458",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_459",
+        "field_key": "Text Field 459",
+        "label": "Text Field 459",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_461",
+        "field_key": "Text Field 461",
+        "label": "Text Field 461",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_460",
+        "field_key": "Text Field 460",
+        "label": "Text Field 460",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1027",
+        "field_key": "Text Field 1027",
+        "label": "Text Field 1027",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1046",
+        "field_key": "Text Field 1046",
+        "label": "Text Field 1046",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_75",
+        "field_key": "Text Field 75",
+        "label": "Text Field 75",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_76",
+        "field_key": "Text Field 76",
+        "label": "Text Field 76",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_4011",
+        "field_key": "Text Field 4011",
+        "label": "Text Field 4011",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_4012",
+        "field_key": "Text Field 4012",
+        "label": "Text Field 4012",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_4013",
+        "field_key": "Text Field 4013",
+        "label": "Text Field 4013",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_77",
+        "field_key": "Text Field 77",
+        "label": "Text Field 77",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1032",
+        "field_key": "Text Field 1032",
+        "label": "Text Field 1032",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1047",
+        "field_key": "Text Field 1047",
+        "label": "Text Field 1047",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_78",
+        "field_key": "Text Field 78",
+        "label": "Text Field 78",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_79",
+        "field_key": "Text Field 79",
+        "label": "Text Field 79",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_4014",
+        "field_key": "Text Field 4014",
+        "label": "Text Field 4014",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_4015",
+        "field_key": "Text Field 4015",
+        "label": "Text Field 4015",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_4016",
+        "field_key": "Text Field 4016",
+        "label": "Text Field 4016",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_80",
+        "field_key": "Text Field 80",
+        "label": "Text Field 80",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1033",
+        "field_key": "Text Field 1033",
+        "label": "Text Field 1033",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1048",
+        "field_key": "Text Field 1048",
+        "label": "Text Field 1048",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_81",
+        "field_key": "Text Field 81",
+        "label": "Text Field 81",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_82",
+        "field_key": "Text Field 82",
+        "label": "Text Field 82",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_4017",
+        "field_key": "Text Field 4017",
+        "label": "Text Field 4017",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_4018",
+        "field_key": "Text Field 4018",
+        "label": "Text Field 4018",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_4019",
+        "field_key": "Text Field 4019",
+        "label": "Text Field 4019",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_83",
+        "field_key": "Text Field 83",
+        "label": "Text Field 83",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1034",
+        "field_key": "Text Field 1034",
+        "label": "Text Field 1034",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_1049",
+        "field_key": "Text Field 1049",
+        "label": "Text Field 1049",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_84",
+        "field_key": "Text Field 84",
+        "label": "Text Field 84",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_85",
+        "field_key": "Text Field 85",
+        "label": "Text Field 85",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_4020",
+        "field_key": "Text Field 4020",
+        "label": "Text Field 4020",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_4021",
+        "field_key": "Text Field 4021",
+        "label": "Text Field 4021",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_4022",
+        "field_key": "Text Field 4022",
+        "label": "Text Field 4022",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text_field_86",
+        "field_key": "Text Field 86",
+        "label": "Text Field 86",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      }
+    ],
+    "rejected": [],
+    "reviewed": true
+  },
+  "source": "corpus/out/bc-soc-annual-report-filled.pdf"
+}

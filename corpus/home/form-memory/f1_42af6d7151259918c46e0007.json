@@ -1,0 +1,84 @@
+{
+  "channel": "web",
+  "created": 1790785608.996856,
+  "field_keys": [
+    "q",
+    "q#1",
+    "q#2",
+    "q#3",
+    "input_8",
+    "input_1.1",
+    "input_1.2",
+    "input_1.3",
+    "input_1.4",
+    "input_4",
+    "input_3",
+    "input_5",
+    "g-recaptcha-response"
+  ],
+  "fills": 1,
+  "fingerprint": "f1_42af6d7151259918c46e0007",
+  "geometry": [],
+  "mappings": {
+    "input_1.1": {
+      "fact_key": "form.general_granting_updates",
+      "hits": 1,
+      "label": "General Granting Updates",
+      "updated": 1790785609.024727
+    },
+    "input_1.2": {
+      "fact_key": "form.level_bipoc_grants",
+      "hits": 1,
+      "label": "LEVEL BIPOC Grants",
+      "updated": 1790785609.033067
+    },
+    "input_1.3": {
+      "fact_key": "form.neighbourhood_small_grants",
+      "hits": 1,
+      "label": "Neighbourhood Small Grants",
+      "updated": 1790785609.041255
+    },
+    "input_1.4": {
+      "fact_key": "form.vancouver_foundation_magazine_-_digital",
+      "hits": 1,
+      "label": "Vancouver Foundation Magazine - Digital",
+      "updated": 1790785609.049053
+    },
+    "input_3": {
+      "fact_key": "form.last_name_required",
+      "hits": 1,
+      "label": "Last Name(Required)",
+      "updated": 1790785609.064578
+    },
+    "input_4": {
+      "fact_key": "form.first_name_required",
+      "hits": 1,
+      "label": "First Name(Required)",
+      "updated": 1790785609.056829
+    },
+    "input_5": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "Email(Required)",
+      "updated": 1790785609.072444
+    },
+    "input_8": {
+      "fact_key": "org.website",
+      "hits": 1,
+      "label": "URL",
+      "updated": 1790785609.016141
+    },
+    "q": {
+      "fact_key": "form.search_from_the_website",
+      "hits": 1,
+      "label": "Search from the Website",
+      "updated": 1790785609.007294
+    }
+  },
+  "name": "Grant Seekers | Vancouver Foundation",
+  "schema": 1,
+  "sources": [
+    "https://www.vancouverfoundation.ca/grant-seekers/"
+  ],
+  "updated": 1790785609.072445
+}

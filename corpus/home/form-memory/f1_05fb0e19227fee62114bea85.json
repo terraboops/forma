@@ -1,0 +1,368 @@
+{
+  "channel": "web",
+  "created": 1790785467.3385339,
+  "field_keys": [
+    "q4_applicant",
+    "q5_contactPerson[first]",
+    "q5_contactPerson[last]",
+    "q6_applicantsTax",
+    "q47_ustaMember",
+    "q7_mailingAddress[addr_line1]",
+    "q7_mailingAddress[addr_line2]",
+    "q7_mailingAddress[city]",
+    "q7_mailingAddress[state]",
+    "q7_mailingAddress[postal]",
+    "q7_mailingAddress[country]",
+    "q8_phone[area]",
+    "q8_phone[phone]",
+    "q9_email9",
+    "q11_weWish11",
+    "q10_whatType",
+    "q10_whatType[other]",
+    "q13_numberPlaying",
+    "q42_numberPlaying42",
+    "q14_numberOn",
+    "q15_whatGeographic",
+    "q16_howMany16",
+    "q17_howMany",
+    "q43_howMany43",
+    "q48_haveYou48",
+    "q18_whoWill18[first]",
+    "q18_whoWill18[last]",
+    "q19_whatAre",
+    "q20_whatAre20",
+    "q22_programStart[month]",
+    "q22_programStart[day]",
+    "q22_programStart[year]",
+    "lite_mode_22",
+    "q23_programEnd[month]",
+    "q23_programEnd[day]",
+    "q23_programEnd[year]",
+    "lite_mode_23",
+    "q21_willThe",
+    "q24_howMuch",
+    "q26_programOverview",
+    "q51_isThis",
+    "q34_useOf",
+    "q33_facilityProgram",
+    "q32_targetedAudience32",
+    "q31_whatAre31",
+    "q30_pleaseDescribe",
+    "q29_describeHow",
+    "q28_howWill",
+    "q27_budgetFor27",
+    "file",
+    "q45_clickTo[0][]",
+    "q45_clickTo[0][]#51",
+    "q45_clickTo[1][]",
+    "q45_clickTo[1][]#53",
+    "q45_clickTo[2][]",
+    "q45_clickTo[2][]#55",
+    "website"
+  ],
+  "fills": 1,
+  "fingerprint": "f1_05fb0e19227fee62114bea85",
+  "geometry": [],
+  "mappings": {
+    "lite_mode_22": {
+      "fact_key": "form.program_start_date_date",
+      "hits": 1,
+      "label": "Program Start Date* Date",
+      "updated": 1790785467.45819
+    },
+    "lite_mode_23": {
+      "fact_key": "form.program_end_date_date",
+      "hits": 1,
+      "label": "Program End Date* Date",
+      "updated": 1790785467.4623628
+    },
+    "q10_whatType": {
+      "fact_key": "form.underserved_youth",
+      "hits": 1,
+      "label": "Underserved Youth",
+      "updated": 1790785467.400681
+    },
+    "q10_whatType[other]": {
+      "fact_key": "form.other",
+      "hits": 1,
+      "label": "Other",
+      "updated": 1790785467.4047449
+    },
+    "q11_weWish11": {
+      "fact_key": "form.we_wish_to_apply_for_a______grant_3_000_maximum",
+      "hits": 1,
+      "label": "We wish to apply for a $____ grant ($3,000 maximum)*",
+      "updated": 1790785467.396628
+    },
+    "q13_numberPlaying": {
+      "fact_key": "form.how_many_participants_will_the_program_serve_in_total",
+      "hits": 1,
+      "label": "How many participants will the program serve in total?*",
+      "updated": 1790785467.4087129
+    },
+    "q14_numberOn": {
+      "fact_key": "form.number_of_scholarship_participants",
+      "hits": 1,
+      "label": "Number of scholarship participants*",
+      "updated": 1790785467.416611
+    },
+    "q15_whatGeographic": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "What geographic area (neighborhood, city, county) will the program serve?*",
+      "updated": 1790785467.42062
+    },
+    "q16_howMany16": {
+      "fact_key": "form.how_many_people_will_run_the_program",
+      "hits": 1,
+      "label": "How many people will run the program?*",
+      "updated": 1790785467.424704
+    },
+    "q17_howMany": {
+      "fact_key": "form.how_many_are_paid_staff",
+      "hits": 1,
+      "label": "How many are paid staff? *",
+      "updated": 1790785467.4287202
+    },
+    "q18_whoWill18[first]": {
+      "fact_key": "person.first_name",
+      "hits": 1,
+      "label": "First Name",
+      "updated": 1790785467.440846
+    },
+    "q18_whoWill18[last]": {
+      "fact_key": "person.last_name",
+      "hits": 1,
+      "label": "Last Name",
+      "updated": 1790785467.4451342
+    },
+    "q19_whatAre": {
+      "fact_key": "form.what_are_his_her_credentials_and_expertise_in_managing_programs_of_this_sort",
+      "hits": 1,
+      "label": "What are his/her credentials and expertise in managing programs of this sort?*",
+      "updated": 1790785467.449526
+    },
+    "q20_whatAre20": {
+      "fact_key": "form.what_are_his_her_tennis_credentials_expertise_and_experience",
+      "hits": 1,
+      "label": "What are his/her tennis credentials, expertise, and experience?*",
+      "updated": 1790785467.4537752
+    },
+    "q21_willThe": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785467.4664938
+    },
+    "q24_howMuch": {
+      "fact_key": "form.how_much_of_your_own_organization_s_funds_if_any_do_you_plan_to_invest_in_this_program",
+      "hits": 1,
+      "label": "How much of your own organization's funds, if any, do you plan to invest in this program?*",
+      "updated": 1790785467.470706
+    },
+    "q26_programOverview": {
+      "fact_key": "form.program_overview",
+      "hits": 1,
+      "label": "Program Overview*",
+      "updated": 1790785467.47505
+    },
+    "q27_budgetFor27": {
+      "fact_key": "form.budget_for_the_year_including_revenues_and_expenses._providing_a_clear_financial_budget_is_one_of_the_most_important_parts_of_your_application",
+      "hits": 1,
+      "label": "Budget for the year, including revenues and expenses. Providing a clear financial budget is one of the most important parts of your application.*",
+      "updated": 1790785467.514614
+    },
+    "q28_howWill": {
+      "fact_key": "form.how_will_you_evaluate_measure_the_success_of_your_program",
+      "hits": 1,
+      "label": "How will you evaluate/measure the success of your program?*",
+      "updated": 1790785467.5101938
+    },
+    "q29_describeHow": {
+      "fact_key": "form.describe_how_your_program_will_serve_participants_of_diverse_cultural_or_ethnic_backgrounds",
+      "hits": 1,
+      "label": "Describe how your program will serve participants of diverse cultural or ethnic backgrounds*",
+      "updated": 1790785467.505873
+    },
+    "q30_pleaseDescribe": {
+      "fact_key": "form.please_describe_the_pathway_for_participants_to_other_tennis_programs_including_usta_programs",
+      "hits": 1,
+      "label": "Please describe the pathway for participants to other tennis programs, including USTA programs*",
+      "updated": 1790785467.501539
+    },
+    "q31_whatAre31": {
+      "fact_key": "form.what_are_your_plans_for_program_continuation_and_strategy_for_continued_funding",
+      "hits": 1,
+      "label": "What are your plans for program continuation and strategy for continued funding*",
+      "updated": 1790785467.4970539
+    },
+    "q32_targetedAudience32": {
+      "fact_key": "form.who_is_your_targeted_audience_and_how_will_you_market_this_program_to_them",
+      "hits": 1,
+      "label": "Who is your targeted audience and how will you market this program to them?*",
+      "updated": 1790785467.4925241
+    },
+    "q33_facilityProgram": {
+      "fact_key": "form.facility_program_dates_hours_and_frequency_of_sessions",
+      "hits": 1,
+      "label": "Facility, program dates, hours, and frequency of sessions*",
+      "updated": 1790785467.488105
+    },
+    "q34_useOf": {
+      "fact_key": "form.how_will_the_program_encourage_progression_for_participants_will_they_be_using_size_ability_appropriate_balls_and_racquets_different_sized_courts_and_modifications_please_explain",
+      "hits": 1,
+      "label": "How will the program encourage progression for participants? Will they be using size/ability appropriate balls and racquets, different sized courts and modifications? Please explain.*",
+      "updated": 1790785467.4835122
+    },
+    "q42_numberPlaying42": {
+      "fact_key": "form.number_of_paying_participants",
+      "hits": 1,
+      "label": "Number of paying participants *",
+      "updated": 1790785467.412669
+    },
+    "q43_howMany43": {
+      "fact_key": "form.how_many_are_volunteers",
+      "hits": 1,
+      "label": "How many are volunteers? *",
+      "updated": 1790785467.4326882
+    },
+    "q45_clickTo[0][]": {
+      "fact_key": "form.item_service_item_service",
+      "hits": 1,
+      "label": "Item/Service Item/Service",
+      "updated": 1790785467.519051
+    },
+    "q45_clickTo[0][]#51": {
+      "fact_key": "form.item_service_dollar_value",
+      "hits": 1,
+      "label": "Item/Service Dollar Value",
+      "updated": 1790785467.5234098
+    },
+    "q45_clickTo[1][]": {
+      "fact_key": "form.item_service_item_service",
+      "hits": 1,
+      "label": "Item/Service Item/Service",
+      "updated": 1790785467.5280051
+    },
+    "q45_clickTo[1][]#53": {
+      "fact_key": "form.item_service_dollar_value",
+      "hits": 1,
+      "label": "Item/Service Dollar Value",
+      "updated": 1790785467.532564
+    },
+    "q45_clickTo[2][]": {
+      "fact_key": "form.item_service_item_service",
+      "hits": 1,
+      "label": "Item/Service Item/Service",
+      "updated": 1790785467.536862
+    },
+    "q45_clickTo[2][]#55": {
+      "fact_key": "form.item_service_dollar_value",
+      "hits": 1,
+      "label": "Item/Service Dollar Value",
+      "updated": 1790785467.5412421
+    },
+    "q47_ustaMember": {
+      "fact_key": "form.usta_member_org",
+      "hits": 1,
+      "label": "USTA Member Org #*",
+      "updated": 1790785467.358659
+    },
+    "q48_haveYou48": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785467.436789
+    },
+    "q4_applicant": {
+      "fact_key": "form.applicant",
+      "hits": 1,
+      "label": "Applicant*",
+      "updated": 1790785467.3433301
+    },
+    "q51_isThis": {
+      "fact_key": "form.is_this_a_new_or_existing_program_if_existing_please_indicate_how_long_it_has_been_offered_and_describe_how_it_will_differ_from_past_years",
+      "hits": 1,
+      "label": "Is this a new or existing program? If existing, please indicate how long it has been offered and describe how it will differ from past years.*",
+      "updated": 1790785467.4792378
+    },
+    "q5_contactPerson[first]": {
+      "fact_key": "person.first_name",
+      "hits": 1,
+      "label": "First Name",
+      "updated": 1790785467.347241
+    },
+    "q5_contactPerson[last]": {
+      "fact_key": "person.last_name",
+      "hits": 1,
+      "label": "Last Name",
+      "updated": 1790785467.3511062
+    },
+    "q6_applicantsTax": {
+      "fact_key": "form.applicant_s_tax_id",
+      "hits": 1,
+      "label": "Applicant's Tax ID #*",
+      "updated": 1790785467.3548532
+    },
+    "q7_mailingAddress[addr_line1]": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "Street Address",
+      "updated": 1790785467.362359
+    },
+    "q7_mailingAddress[addr_line2]": {
+      "fact_key": "form.street_address_line_2",
+      "hits": 1,
+      "label": "Street Address Line 2",
+      "updated": 1790785467.366049
+    },
+    "q7_mailingAddress[city]": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "City",
+      "updated": 1790785467.369905
+    },
+    "q7_mailingAddress[country]": {
+      "fact_key": "address.country",
+      "hits": 1,
+      "label": "Country",
+      "updated": 1790785467.381393
+    },
+    "q7_mailingAddress[postal]": {
+      "fact_key": "address.postal_code",
+      "hits": 1,
+      "label": "Postal / Zip Code",
+      "updated": 1790785467.377501
+    },
+    "q7_mailingAddress[state]": {
+      "fact_key": "form.state_province",
+      "hits": 1,
+      "label": "State / Province",
+      "updated": 1790785467.3736682
+    },
+    "q8_phone[area]": {
+      "fact_key": "person.phone",
+      "hits": 1,
+      "label": "Phone* Area Code",
+      "updated": 1790785467.3851678
+    },
+    "q8_phone[phone]": {
+      "fact_key": "person.phone",
+      "hits": 1,
+      "label": "Phone* Phone Number",
+      "updated": 1790785467.388973
+    },
+    "q9_email9": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "E-mail* example@example.com",
+      "updated": 1790785467.392767
+    }
+  },
+  "name": "2026 SCTF Community Program Grant",
+  "schema": 1,
+  "sources": [
+    "https://form.jotform.com/260226150826148"
+  ],
+  "updated": 1790785467.5412428
+}

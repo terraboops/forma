@@ -1,0 +1,43 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_b2f3f1521979a9116fa6ae28",
+  "source": "file://corpus/web/kamloops-scd-grant.html",
+  "summary": {
+    "commit": {
+      "submitted": false,
+      "url": "file://corpus/web/kamloops-scd-grant.html"
+    },
+    "failed": [
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "url"
+      }
+    ],
+    "filled": [
+      {
+        "key": "s",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      }
+    ],
+    "form": {
+      "channel": "web",
+      "fields": 2,
+      "fingerprint": "f1_b2f3f1521979a9116fa6ae28",
+      "source": "file://corpus/web/kamloops-scd-grant.html",
+      "title": "2026 Social and Community Development Grant Application Form | City of Kamloops"
+    },
+    "needs_signature": [],
+    "ok": false,
+    "recognition_score": 0.083,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "s": "interview",
+      "url": "interview"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

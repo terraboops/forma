@@ -1,0 +1,151 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_fe6dea9b88ec998e7bccc275",
+  "source": "https://ircc.canada.ca/english/visit/visas.asp",
+  "summary": {
+    "commit": {
+      "submitted": false,
+      "url": "https://ircc.canada.ca/english/visit/visas.asp"
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "q",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "travel",
+        "read_back": "By air, arriving at a Canadian airport",
+        "value": "By air, arriving at a Canadian airport"
+      },
+      {
+        "key": "canadian_citizen",
+        "read_back": "No, I’m not a Canadian citizen or permanent resident of Canada",
+        "value": "No, I’m not a Canadian citizen or permanent resident of Canada"
+      },
+      {
+        "key": "uspr",
+        "read_back": "Yes",
+        "value": "Yes"
+      },
+      {
+        "key": "purpose_of_travel",
+        "read_back": "Visit as a tourist",
+        "value": "Visit as a tourist"
+      },
+      {
+        "key": "travel_document",
+        "read_back": "Passport",
+        "value": "Passport"
+      },
+      {
+        "key": "lb-filter",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "nonimmigrant_visa",
+        "read_back": "Yes",
+        "value": "Yes"
+      },
+      {
+        "key": "travel_document_israel",
+        "read_back": "Yes",
+        "value": "Yes"
+      },
+      {
+        "key": "travel_document_romania",
+        "read_back": "Yes",
+        "value": "Yes"
+      },
+      {
+        "key": "travel_document_taiwan",
+        "read_back": "Yes",
+        "value": "Yes"
+      },
+      {
+        "key": "citizenship_uae",
+        "read_back": "Yes",
+        "value": "Yes"
+      },
+      {
+        "key": "transit",
+        "read_back": "By air, between 2 international flights at Canadian airports",
+        "value": "By air, between 2 international flights at Canadian airports"
+      },
+      {
+        "key": "transit_length",
+        "read_back": "Yes, and I’m transiting only (I will not visit Canada)",
+        "value": "Yes, and I’m transiting only (I will not visit Canada)"
+      },
+      {
+        "key": "family",
+        "read_back": "Yes, and I plan to visit for 6 months or less",
+        "value": "Yes, and I plan to visit for 6 months or less"
+      },
+      {
+        "key": "study",
+        "read_back": "I’m applying for my first study permit",
+        "value": "I’m applying for my first study permit"
+      },
+      {
+        "key": "work",
+        "read_back": "I’m applying for my first work permit",
+        "value": "I’m applying for my first work permit"
+      },
+      {
+        "key": "study-vi-march2024",
+        "read_back": "My study permit was approved before March 1, 2024",
+        "value": "My study permit was approved before March 1, 2024"
+      },
+      {
+        "key": "work-vi-march2024",
+        "read_back": "My work permit was approved before March 1, 2024",
+        "value": "My work permit was approved before March 1, 2024"
+      },
+      {
+        "key": "details",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      }
+    ],
+    "form": {
+      "channel": "web",
+      "fields": 20,
+      "fingerprint": "f1_fe6dea9b88ec998e7bccc275",
+      "source": "https://ircc.canada.ca/english/visit/visas.asp",
+      "title": "Check if you need a visa or eTA to travel to Canada - Canada.ca"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.045,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "canadian_citizen": "interview",
+      "citizenship_uae": "interview",
+      "details": "interview",
+      "family": "interview",
+      "lb-filter": "interview",
+      "nonimmigrant_visa": "interview",
+      "purpose_of_travel": "interview",
+      "q": "interview",
+      "study": "interview",
+      "study-vi-march2024": "interview",
+      "transit": "interview",
+      "transit_length": "interview",
+      "travel": "interview",
+      "travel_document": "interview",
+      "travel_document_israel": "interview",
+      "travel_document_romania": "interview",
+      "travel_document_taiwan": "interview",
+      "uspr": "interview",
+      "work": "interview",
+      "work-vi-march2024": "interview"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

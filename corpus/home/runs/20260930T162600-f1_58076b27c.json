@@ -1,0 +1,436 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_58076b27c912bebbd3432ae7",
+  "source": "file://corpus/web/rdck-redi-reporting-2023.html",
+  "summary": {
+    "commit": {
+      "submitted": false,
+      "url": "file://corpus/web/rdck-redi-reporting-2023.html"
+    },
+    "failed": [
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q11_contactName"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q12_organizationEmail"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q13_organizationPhone[full]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q312_date[month]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q312_date[day]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q312_date[year]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "lite_mode_312"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q160_areaA"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q161_areaB"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q162_areaC"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q163_areaDlardeau"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q164_areaDkaslo"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q165_areaE"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q166_areaF"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q167_areaGsalmo"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q168_areaH"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q169_areaI"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q170_areaJ"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q171_areaK"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q172_areaK172"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q173_areaK173"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q174_areaK174"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q177_areaK177"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q175_castlegar"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q176_creston"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q178_nelson"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q180_newDenver180"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q181_slocan"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q182_silverton"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q215_totalRedi215"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q244_1"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q245_1245"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q249_2249"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q248_input248"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q246_3"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q250_input250"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q259_4"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q260_input260"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q261_5"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q262_input262"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q285_6"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q263_input263"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q286_7"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q264_input264"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q287_8"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q267_input267"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q288_9"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q266_input266"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q289_10"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q265_input265"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q290_11"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q269_input269"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q291_12"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q268_input268"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q292_13"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q271_input271"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q293_14"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q270_input270"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q294_15"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q273_input273"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q295_16"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q272_input272"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q296_17"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q275_input275"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q297_18"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q274_input274"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q298_19"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q277_input277"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q299_20"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q276_input276"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q300_21"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q279_input279"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q301_22"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q315_input315"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q311_totalExpenses"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q16_pleaseDescribe"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q255_additionalComments"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "file"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q310_name"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "website"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "frame1.access-code"
+      }
+    ],
+    "filled": [],
+    "form": {
+      "channel": "web",
+      "fields": 81,
+      "fingerprint": "f1_58076b27c912bebbd3432ae7",
+      "source": "file://corpus/web/rdck-redi-reporting-2023.html",
+      "title": "2023 ReDi Project Final Financial Report"
+    },
+    "needs_signature": [],
+    "ok": false,
+    "recognition_score": 0.017,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "file": "attachment",
+      "frame1.access-code": "interview",
+      "lite_mode_312": "interview",
+      "q11_contactName": "interview",
+      "q12_organizationEmail": "interview",
+      "q13_organizationPhone[full]": "interview",
+      "q160_areaA": "interview",
+      "q161_areaB": "interview",
+      "q162_areaC": "interview",
+      "q163_areaDlardeau": "interview",
+      "q164_areaDkaslo": "interview",
+      "q165_areaE": "interview",
+      "q166_areaF": "interview",
+      "q167_areaGsalmo": "interview",
+      "q168_areaH": "interview",
+      "q169_areaI": "interview",
+      "q16_pleaseDescribe": "interview",
+      "q170_areaJ": "interview",
+      "q171_areaK": "interview",
+      "q172_areaK172": "interview",
+      "q173_areaK173": "interview",
+      "q174_areaK174": "interview",
+      "q175_castlegar": "interview",
+      "q176_creston": "interview",
+      "q177_areaK177": "interview",
+      "q178_nelson": "interview",
+      "q180_newDenver180": "interview",
+      "q181_slocan": "interview",
+      "q182_silverton": "interview",
+      "q215_totalRedi215": "interview",
+      "q244_1": "interview",
+      "q245_1245": "interview",
+      "q246_3": "interview",
+      "q248_input248": "interview",
+      "q249_2249": "interview",
+      "q250_input250": "interview",
+      "q255_additionalComments": "interview",
+      "q259_4": "interview",
+      "q260_input260": "interview",
+      "q261_5": "interview",
+      "q262_input262": "interview",
+      "q263_input263": "interview",
+      "q264_input264": "interview",
+      "q265_input265": "interview",
+      "q266_input266": "interview",
+      "q267_input267": "interview",
+      "q268_input268": "interview",
+      "q269_input269": "interview",
+      "q270_input270": "interview",
+      "q271_input271": "interview",
+      "q272_input272": "interview",
+      "q273_input273": "interview",
+      "q274_input274": "interview",
+      "q275_input275": "interview",
+      "q276_input276": "interview",
+      "q277_input277": "interview",
+      "q279_input279": "interview",
+      "q285_6": "interview",
+      "q286_7": "interview",
+      "q287_8": "interview",
+      "q288_9": "interview",
+      "q289_10": "interview",
+      "q290_11": "interview",
+      "q291_12": "interview",
+      "q292_13": "interview",
+      "q293_14": "interview",
+      "q294_15": "interview",
+      "q295_16": "interview",
+      "q296_17": "interview",
+      "q297_18": "interview",
+      "q298_19": "interview",
+      "q299_20": "interview",
+      "q300_21": "interview",
+      "q301_22": "interview",
+      "q310_name": "interview",
+      "q311_totalExpenses": "interview",
+      "q312_date[day]": "interview",
+      "q312_date[month]": "interview",
+      "q312_date[year]": "interview",
+      "q315_input315": "interview",
+      "website": "interview"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

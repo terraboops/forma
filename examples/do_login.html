@@ -1,0 +1,11 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Signing in…</title>
+<body style="font:14px system-ui;margin:40px">
+<p id="msg">…</p>
+<script>
+// stands in for "the user types the password by hand"; the SITE sets the cookie.
+document.cookie = 'forma_session=ok; max-age=86400; path=/';
+document.getElementById('msg').textContent = 'signed in';
+</script>
+</body>

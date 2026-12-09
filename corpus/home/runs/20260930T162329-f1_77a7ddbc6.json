@@ -1,0 +1,223 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_77a7ddbc643070cc8ef4a7b8",
+  "source": "https://demo.formstack.com/forms/contact_us",
+  "summary": {
+    "commit": {
+      "submitted": false,
+      "url": "https://demo.formstack.com/forms/contact_us"
+    },
+    "failed": [
+      {
+        "error": "TimeoutError: Locator.fill: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"span:nth-child(2)\").nth(15)\n    - locator resolved to <span tabindex=\"0\" inputmode=\"text\" aria-valuemin=\"1\" role=\"spinbutton\" autocorrect=\"off\" aria-valuemax=\"12\" aria-label=\"Month\" spellcheck=\"false\" aria-readonly=\"false\" aria-disabled=\"false\" autocapitalize=\"none\" aria-valuetext=\"Empty\" contenteditable=\"true\" class=\"sc-jVxTAy sc-jkvfRO bKfTL ftCsuv MuiPickersSectionList-sectionContent MuiPickersInputBase-sectionContent\"></span>\n    - fill(\"09\")\n  - attempting fill action\n    2 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n      - waiting 100ms\n    4 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n      - waiting 500ms\n",
+        "key": "Month"
+      },
+      {
+        "error": "TimeoutError: Locator.fill: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"span:nth-child(2)\").nth(17)\n    - locator resolved to <span tabindex=\"-1\" aria-label=\"Day\" aria-valuemin=\"1\" role=\"spinbutton\" autocorrect=\"off\" aria-valuemax=\"31\" spellcheck=\"false\" inputmode=\"numeric\" aria-readonly=\"false\" aria-disabled=\"false\" autocapitalize=\"none\" aria-valuetext=\"Empty\" contenteditable=\"true\" class=\"sc-jVxTAy sc-jkvfRO bKfTL ftCsuv MuiPickersSectionList-sectionContent MuiPickersInputBase-sectionContent\"></span>\n    - fill(\"26\")\n  - attempting fill action\n    2 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n      - waiting 100ms\n    4 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n      - waiting 500ms\n",
+        "key": "Day"
+      },
+      {
+        "error": "TimeoutError: Locator.fill: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"span:nth-child(2)\").nth(18)\n    - locator resolved to <span tabindex=\"-1\" aria-valuemin=\"0\" aria-label=\"Year\" role=\"spinbutton\" autocorrect=\"off\" spellcheck=\"false\" inputmode=\"numeric\" aria-valuemax=\"9999\" aria-readonly=\"false\" aria-disabled=\"false\" autocapitalize=\"none\" aria-valuetext=\"Empty\" contenteditable=\"true\" class=\"sc-jVxTAy sc-jkvfRO bKfTL ftCsuv MuiPickersSectionList-sectionContent MuiPickersInputBase-sectionContent\"></span>\n    - fill(\"2026\")\n  - attempting fill action\n    2 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n      - waiting 100ms\n    4 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n      - waiting 500ms\n",
+        "key": "Year"
+      },
+      {
+        "error": "TimeoutError: Locator.fill: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"span:nth-child(2)\").nth(20)\n    - locator resolved to <span tabindex=\"0\" aria-valuemin=\"1\" role=\"spinbutton\" autocorrect=\"off\" aria-valuemax=\"12\" aria-label=\"Hours\" spellcheck=\"false\" inputmode=\"numeric\" aria-readonly=\"false\" aria-disabled=\"false\" autocapitalize=\"none\" aria-valuetext=\"Empty\" contenteditable=\"true\" class=\"sc-jVxTAy sc-jkvfRO bKfTL ftCsuv MuiPickersSectionList-sectionContent MuiPickersInputBase-sectionContent\"></span>\n    - fill(\"09\")\n  - attempting fill action\n    2 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n      - waiting 100ms\n    4 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n      - waiting 500ms\n",
+        "key": "Hours"
+      },
+      {
+        "error": "TimeoutError: Locator.fill: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"span:nth-child(2)\").nth(22)\n    - locator resolved to <span tabindex=\"-1\" aria-valuemin=\"0\" role=\"spinbutton\" autocorrect=\"off\" aria-valuemax=\"59\" spellcheck=\"false\" inputmode=\"numeric\" aria-label=\"Minutes\" aria-readonly=\"false\" aria-disabled=\"false\" autocapitalize=\"none\" aria-valuetext=\"Empty\" contenteditable=\"true\" class=\"sc-jVxTAy sc-jkvfRO bKfTL ftCsuv MuiPickersSectionList-sectionContent MuiPickersInputBase-sectionContent\"></span>\n    - fill(\"00\")\n  - attempting fill action\n    2 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n      - waiting 100ms\n    4 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n      - waiting 500ms\n",
+        "key": "Minutes"
+      },
+      {
+        "error": "TimeoutError: Locator.fill: Timeout 2500ms exceeded.\nCall log:\n  - waiting for locator(\"span:nth-child(2)\").nth(23)\n    - locator resolved to <span tabindex=\"-1\" inputmode=\"text\" aria-valuemin=\"0\" aria-valuemax=\"1\" role=\"spinbutton\" autocorrect=\"off\" spellcheck=\"false\" aria-readonly=\"false\" aria-label=\"Meridiem\" aria-disabled=\"false\" autocapitalize=\"none\" aria-valuetext=\"Empty\" contenteditable=\"true\" class=\"sc-jVxTAy sc-jkvfRO bKfTL ftCsuv MuiPickersSectionList-sectionContent MuiPickersInputBase-sectionContent\"></span>\n    - fill(\"AM\")\n  - attempting fill action\n    2 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n      - waiting 100ms\n    4 × waiting for element to be visible, enabled and editable\n      - element is not visible\n    - retrying fill action\n      - waiting 500ms\n",
+        "key": "Meridiem"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "field178645413"
+      }
+    ],
+    "filled": [
+      {
+        "key": "field178644319-first",
+        "read_back": "Avery",
+        "value": "Avery"
+      },
+      {
+        "key": "field178644319-last",
+        "read_back": "Lindqvist",
+        "value": "Lindqvist"
+      },
+      {
+        "key": "field178644320",
+        "read_back": "avery@kootenayriversidearts.ca",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "key": "field178644321",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "field178644322-address",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "field178644322-address2",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "field178644322-city",
+        "read_back": "Nelson",
+        "value": "Nelson"
+      },
+      {
+        "key": "field178644322-state",
+        "read_back": "Alabama",
+        "value": "Alabama"
+      },
+      {
+        "key": "field178644322-zip",
+        "read_back": "V1L 4K5",
+        "value": "V1L 4K5"
+      },
+      {
+        "key": "field178645277",
+        "read_back": "Yes",
+        "value": "Yes"
+      },
+      {
+        "key": "field178644323-address",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "field178644323-address2",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "field178644323-city",
+        "read_back": "Nelson",
+        "value": "Nelson"
+      },
+      {
+        "key": "field178644323-state",
+        "read_back": "Alabama",
+        "value": "Alabama"
+      },
+      {
+        "key": "field178644323-zip",
+        "read_back": "V1L 4K5",
+        "value": "V1L 4K5"
+      },
+      {
+        "key": "field178644324",
+        "read_back": "General Inquiry",
+        "value": "General Inquiry"
+      },
+      {
+        "key": "field178644325",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "field178644326",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "file-upload-field178644327",
+        "read_back": 1,
+        "value": "corpus/attachments/budget.pdf"
+      },
+      {
+        "key": "field178644328",
+        "read_back": "Social Media",
+        "value": "Social Media"
+      },
+      {
+        "key": "field178644329",
+        "read_back": "Email",
+        "value": "Email"
+      },
+      {
+        "key": "field178644330[]",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "field178644332-muiPickersPrimary-native",
+        "read_back": "2026-09-26",
+        "value": "2026-09-26"
+      },
+      {
+        "key": "field178644332-time-native",
+        "read_back": "2026-09-26",
+        "value": "2026-09-26"
+      },
+      {
+        "key": "field178644333",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "field178644370",
+        "read_back": "I Consent",
+        "value": "I Consent"
+      }
+    ],
+    "form": {
+      "channel": "web",
+      "fields": 33,
+      "fingerprint": "f1_77a7ddbc643070cc8ef4a7b8",
+      "source": "https://demo.formstack.com/forms/contact_us",
+      "title": "Contact Us - Intellistack"
+    },
+    "needs_signature": [],
+    "ok": false,
+    "recognition_score": 0.035,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "Day": "interview",
+      "Hours": "interview",
+      "Meridiem": "interview",
+      "Minutes": "interview",
+      "Month": "interview",
+      "Year": "interview",
+      "field178644319-first": "interview",
+      "field178644319-last": "interview",
+      "field178644320": "interview",
+      "field178644321": "interview",
+      "field178644322-address": "interview",
+      "field178644322-address2": "interview",
+      "field178644322-city": "interview",
+      "field178644322-state": "interview",
+      "field178644322-zip": "interview",
+      "field178644323-address": "interview",
+      "field178644323-address2": "interview",
+      "field178644323-city": "interview",
+      "field178644323-state": "interview",
+      "field178644323-zip": "interview",
+      "field178644324": "interview",
+      "field178644325": "interview",
+      "field178644326": "interview",
+      "field178644328": "interview",
+      "field178644329": "interview",
+      "field178644330[]": "interview",
+      "field178644332-muiPickersPrimary-native": "interview",
+      "field178644332-time-native": "interview",
+      "field178644333": "interview",
+      "field178644370": "interview",
+      "field178645277": "interview",
+      "field178645413": "interview",
+      "file-upload-field178644327": "attachment"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

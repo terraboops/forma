@@ -1,0 +1,52 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Grant report with a widget</title>
+<label for="contact">Contact name</label>
+<input id="contact" name="contact">
+
+<!-- the widget is served from ANOTHER origin, as form builders serve theirs -->
+<iframe id="w" title="Project number" src="https://widgets.example/w/"
+        style="width:20rem;height:4rem;border:1px solid #888"></iframe>
+
+<input type="hidden" id="mirror" name="project_mirror">
+<input type="hidden" id="rows_mirror" name="rows_mirror">
+<button type="button" class="next">Next</button>
+<div id="step2" style="display:none">
+  <label for="budget">Budget notes</label><input id="budget" name="budget">
+</div>
+<p id="err" role="alert"></p>
+
+<script>
+  // The parent half of the handshake: the widget asks who it is and what to
+  // render, the parent answers. Both sides check the other's origin, which is
+  // why a page opened from disk (origin "null") never gets a reply.
+  const SETTINGS = {type: 'settings', label: 'Project number', name: 'project'};
+  window.addEventListener('message', ev => {
+    if (!/^https:\/\/widgets\.example$/.test(ev.origin)) return;
+    let data = ev.data;
+    try { data = typeof data === 'string' ? JSON.parse(data) : data; } catch (e) { return; }
+    if (data && data.type === 'getSettings') {
+      ev.source.postMessage(JSON.stringify(SETTINGS), ev.origin);
+    }
+    // the widget's value lives in a hidden mirror on THIS page, and the step
+    // is validated against the mirror - not against anything in the frame
+    if (data && data.type === 'value') {
+      document.getElementById('mirror').value = data.value;
+    }
+    // the list widget reports every row at once, into its own mirror
+    if (data && data.type === 'rows') {
+      document.getElementById('rows_mirror').value = data.value;
+    }
+  });
+
+  document.querySelector('.next').addEventListener('click', () => {
+    const mirror = document.getElementById('mirror').value.trim();
+    if (!mirror) {
+      document.getElementById('err').textContent =
+        'Project number: This field is required.';
+      return;
+    }
+    document.getElementById('err').textContent = '';
+    document.getElementById('step2').style.display = 'block';
+  });
+</script>

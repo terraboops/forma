@@ -1,0 +1,162 @@
+{
+  "channel": "pdf",
+  "created": 1790573941.528563,
+  "field_keys": [
+    "form1[0].#pageSet[0].MP1[0].ClearData_EN[0]",
+    "form1[0].P1[0].PartA[0].PartA_Name[0].Name[0]",
+    "form1[0].P1[0].PartA[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT1[0]",
+    "form1[0].P1[0].PartA[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT[0]",
+    "form1[0].P1[0].PartA[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT2[0]",
+    "form1[0].P1[0].PartA[0].PartATradingName[0].Name[0]",
+    "form1[0].P1[0].PartA[0].PartABusinessType[0].Name[0]",
+    "form1[0].P1[0].PartB[0].PartB_Name[0].Name[0]",
+    "form1[0].P1[0].PartB[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT1[0]",
+    "form1[0].P1[0].PartB[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT[0]",
+    "form1[0].P1[0].PartB[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT2[0]",
+    "form1[0].P1[0].PartB[0].PartBTradingName[0].Name[0]",
+    "form1[0].P1[0].PartB[0].PartBBusinessType[0].Name[0]",
+    "form1[0].#pageSet[0].MP1[1].ClearData_EN[0]",
+    "form1[0].P2[0].PartC[0].ElectionDate_sf[0].Date[0].DateYYYYMMDD_Comb[0]",
+    "form1[0].P2[0].PartC[0].PartC_DescriptionGRP[0].PartG_OtherDesc[0]",
+    "form1[0].P2[0].PartC[0].CheckBoxGroup[0].electType_Checkbox[0]",
+    "form1[0].P2[0].PartC[0].Date_From_To[0].FromToDates_Comb_Adv_EN[0].FromDate[0]",
+    "form1[0].P2[0].PartC[0].Date_From_To[0].FromToDates_Comb_Adv_EN[0].ToDate[0]",
+    "form1[0].P2[0].PartD[0].Name[0]",
+    "form1[0].P2[0].PartD[0].Title[0]",
+    "form1[0].P2[0].PartD[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]",
+    "form1[0].P2[0].PartD[0].Phone_Ext[0].Ext[0]",
+    "form1[0].P2[0].PartD[0].Date[0].DateYYYYMMDD_Comb[0]",
+    "form1[0].P2[0].PartE[0].Name[0]",
+    "form1[0].P2[0].PartE[0].Title[0]",
+    "form1[0].P2[0].PartE[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]",
+    "form1[0].P2[0].PartE[0].Phone_Ext[0].Ext[0]",
+    "form1[0].P2[0].PartE[0].Date[0].DateYYYYMMDD_Comb[0]",
+    "form1[0].#pageSet[0].MP1[2].ClearData_EN[0]",
+    "form1[0].#pageSet[0].MP1[3].ClearData_EN[0]"
+  ],
+  "fills": 0,
+  "fingerprint": "f1_96d38750a7514ad0b0c6dcce",
+  "geometry": [],
+  "mappings": {
+    "form1[0].#pageSet[0].MP1[0].ClearData_EN[0]": {
+      "fact_key": "form.clear_data",
+      "hits": 1,
+      "label": "Clear Data",
+      "updated": 1790573941.528564
+    },
+    "form1[0].#pageSet[0].MP1[1].ClearData_EN[0]": {
+      "fact_key": "form.clear_data",
+      "hits": 1,
+      "label": "Clear Data",
+      "updated": 1790573941.56761
+    },
+    "form1[0].#pageSet[0].MP1[2].ClearData_EN[0]": {
+      "fact_key": "form.clear_data",
+      "hits": 1,
+      "label": "Clear Data",
+      "updated": 1790573941.625212
+    },
+    "form1[0].#pageSet[0].MP1[3].ClearData_EN[0]": {
+      "fact_key": "form.clear_data",
+      "hits": 1,
+      "label": "Clear Data",
+      "updated": 1790573941.631763
+    },
+    "form1[0].P1[0].PartA[0].PartABusinessType[0].Name[0]": {
+      "fact_key": "form.part_a._identification._recipient._type_of_business",
+      "hits": 1,
+      "label": "Part A. Identification. Recipient. Type of business.",
+      "updated": 1790573941.545017
+    },
+    "form1[0].P1[0].PartA[0].PartATradingName[0].Name[0]": {
+      "fact_key": "form.part_a._identification._recipient._trading_name_if_different_from_name",
+      "hits": 1,
+      "label": "Part A. Identification. Recipient. Trading name if different from name.",
+      "updated": 1790573941.5392451
+    },
+    "form1[0].P1[0].PartA[0].PartA_Name[0].Name[0]": {
+      "fact_key": "form.part_a._identification._recipient._name",
+      "hits": 1,
+      "label": "Part A. Identification. Recipient. Name.",
+      "updated": 1790573941.534009
+    },
+    "form1[0].P1[0].PartB[0].PartBBusinessType[0].Name[0]": {
+      "fact_key": "form.part_b._identification._supplier._type_of_business",
+      "hits": 1,
+      "label": "Part B. Identification. Supplier. Type of business.",
+      "updated": 1790573941.56194
+    },
+    "form1[0].P1[0].PartB[0].PartBTradingName[0].Name[0]": {
+      "fact_key": "form.part_b._identification._supplier._trading_name_if_different_from_name",
+      "hits": 1,
+      "label": "Part B. Identification. Supplier. Trading name if different from name.",
+      "updated": 1790573941.5561652
+    },
+    "form1[0].P1[0].PartB[0].PartB_Name[0].Name[0]": {
+      "fact_key": "form.part_b._identification._supplier._name",
+      "hits": 1,
+      "label": "Part B. Identification. Supplier. Name.",
+      "updated": 1790573941.550752
+    },
+    "form1[0].P2[0].PartC[0].PartC_DescriptionGRP[0].PartG_OtherDesc[0]": {
+      "fact_key": "form.part_c._election._description_of_property_acquired._if_you_need_more_space_attach_a_separate_sheet_of_paper",
+      "hits": 1,
+      "label": "Part C. Election. Description of property acquired. If you need more space, attach a separate sheet of paper.",
+      "updated": 1790573941.5730429
+    },
+    "form1[0].P2[0].PartD[0].Name[0]": {
+      "fact_key": "form.part_d._certification._recipient._name",
+      "hits": 1,
+      "label": "Part D. Certification. Recipient. Name.",
+      "updated": 1790573941.5788999
+    },
+    "form1[0].P2[0].PartD[0].Phone_Ext[0].Ext[0]": {
+      "fact_key": "form.part_d._certification._recipient._extension._maximum_8_digits",
+      "hits": 1,
+      "label": "Part D. Certification. Recipient. Extension. Maximum 8 digits.",
+      "updated": 1790573941.5957701
+    },
+    "form1[0].P2[0].PartD[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]": {
+      "fact_key": "form.part_d._certification._recipient._telephone_number._10_digits",
+      "hits": 1,
+      "label": "Part D. Certification. Recipient. Telephone number. 10 digits.",
+      "updated": 1790573941.590115
+    },
+    "form1[0].P2[0].PartD[0].Title[0]": {
+      "fact_key": "form.part_d._certification._recipient._title",
+      "hits": 1,
+      "label": "Part D. Certification. Recipient. Title.",
+      "updated": 1790573941.584705
+    },
+    "form1[0].P2[0].PartE[0].Name[0]": {
+      "fact_key": "form.part_e._certification._supplier._name",
+      "hits": 1,
+      "label": "Part E. Certification. Supplier. Name.",
+      "updated": 1790573941.6011891
+    },
+    "form1[0].P2[0].PartE[0].Phone_Ext[0].Ext[0]": {
+      "fact_key": "form.part_e._certification._supplier._extension._maximum_8_digits",
+      "hits": 1,
+      "label": "Part E. Certification. Supplier. Extension. Maximum 8 digits.",
+      "updated": 1790573941.618753
+    },
+    "form1[0].P2[0].PartE[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]": {
+      "fact_key": "form.part_e._certification._supplier._telephone_number._10_digits",
+      "hits": 1,
+      "label": "Part E. Certification. Supplier. Telephone number. 10 digits.",
+      "updated": 1790573941.6127949
+    },
+    "form1[0].P2[0].PartE[0].Title[0]": {
+      "fact_key": "form.part_e._certification._supplier._title",
+      "hits": 1,
+      "label": "Part E. Certification. Supplier. Title.",
+      "updated": 1790573941.606804
+    }
+  },
+  "name": "GST/HST Election Concerning the Acquisition of a Business or Part of a Business",
+  "schema": 1,
+  "sources": [
+    "corpus/out/gst44-fill-filled.pdf"
+  ],
+  "updated": 1790573941.632617
+}

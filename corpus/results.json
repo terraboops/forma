@@ -1,0 +1,4046 @@
+[
+  {
+    "name": "bc-com-amalgamation",
+    "path": "corpus/pdf/bc-com-amalgamation.pdf",
+    "kind": "acroform",
+    "pages": 4,
+    "fields": 144,
+    "attempted": 144,
+    "verified": 144,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "txtEffectiveTime: value is too long for this field: 31 characters do not fit a 48pt box even at 6.0pt - check the printed form",
+      "txtBCIncorporationNo1: shrank text to 9.2pt to fit a 136pt box",
+      "txtForeignCorpJurisdiction1: shrank text to 6.6pt to fit a 98pt box",
+      "txtBCIncorporationNo2: shrank text to 9.2pt to fit a 136pt box",
+      "txtForeignCorpJurisdiction2: shrank text to 6.6pt to fit a 98pt box",
+      "txtBCIncorporationNo3: shrank text to 9.2pt to fit a 136pt box",
+      "txtForeignCorpJurisdiction3: shrank text to 6.6pt to fit a 98pt box",
+      "txtBCIncorporationNo4: shrank text to 9.2pt to fit a 136pt box",
+      "txtForeignCorpJurisdiction4: shrank text to 6.6pt to fit a 98pt box",
+      "txtBCIncorporationNo5: shrank text to 9.2pt to fit a 136pt box",
+      "txtForeignCorpJurisdiction5: shrank text to 6.6pt to fit a 98pt box",
+      "txtNOADirectorDeliveryAddressCountry1: shrank text to 7.7pt to fit a 67pt box",
+      "txtNOADirectorMailingAddressCountry1: shrank text to 7.7pt to fit a 67pt box",
+      "txtNOADirectorDeliveryAddressCountry2: shrank text to 7.7pt to fit a 67pt box",
+      "txtNOADirectorMailingAddressCountry2: shrank text to 7.7pt to fit a 67pt box",
+      "txtNOADirectorDeliveryAddressCountry3: shrank text to 7.7pt to fit a 67pt box",
+      "txtNOADirectorMailingAddressCountry3: shrank text to 7.7pt to fit a 67pt box",
+      "txtNOADirectorDeliveryAddressCountry4: shrank text to 7.7pt to fit a 67pt box",
+      "txtNOADirectorMailingAddressCountry4: shrank text to 7.7pt to fit a 67pt box",
+      "txtShares1: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized1: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency1: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtShares2: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized2: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency2: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtShares3: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized3: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency3: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtShares4: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized4: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency4: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtShares5: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized5: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency5: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtShares6: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized6: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency6: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtShares7: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized7: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency7: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtShares8: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized8: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency8: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form"
+    ],
+    "error": "",
+    "render_checked": 113,
+    "render_bad": [
+      {
+        "key": "txtEffectiveTime",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S"
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized1",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency1",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized2",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency2",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized3",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency3",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized4",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency4",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized5",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency5",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized6",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency6",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized7",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency7",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized8",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency8",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 9.6,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-com-annual-report",
+    "path": "corpus/pdf/bc-com-annual-report.pdf",
+    "kind": "acroform",
+    "pages": 1,
+    "fields": 33,
+    "attempted": 33,
+    "verified": 33,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "officerFirstName1: shrank text to 9.9pt to fit a 135pt box",
+      "officerMiddleName1: shrank text to 11.3pt to fit a 153pt box",
+      "officerFirstName2: shrank text to 9.9pt to fit a 135pt box",
+      "officerMiddleName2: shrank text to 11.3pt to fit a 153pt box"
+    ],
+    "error": "",
+    "render_checked": 33,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 1.6,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-com-director-change",
+    "path": "corpus/pdf/bc-com-director-change.pdf",
+    "kind": "acroform",
+    "pages": 2,
+    "fields": 102,
+    "attempted": 101,
+    "verified": 101,
+    "refused": 0,
+    "skipped": [
+      "Signature1: requires a hand signature - Forma will not sign for you"
+    ],
+    "failed": [],
+    "warnings": [
+      "listDirectorDeliveryCountry: shrank text to 7.6pt to fit a 54pt box",
+      "listDirectorMailingCountry: shrank text to 7.6pt to fit a 54pt box",
+      "listDirectorDeliveryCountry 2: shrank text to 7.6pt to fit a 54pt box",
+      "listDirectorMailingCountry 2: shrank text to 7.6pt to fit a 54pt box",
+      "listDirectorDeliveryCountry 3: shrank text to 7.6pt to fit a 54pt box",
+      "listDirectorMailingCountry 3: shrank text to 7.6pt to fit a 54pt box",
+      "listDirectorDeliveryCountry 4: shrank text to 7.6pt to fit a 54pt box",
+      "listDirectorMailingCountry 4: shrank text to 7.6pt to fit a 54pt box",
+      "listDirectorDeliveryCountry 5: shrank text to 7.6pt to fit a 54pt box",
+      "listDirectorMailingCountry 5: shrank text to 7.6pt to fit a 54pt box",
+      "listDirectorDeliveryCountry 6: shrank text to 7.6pt to fit a 54pt box",
+      "listDirectorMailingCountry 6: shrank text to 7.6pt to fit a 54pt box"
+    ],
+    "error": "",
+    "render_checked": 101,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 6.0,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-com-dissolution",
+    "path": "corpus/pdf/bc-com-dissolution.pdf",
+    "kind": "acroform",
+    "pages": 1,
+    "fields": 23,
+    "attempted": 23,
+    "verified": 23,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "txtDissolutionTime: value is too long for this field: 31 characters do not fit a 60pt box even at 6.0pt - check the printed form",
+      "txtMiddleName: shrank text to 9.4pt to fit a 138pt box",
+      "txtApplicantProv: value is too long for this field: 31 characters do not fit a 54pt box even at 6.0pt - check the printed form",
+      "txtRecordsCustodianMiddleName: shrank text to 9.7pt to fit a 142pt box"
+    ],
+    "error": "",
+    "render_checked": 21,
+    "render_bad": [
+      {
+        "key": "txtDissolutionTime",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "enay Riverside Arts So enay Riverside Ar"
+      },
+      {
+        "key": "txtApplicantProv",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Kootenay Riverside"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 0.9,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-com-incorporation",
+    "path": "corpus/pdf/bc-com-incorporation.pdf",
+    "kind": "acroform",
+    "pages": 4,
+    "fields": 153,
+    "attempted": 153,
+    "verified": 153,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "txtEffectiveTime: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtNOADirectorDeliveryAddressCountry1: shrank text to 7.7pt to fit a 68pt box",
+      "txtNOADirectorMailingAddressCountry1: shrank text to 7.7pt to fit a 68pt box",
+      "txtNOADirectorDeliveryAddressCountry2: shrank text to 7.7pt to fit a 68pt box",
+      "txtNOADirectorMailingAddressCountry2: shrank text to 7.7pt to fit a 68pt box",
+      "txtNOADirectorDeliveryAddressCountry3: shrank text to 7.7pt to fit a 68pt box",
+      "txtNOADirectorMailingAddressCountry3: shrank text to 7.7pt to fit a 68pt box",
+      "txtNOADirectorDeliveryAddressCountry4: shrank text to 7.7pt to fit a 68pt box",
+      "txtNOADirectorMailingAddressCountry4: shrank text to 7.7pt to fit a 68pt box",
+      "txtShares1: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized1: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency1: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtShares2: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized2: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency2: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtShares3: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized3: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency3: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtShares4: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized4: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency4: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtShares5: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized5: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency5: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtShares6: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized6: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency6: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtShares7: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized7: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency7: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "txtShares8: shrank text to 10.0pt to fit a 147pt box",
+      "txtMaximumNo.SharesAuthorized8: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form",
+      "txtTypeOfCurrency8: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form"
+    ],
+    "error": "",
+    "render_checked": 126,
+    "render_bad": [
+      {
+        "key": "txtEffectiveTime",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S"
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized1",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency1",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized2",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency2",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized3",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency3",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized4",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency4",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized5",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency5",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized6",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency6",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized7",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency7",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      },
+      {
+        "key": "txtMaximumNo.SharesAuthorized8",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Soci otenay Rivers"
+      },
+      {
+        "key": "txtTypeOfCurrency8",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "nay Riverside Arts S nay Riverside Arts "
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 12.3,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-conversion-to-society",
+    "path": "corpus/pdf/bc-conversion-to-society.pdf",
+    "kind": "acroform",
+    "pages": 3,
+    "fields": 81,
+    "attempted": 81,
+    "verified": 81,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Text Field 243: shrank text to 6.2pt to fit a 86pt box",
+      "Text Field 2010: value is too long for this field: 31 characters do not fit a 40pt box even at 6.0pt - check the printed form",
+      "Text Field 2012: value is too long for this field: 31 characters do not fit a 22pt box even at 6.0pt - check the printed form",
+      "Text Field 2011: value is too long for this field: 31 characters do not fit a 22pt box even at 6.0pt - check the printed form",
+      "Text Field 198: value is too long for this field: 31 characters do not fit a 74pt box even at 6.0pt - check the printed form",
+      "Text Field 200: value is too long for this field: 31 characters do not fit a 58pt box even at 6.0pt - check the printed form",
+      "Text Field 199: value is too long for this field: 31 characters do not fit a 74pt box even at 6.0pt - check the printed form",
+      "Text Field 201: value is too long for this field: 31 characters do not fit a 58pt box even at 6.0pt - check the printed form",
+      "Text Field 1025: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 218: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 403: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 220: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 409: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 1026: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 77: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 404: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 4010: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 78: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1027: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 80: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 405: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 4011: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 81: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1028: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 83: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 4012: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 4014: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 84: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1029: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 86: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 4015: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 4017: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 87: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 210: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 211: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 213: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 212: shrank text to 6.8pt to fit a 94pt box"
+    ],
+    "error": "",
+    "render_checked": 71,
+    "render_bad": [
+      {
+        "key": "Text Field 2010",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Rivers"
+      },
+      {
+        "key": "Text Field 2012",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "de Arts So Kootenay"
+      },
+      {
+        "key": "Text Field 2011",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "ciety Riverside Kootenay"
+      },
+      {
+        "key": "Text Field 198",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Socie"
+      },
+      {
+        "key": "Text Field 200",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Art"
+      },
+      {
+        "key": "Text Field 199",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Socie"
+      },
+      {
+        "key": "Text Field 201",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Art"
+      },
+      {
+        "key": "Text Field 218",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 403",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 220",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 77",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 404",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 78",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 80",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 405",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 81",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 83",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 4012",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 84",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 86",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 4015",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 87",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 210",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 211",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A y Kootenay Rivers"
+      },
+      {
+        "key": "Text Field 213",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Soc Soci"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 4.8,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-coop-annual-report",
+    "path": "corpus/pdf/bc-coop-annual-report.pdf",
+    "kind": "flat",
+    "pages": 1,
+    "fields": 9,
+    "attempted": 9,
+    "verified": 9,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 0.4,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-coop-director-change",
+    "path": "corpus/pdf/bc-coop-director-change.pdf",
+    "kind": "flat",
+    "pages": 1,
+    "fields": 24,
+    "attempted": 24,
+    "verified": 24,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "p1_slot: shrank text to 6.7pt to fit a 100pt line",
+      "p1_slot_2: shrank text to 6.7pt to fit a 100pt line",
+      "p1_slot_3: shrank text to 6.7pt to fit a 100pt line",
+      "p1_slot_4: shrank text to 9.6pt to fit a 142pt line",
+      "p1_slot_5: shrank text to 9.6pt to fit a 142pt line",
+      "p1_slot_6: shrank text to 9.6pt to fit a 142pt line"
+    ],
+    "error": "",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 0.8,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-coop-dissolution",
+    "path": "corpus/pdf/bc-coop-dissolution.pdf",
+    "kind": "acroform",
+    "pages": 1,
+    "fields": 18,
+    "attempted": 18,
+    "verified": 18,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Text14: shrank text to 10.2pt to fit a 150pt box",
+      "Text13: shrank text to 10.2pt to fit a 150pt box"
+    ],
+    "error": "",
+    "render_checked": 16,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 0.9,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-coop-incorporation",
+    "path": "corpus/pdf/bc-coop-incorporation.pdf",
+    "kind": "acroform",
+    "pages": 2,
+    "fields": 71,
+    "attempted": 71,
+    "verified": 71,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Text Field 4: value is too long for this field: 31 characters do not fit a 80pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 6: value is too long for this field: 31 characters do not fit a 84pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 11: shrank text to 10.7pt to fit a 157pt box (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 13: value is too long for this field: 31 characters do not fit a 66pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 14: value is too long for this field: 31 characters do not fit a 66pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 15: value is too long for this field: 31 characters do not fit a 81pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 17: value is too long for this field: 31 characters do not fit a 63pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 18: value is too long for this field: 31 characters do not fit a 63pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 19: value is too long for this field: 31 characters do not fit a 76pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 21: shrank text to 10.6pt to fit a 156pt box (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 22: shrank text to 10.6pt to fit a 156pt box (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 24: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 25: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 26: value is too long for this field: 31 characters do not fit a 79pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 28: value is too long for this field: 31 characters do not fit a 66pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 29: value is too long for this field: 31 characters do not fit a 66pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 30: value is too long for this field: 31 characters do not fit a 80pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 32: shrank text to 10.6pt to fit a 156pt box (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 33: shrank text to 10.6pt to fit a 156pt box (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 35: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 36: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 37: value is too long for this field: 31 characters do not fit a 79pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 39: value is too long for this field: 31 characters do not fit a 66pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 40: value is too long for this field: 31 characters do not fit a 66pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 41: value is too long for this field: 31 characters do not fit a 80pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 43: shrank text to 10.6pt to fit a 156pt box (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 44: shrank text to 10.6pt to fit a 156pt box (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 46: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 47: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 48: value is too long for this field: 31 characters do not fit a 79pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 50: value is too long for this field: 31 characters do not fit a 66pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 51: value is too long for this field: 31 characters do not fit a 66pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 52: value is too long for this field: 31 characters do not fit a 80pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 54: shrank text to 10.6pt to fit a 156pt box (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 55: shrank text to 10.6pt to fit a 156pt box (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 57: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 58: value is too long for this field: 31 characters do not fit a 68pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 59: value is too long for this field: 31 characters do not fit a 79pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 61: value is too long for this field: 31 characters do not fit a 66pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 62: value is too long for this field: 31 characters do not fit a 66pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 63: value is too long for this field: 31 characters do not fit a 80pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "Text Field 68: shrank text to 7.7pt to fit a 114pt box (width estimated: MinionPro-Regular cannot be measured here)"
+    ],
+    "error": "",
+    "render_checked": 68,
+    "render_bad": [
+      {
+        "key": "Text Field 4",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Socie"
+      },
+      {
+        "key": "Text Field 6",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Societ"
+      },
+      {
+        "key": "Text Field 13",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts"
+      },
+      {
+        "key": "Text Field 14",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts"
+      },
+      {
+        "key": "Text Field 15",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Socie"
+      },
+      {
+        "key": "Text Field 17",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts"
+      },
+      {
+        "key": "Text Field 18",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts"
+      },
+      {
+        "key": "Text Field 19",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 24",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Kootenay Riversi"
+      },
+      {
+        "key": "Text Field 26",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Soci Soc"
+      },
+      {
+        "key": "Text Field 28",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Kootenay Riversi"
+      },
+      {
+        "key": "Text Field 30",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Socie So"
+      },
+      {
+        "key": "Text Field 35",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Kootenay Riversi"
+      },
+      {
+        "key": "Text Field 37",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Soci Soc"
+      },
+      {
+        "key": "Text Field 39",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Kootenay Riversi"
+      },
+      {
+        "key": "Text Field 41",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Socie So"
+      },
+      {
+        "key": "Text Field 46",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Kootenay Riversi"
+      },
+      {
+        "key": "Text Field 48",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Soci Soc"
+      },
+      {
+        "key": "Text Field 50",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Kootenay Riversi"
+      },
+      {
+        "key": "Text Field 52",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Socie So"
+      },
+      {
+        "key": "Text Field 57",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Kootenay Riversi"
+      },
+      {
+        "key": "Text Field 59",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Soci Soc"
+      },
+      {
+        "key": "Text Field 61",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Kootenay Riversi"
+      },
+      {
+        "key": "Text Field 63",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Socie So"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 4.9,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-coop-inspect-request",
+    "path": "corpus/pdf/bc-coop-inspect-request.pdf",
+    "kind": "acroform",
+    "pages": 3,
+    "fields": 68,
+    "attempted": 67,
+    "verified": 67,
+    "refused": 0,
+    "skipped": [
+      "Signature Field 2: requires a hand signature - Forma will not sign for you"
+    ],
+    "failed": [],
+    "warnings": [
+      "Specify 8: shrank text to 8.8pt to fit a 130pt box (width estimated: MinionPro-Regular cannot be measured here)",
+      "Specify 14: shrank text to 9.0pt to fit a 133pt box (width estimated: MinionPro-Regular cannot be measured here)",
+      "Specify 15: shrank text to 9.1pt to fit a 134pt box (width estimated: MinionPro-Regular cannot be measured here)",
+      "Specify 16: shrank text to 9.1pt to fit a 134pt box (width estimated: MinionPro-Regular cannot be measured here)"
+    ],
+    "error": "",
+    "render_checked": 34,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 2.8,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-coop-special-resolution",
+    "path": "corpus/pdf/bc-coop-special-resolution.pdf",
+    "kind": "acroform",
+    "pages": 1,
+    "fields": 7,
+    "attempted": 7,
+    "verified": 7,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "",
+    "render_checked": 7,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 0.3,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-es-complaint",
+    "path": "corpus/pdf/bc-es-complaint.pdf",
+    "kind": "acroform",
+    "pages": 7,
+    "fields": 118,
+    "attempted": 118,
+    "verified": 118,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Part 1 - Middle name (optional): shrank text to 12.0pt to fit a 175pt box (width estimated: BCSans-Regular cannot be measured here)",
+      "Part 2 - Middle name (optional): shrank text to 12.0pt to fit a 175pt box (width estimated: BCSans-Regular cannot be measured here)"
+    ],
+    "error": "",
+    "render_checked": 75,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 6.6,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-es-domestic-worker",
+    "path": "corpus/pdf/bc-es-domestic-worker.pdf",
+    "kind": "acroform",
+    "pages": 6,
+    "fields": 73,
+    "attempted": 73,
+    "verified": 73,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "MIDDLE NAME if applicable: shrank text to 9.0pt to fit a 132pt box",
+      "MIDDLE NAME if applicable_2: shrank text to 9.0pt to fit a 132pt box",
+      "MIDDLE NAME if applicable_3: shrank text to 9.0pt to fit a 133pt box"
+    ],
+    "error": "",
+    "render_checked": 60,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 2.6,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-es-due-diligence",
+    "path": "corpus/pdf/bc-es-due-diligence.pdf",
+    "kind": "acroform",
+    "pages": 3,
+    "fields": 47,
+    "attempted": 47,
+    "verified": 47,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "",
+    "render_checked": 43,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 2.2,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-es-employment-agency",
+    "path": "corpus/pdf/bc-es-employment-agency.pdf",
+    "kind": "acroform",
+    "pages": 9,
+    "fields": 105,
+    "attempted": 104,
+    "verified": 104,
+    "refused": 0,
+    "skipped": [
+      "Signature: requires a hand signature - Forma will not sign for you"
+    ],
+    "failed": [],
+    "warnings": [
+      "Title: shrank text to 8.5pt to fit a 125pt box"
+    ],
+    "error": "",
+    "render_checked": 72,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 7.1,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-es-farm-labour",
+    "path": "corpus/pdf/bc-es-farm-labour.pdf",
+    "kind": "acroform",
+    "pages": 13,
+    "fields": 123,
+    "attempted": 120,
+    "verified": 120,
+    "refused": 0,
+    "skipped": [
+      "Signature: requires a hand signature - Forma will not sign for you",
+      "Rep_Signature: requires a hand signature - Forma will not sign for you",
+      "Witness_Signature: requires a hand signature - Forma will not sign for you"
+    ],
+    "failed": [],
+    "warnings": [
+      "yyyy  mm  dd: shrank text to 11.0pt to fit a 161pt box",
+      "should have been paid is personally liable for up to: value is too long for this field: 31 characters do not fit a 61pt box even at 6.0pt - check the printed form",
+      "no further away and that is acceptable to the employee: value is too long for this field: 31 characters do not fit a 61pt box even at 6.0pt - check the printed form",
+      "to get hired Their wages must be deposited directly: value is too long for this field: 31 characters do not fit a 61pt box even at 6.0pt - check the printed form",
+      "FOR INTERNAL USE ONLY: value is too long for this field: 31 characters do not fit a 44pt box even at 6.0pt - check the printed form",
+      "Representative name in CAPITAL LETTERS: shrank text to 10.9pt to fit a 160pt box",
+      "FLC name in CAPITAL LETTERS: shrank text to 10.7pt to fit a 157pt box"
+    ],
+    "error": "",
+    "render_checked": 82,
+    "render_bad": [
+      {
+        "key": "should have been paid is personally liable for up to",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "ion at the tim __________ Kootenay River"
+      },
+      {
+        "key": "no further away and that is acceptable to the employee",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "provide empl __________ Kootenay Riversi"
+      },
+      {
+        "key": "to get hired Their wages must be deposited directly",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "__________ Kootenay Riverside Ar"
+      },
+      {
+        "key": "FOR INTERNAL USE ONLY",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "_____ Kootenay Rivers"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 9.9,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-es-parent-declaration",
+    "path": "corpus/pdf/bc-es-parent-declaration.pdf",
+    "kind": "acroform",
+    "pages": 1,
+    "fields": 30,
+    "attempted": 29,
+    "verified": 29,
+    "refused": 0,
+    "skipped": [
+      "Parentguardians signature: requires a hand signature - Forma will not sign for you"
+    ],
+    "failed": [],
+    "warnings": [],
+    "error": "",
+    "render_checked": 27,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 1.4,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-es-talent-agency",
+    "path": "corpus/pdf/bc-es-talent-agency.pdf",
+    "kind": "acroform",
+    "pages": 7,
+    "fields": 75,
+    "attempted": 75,
+    "verified": 75,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Legal business or organization name: shrank text to 11.5pt to fit a 168pt box",
+      "Email address: shrank text to 11.5pt to fit a 168pt box",
+      "Title: shrank text to 8.5pt to fit a 125pt box"
+    ],
+    "error": "",
+    "render_checked": 71,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 4.0,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-es-variance",
+    "path": "corpus/pdf/bc-es-variance.pdf",
+    "kind": "acroform",
+    "pages": 3,
+    "fields": 47,
+    "attempted": 46,
+    "verified": 46,
+    "refused": 0,
+    "skipped": [
+      "Signature: requires a hand signature - Forma will not sign for you"
+    ],
+    "failed": [],
+    "warnings": [
+      "Carrying on business as Trade Name: this field is only 2.2pt tall - the value is stored but will not print legibly",
+      "Email: shrank text to 9.1pt to fit a 134pt box",
+      "Length of time: value is too long for this field: 31 characters do not fit a 43pt box even at 6.0pt - check the printed form",
+      "Title: shrank text to 9.9pt to fit a 144pt box"
+    ],
+    "error": "",
+    "render_checked": 26,
+    "render_bad": [
+      {
+        "key": "Carrying on business as Trade Name",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Ko"
+      },
+      {
+        "key": "Length of time",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "r employe _______ Kootenay River"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 1.9,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-gaming-grants-info",
+    "path": "corpus/pdf/bc-gaming-grants-info.pdf",
+    "kind": "flat",
+    "pages": 51,
+    "fields": 0,
+    "attempted": 0,
+    "verified": 0,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "declined (correct): bc-gaming-grants-info.pdf does not look like a form: only 1.5 blanks per page over 51 page",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": true,
+    "seconds": 1.0,
+    "accuracy": 0.0,
+    "coverage": 0.0
+  },
+  {
+    "name": "bc-name-request",
+    "path": "corpus/pdf/bc-name-request.pdf",
+    "kind": "acroform",
+    "pages": 3,
+    "fields": 22,
+    "attempted": 22,
+    "verified": 22,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "applicantAreaCode: value is too long for this field: 31 characters do not fit a 27pt box even at 6.0pt - check the printed form (width estimated: MinionPro-Regular cannot be measured here)",
+      "foreignJurisdiction: shrank text to 9.3pt to fit a 137pt box (width estimated: MinionPro-Regular cannot be measured here)"
+    ],
+    "error": "",
+    "render_checked": 19,
+    "render_bad": [
+      {
+        "key": "applicantAreaCode",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PPLICANT Kootenay Kootenay"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 1.1,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-soc-address-change",
+    "path": "corpus/pdf/bc-soc-address-change.pdf",
+    "kind": "acroform",
+    "pages": 1,
+    "fields": 29,
+    "attempted": 29,
+    "verified": 29,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Delivery address city: shrank text to 9.2pt to fit a 80pt box (width estimated: Calibri cannot be measured here)",
+      "Mailing address city: shrank text to 9.2pt to fit a 80pt box (width estimated: Calibri cannot be measured here)",
+      "Mailing address postal code: shrank text to 6.5pt to fit a 57pt box (width estimated: Calibri cannot be measured here)"
+    ],
+    "error": "",
+    "render_checked": 21,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 1.4,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-soc-amalgamation",
+    "path": "corpus/pdf/bc-soc-amalgamation.pdf",
+    "kind": "acroform",
+    "pages": 3,
+    "fields": 111,
+    "attempted": 111,
+    "verified": 111,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Text Field 231: shrank text to 6.2pt to fit a 86pt box",
+      "Text Field 2016: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 2017: value is too long for this field: 31 characters do not fit a 61pt box even at 6.0pt - check the printed form",
+      "Text Field 2015: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 2018: shrank text to 7.4pt to fit a 102pt box",
+      "Text Field 2019: value is too long for this field: 31 characters do not fit a 36pt box even at 6.0pt - check the printed form",
+      "Text Field 2020: shrank text to 7.4pt to fit a 102pt box",
+      "Text Field 2021: value is too long for this field: 31 characters do not fit a 36pt box even at 6.0pt - check the printed form",
+      "Text Field 2022: shrank text to 7.4pt to fit a 102pt box",
+      "Text Field 2023: value is too long for this field: 31 characters do not fit a 36pt box even at 6.0pt - check the printed form",
+      "Text Field 198: value is too long for this field: 31 characters do not fit a 74pt box even at 6.0pt - check the printed form",
+      "Text Field 200: value is too long for this field: 31 characters do not fit a 58pt box even at 6.0pt - check the printed form",
+      "Text Field 199: value is too long for this field: 31 characters do not fit a 74pt box even at 6.0pt - check the printed form",
+      "Text Field 201: value is too long for this field: 31 characters do not fit a 58pt box even at 6.0pt - check the printed form",
+      "Text Field 2024: shrank text to 7.4pt to fit a 102pt box",
+      "Text Field 2025: value is too long for this field: 31 characters do not fit a 36pt box even at 6.0pt - check the printed form",
+      "Text Field 2026: shrank text to 7.4pt to fit a 102pt box",
+      "Text Field 2027: value is too long for this field: 31 characters do not fit a 36pt box even at 6.0pt - check the printed form",
+      "Text Field 2028: shrank text to 7.4pt to fit a 102pt box",
+      "Text Field 2029: value is too long for this field: 31 characters do not fit a 36pt box even at 6.0pt - check the printed form",
+      "Text Field 1025: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 218: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 403: value is too long for this field: 31 characters do not fit a 53pt box even at 6.0pt - check the printed form",
+      "Text Field 220: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 409: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 210: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 211: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 213: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 212: shrank text to 6.8pt to fit a 94pt box",
+      "Text Field 1026: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 100: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 404: value is too long for this field: 31 characters do not fit a 53pt box even at 6.0pt - check the printed form",
+      "Text Field 4010: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 101: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1027: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 103: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 405: value is too long for this field: 31 characters do not fit a 53pt box even at 6.0pt - check the printed form",
+      "Text Field 4011: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 104: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1028: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 107: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 4012: value is too long for this field: 31 characters do not fit a 53pt box even at 6.0pt - check the printed form",
+      "Text Field 4014: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 108: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1029: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 110: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 4015: value is too long for this field: 31 characters do not fit a 53pt box even at 6.0pt - check the printed form",
+      "Text Field 4017: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 111: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1030: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 113: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 4018: value is too long for this field: 31 characters do not fit a 53pt box even at 6.0pt - check the printed form",
+      "Text Field 4020: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 114: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form"
+    ],
+    "error": "",
+    "render_checked": 99,
+    "render_bad": [
+      {
+        "key": "Text Field 2017",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts"
+      },
+      {
+        "key": "Text Field 2019",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Rive"
+      },
+      {
+        "key": "Text Field 2021",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Rive"
+      },
+      {
+        "key": "Text Field 2023",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Rive"
+      },
+      {
+        "key": "Text Field 198",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Socie"
+      },
+      {
+        "key": "Text Field 200",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Art"
+      },
+      {
+        "key": "Text Field 199",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Socie"
+      },
+      {
+        "key": "Text Field 201",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Art"
+      },
+      {
+        "key": "Text Field 2025",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Rive"
+      },
+      {
+        "key": "Text Field 2027",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Rive"
+      },
+      {
+        "key": "Text Field 2029",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Rive"
+      },
+      {
+        "key": "Text Field 218",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 403",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside A Kootenay Riverside "
+      },
+      {
+        "key": "Text Field 220",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Society Koote"
+      },
+      {
+        "key": "Text Field 210",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 211",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A y Kootenay Rivers"
+      },
+      {
+        "key": "Text Field 213",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Soc Soci"
+      },
+      {
+        "key": "Text Field 100",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 404",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside A Kootenay Riverside "
+      },
+      {
+        "key": "Text Field 101",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Society Koote"
+      },
+      {
+        "key": "Text Field 103",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 405",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside A Kootenay Riverside "
+      },
+      {
+        "key": "Text Field 104",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Society Koote"
+      },
+      {
+        "key": "Text Field 107",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 4012",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside A Kootenay Riverside "
+      },
+      {
+        "key": "Text Field 108",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Society Koote"
+      },
+      {
+        "key": "Text Field 110",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 4015",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside A Kootenay Riverside "
+      },
+      {
+        "key": "Text Field 111",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Society Koote"
+      },
+      {
+        "key": "Text Field 113",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 4018",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside A Kootenay Riverside "
+      },
+      {
+        "key": "Text Field 114",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Society Koote"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 9.2,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-soc-annual-report",
+    "path": "corpus/pdf/bc-soc-annual-report.pdf",
+    "kind": "acroform",
+    "pages": 2,
+    "fields": 93,
+    "attempted": 93,
+    "verified": 93,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Text Field 388: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 389: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 392: value is too long for this field: 31 characters do not fit a 81pt box even at 6.0pt - check the printed form",
+      "Text Field 394: value is too long for this field: 31 characters do not fit a 58pt box even at 6.0pt - check the printed form",
+      "Text Field 393: value is too long for this field: 31 characters do not fit a 81pt box even at 6.0pt - check the printed form",
+      "Text Field 395: value is too long for this field: 31 characters do not fit a 58pt box even at 6.0pt - check the printed form",
+      "Text Field 1025: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 70: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 403: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 409: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 71: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1026: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 73: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 404: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 4010: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 74: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1028: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 1029: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 1030: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 1031: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 474: value is too long for this field: 31 characters do not fit a 75pt box even at 6.0pt - check the printed form",
+      "Text Field 458: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 459: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 461: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 460: shrank text to 6.8pt to fit a 94pt box",
+      "Text Field 1027: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 76: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 4011: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 4013: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 77: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1032: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 79: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 4014: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 4016: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 80: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1033: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 82: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 4017: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 4019: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 83: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1034: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 85: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 4020: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 4022: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 86: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form"
+    ],
+    "error": "",
+    "render_checked": 82,
+    "render_bad": [
+      {
+        "key": "Text Field 394",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Art"
+      },
+      {
+        "key": "Text Field 395",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Art"
+      },
+      {
+        "key": "Text Field 70",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 403",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 71",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 73",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 404",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 74",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 474",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Socie Kootenay R"
+      },
+      {
+        "key": "Text Field 458",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 459",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A y Kootenay Rivers"
+      },
+      {
+        "key": "Text Field 461",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Soc Soci"
+      },
+      {
+        "key": "Text Field 76",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 4011",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A y Kootenay Rivers"
+      },
+      {
+        "key": "Text Field 77",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Society Koote"
+      },
+      {
+        "key": "Text Field 79",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 4014",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A y Kootenay Rivers"
+      },
+      {
+        "key": "Text Field 80",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Society Koote"
+      },
+      {
+        "key": "Text Field 82",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 4017",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A y Kootenay Rivers"
+      },
+      {
+        "key": "Text Field 83",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Society Koote"
+      },
+      {
+        "key": "Text Field 85",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 4020",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A y Kootenay Rivers"
+      },
+      {
+        "key": "Text Field 86",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Society Koote"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 7.3,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-soc-constitution-alteration",
+    "path": "corpus/pdf/bc-soc-constitution-alteration.pdf",
+    "kind": "acroform",
+    "pages": 2,
+    "fields": 26,
+    "attempted": 26,
+    "verified": 26,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Text Field 5: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 22: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 23: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 25: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 24: shrank text to 6.8pt to fit a 94pt box"
+    ],
+    "error": "",
+    "render_checked": 18,
+    "render_bad": [
+      {
+        "key": "Text Field 22",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 23",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A y Kootenay Rivers"
+      },
+      {
+        "key": "Text Field 25",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Soc Soci"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 1.0,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-soc-continuation",
+    "path": "corpus/pdf/bc-soc-continuation.pdf",
+    "kind": "acroform",
+    "pages": 3,
+    "fields": 84,
+    "attempted": 84,
+    "verified": 84,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Text Field 243: shrank text to 6.2pt to fit a 86pt box",
+      "Text Field 2010: value is too long for this field: 31 characters do not fit a 40pt box even at 6.0pt - check the printed form",
+      "Text Field 2012: value is too long for this field: 31 characters do not fit a 22pt box even at 6.0pt - check the printed form",
+      "Text Field 2011: value is too long for this field: 31 characters do not fit a 23pt box even at 6.0pt - check the printed form",
+      "Text Field 198: value is too long for this field: 31 characters do not fit a 74pt box even at 6.0pt - check the printed form",
+      "Text Field 200: value is too long for this field: 31 characters do not fit a 58pt box even at 6.0pt - check the printed form",
+      "Text Field 199: value is too long for this field: 31 characters do not fit a 74pt box even at 6.0pt - check the printed form",
+      "Text Field 201: value is too long for this field: 31 characters do not fit a 58pt box even at 6.0pt - check the printed form",
+      "Text Field 1025: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 218: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 403: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 220: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 409: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 1026: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 81: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 404: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 4010: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 82: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1027: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 84: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 405: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 4011: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 85: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1028: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 87: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 4012: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 4014: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 88: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 1029: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 90: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 4015: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 4017: shrank text to 7.2pt to fit a 99pt box",
+      "Text Field 91: value is too long for this field: 31 characters do not fit a 50pt box even at 6.0pt - check the printed form",
+      "Text Field 210: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 211: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 213: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 212: shrank text to 6.8pt to fit a 94pt box"
+    ],
+    "error": "",
+    "render_checked": 75,
+    "render_bad": [
+      {
+        "key": "Text Field 2010",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Rivers"
+      },
+      {
+        "key": "Text Field 2012",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "de Arts So Kootenay"
+      },
+      {
+        "key": "Text Field 2011",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "ciety Riverside Kootenay"
+      },
+      {
+        "key": "Text Field 198",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Socie"
+      },
+      {
+        "key": "Text Field 200",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Art"
+      },
+      {
+        "key": "Text Field 199",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Socie"
+      },
+      {
+        "key": "Text Field 201",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Art"
+      },
+      {
+        "key": "Text Field 218",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 403",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE tyKootenay Riverside A"
+      },
+      {
+        "key": "Text Field 220",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 81",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 404",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE tyKootenay Riverside A"
+      },
+      {
+        "key": "Text Field 82",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 84",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 405",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE tyKootenay Riverside A"
+      },
+      {
+        "key": "Text Field 85",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 87",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 4012",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE tyKootenay Riverside A"
+      },
+      {
+        "key": "Text Field 88",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 90",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 4015",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE tyKootenay Riverside A"
+      },
+      {
+        "key": "Text Field 91",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 210",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 211",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A y Kootenay Rivers"
+      },
+      {
+        "key": "Text Field 213",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Soc Soci"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 5.3,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-soc-director-change",
+    "path": "corpus/pdf/bc-soc-director-change.pdf",
+    "kind": "acroform",
+    "pages": 2,
+    "fields": 95,
+    "attempted": 95,
+    "verified": 95,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Text Field 182: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 1014: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 184: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 185: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 188: value is too long for this field: 31 characters do not fit a 54pt box even at 6.0pt - check the printed form",
+      "Text Field 187: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 1016: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 96: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 97: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 99: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 100: value is too long for this field: 31 characters do not fit a 54pt box even at 6.0pt - check the printed form",
+      "Text Field 1018: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 102: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 103: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 106: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 107: value is too long for this field: 31 characters do not fit a 54pt box even at 6.0pt - check the printed form",
+      "Text Field 1020: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 109: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 110: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 112: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 113: value is too long for this field: 31 characters do not fit a 54pt box even at 6.0pt - check the printed form",
+      "Text Field 1026: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 115: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 116: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 118: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 119: value is too long for this field: 31 characters do not fit a 54pt box even at 6.0pt - check the printed form",
+      "Text Field 1027: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 1028: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 1029: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 1030: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 1031: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 1033: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 1022: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 235: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 236: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 239: value is too long for this field: 31 characters do not fit a 54pt box even at 6.0pt - check the printed form",
+      "Text Field 238: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 1025: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 252: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 253: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 255: value is too long for this field: 31 characters do not fit a 54pt box even at 6.0pt - check the printed form",
+      "Text Field 254: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 284: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 285: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 287: value is too long for this field: 31 characters do not fit a 60pt box even at 6.0pt - check the printed form",
+      "Text Field 286: shrank text to 6.5pt to fit a 90pt box"
+    ],
+    "error": "",
+    "render_checked": 90,
+    "render_bad": [
+      {
+        "key": "Text Field 184",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 185",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 188",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 96",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 97",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 100",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 102",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 103",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 107",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 109",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 110",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 113",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 115",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 116",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 119",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 235",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 236",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A y Kootenay Rivers"
+      },
+      {
+        "key": "Text Field 239",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside A Society Koo"
+      },
+      {
+        "key": "Text Field 252",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 253",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A y Kootenay Rivers"
+      },
+      {
+        "key": "Text Field 255",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside A Society Koo"
+      },
+      {
+        "key": "Text Field 284",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc Kootenay Riv"
+      },
+      {
+        "key": "Text Field 285",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A y Kootenay Rivers"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 7.2,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-soc-full-restoration",
+    "path": "corpus/pdf/bc-soc-full-restoration.pdf",
+    "kind": "acroform",
+    "pages": 2,
+    "fields": 36,
+    "attempted": 36,
+    "verified": 36,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Text Field 111: shrank text to 7.7pt to fit a 106pt box",
+      "Text Field 98: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 99: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 101: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 100: shrank text to 6.8pt to fit a 94pt box",
+      "Text Field 122: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 71: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 137: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 75: value is too long for this field: 31 characters do not fit a 74pt box even at 6.0pt - check the printed form",
+      "Text Field 77: value is too long for this field: 31 characters do not fit a 58pt box even at 6.0pt - check the printed form",
+      "Text Field 76: value is too long for this field: 31 characters do not fit a 74pt box even at 6.0pt - check the printed form",
+      "Text Field 78: value is too long for this field: 31 characters do not fit a 58pt box even at 6.0pt - check the printed form"
+    ],
+    "error": "",
+    "render_checked": 29,
+    "render_bad": [
+      {
+        "key": "Text Field 98",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 99",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 101",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside Arts "
+      },
+      {
+        "key": "Text Field 75",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Socie Kootenay R"
+      },
+      {
+        "key": "Text Field 77",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Art Kootenay Riversid"
+      },
+      {
+        "key": "Text Field 76",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Socie Kootenay R"
+      },
+      {
+        "key": "Text Field 78",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Art Kootenay Riversid"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 1.8,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-soc-incorp-form",
+    "path": "corpus/pdf/bc-soc-incorp-form.pdf",
+    "kind": "acroform",
+    "pages": 2,
+    "fields": 81,
+    "attempted": 81,
+    "verified": 81,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Text Field 65: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 69: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 72: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 71: value is too long for this field: 31 characters do not fit a 54pt box even at 6.0pt - check the printed form",
+      "Text Field 70: shrank text to 7.1pt to fit a 98pt box",
+      "Text Field 185: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 190: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 191: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 193: value is too long for this field: 31 characters do not fit a 54pt box even at 6.0pt - check the printed form",
+      "Text Field 192: shrank text to 7.1pt to fit a 98pt box",
+      "Text Field 57: value is too long for this field: 31 characters do not fit a 80pt box even at 6.0pt - check the printed form",
+      "Text Field 58: value is too long for this field: 31 characters do not fit a 57pt box even at 6.0pt - check the printed form",
+      "Text Field 97: value is too long for this field: 31 characters do not fit a 80pt box even at 6.0pt - check the printed form",
+      "Text Field 98: value is too long for this field: 31 characters do not fit a 57pt box even at 6.0pt - check the printed form",
+      "Text Field 106: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 115: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 118: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 127: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 124: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 107: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 134: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 135: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 138: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 137: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 108: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 162: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 163: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 166: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 165: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 1012: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 168: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 169: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 172: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 171: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 213: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 214: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 216: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 215: shrank text to 6.8pt to fit a 94pt box"
+    ],
+    "error": "",
+    "render_checked": 72,
+    "render_bad": [
+      {
+        "key": "Text Field 69",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 72",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 71",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 190",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 191",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 193",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 58",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Ar Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 98",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Ar Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 115",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc Kootena"
+      },
+      {
+        "key": "Text Field 118",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE y Kootenay Riverside A y Koot"
+      },
+      {
+        "key": "Text Field 127",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside Arts "
+      },
+      {
+        "key": "Text Field 124",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "POSTAL CODE y Kootenay Riverside A y Koo"
+      },
+      {
+        "key": "Text Field 134",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc Kootena"
+      },
+      {
+        "key": "Text Field 135",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE y Kootenay Riverside A y Koot"
+      },
+      {
+        "key": "Text Field 138",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside Arts "
+      },
+      {
+        "key": "Text Field 137",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "POSTAL CODE y Kootenay Riverside A y Koo"
+      },
+      {
+        "key": "Text Field 162",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc Kootena"
+      },
+      {
+        "key": "Text Field 163",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE y Kootenay Riverside A y Koot"
+      },
+      {
+        "key": "Text Field 166",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside Arts "
+      },
+      {
+        "key": "Text Field 165",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "POSTAL CODE y Kootenay Riverside A y Koo"
+      },
+      {
+        "key": "Text Field 168",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc Kootena"
+      },
+      {
+        "key": "Text Field 169",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE y Kootenay Riverside A y Koot"
+      },
+      {
+        "key": "Text Field 172",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside Arts "
+      },
+      {
+        "key": "Text Field 171",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "POSTAL CODE y Kootenay Riverside A y Koo"
+      },
+      {
+        "key": "Text Field 213",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc Kootena"
+      },
+      {
+        "key": "Text Field 214",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE y Kootenay Riverside A y Koot"
+      },
+      {
+        "key": "Text Field 216",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside Arts "
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 6.3,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-soc-limited-restoration",
+    "path": "corpus/pdf/bc-soc-limited-restoration.pdf",
+    "kind": "acroform",
+    "pages": 2,
+    "fields": 41,
+    "attempted": 41,
+    "verified": 41,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Text Field 111: shrank text to 7.7pt to fit a 106pt box",
+      "Text Field 98: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 99: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 101: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 100: shrank text to 6.8pt to fit a 94pt box",
+      "Text Field 122: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 71: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 147: shrank text to 6.5pt to fit a 90pt box",
+      "Text Field 136: value is too long for this field: 31 characters do not fit a 23pt box even at 6.0pt - check the printed form",
+      "Text Field 75: value is too long for this field: 31 characters do not fit a 74pt box even at 6.0pt - check the printed form",
+      "Text Field 77: value is too long for this field: 31 characters do not fit a 58pt box even at 6.0pt - check the printed form",
+      "Text Field 76: value is too long for this field: 31 characters do not fit a 74pt box even at 6.0pt - check the printed form",
+      "Text Field 78: value is too long for this field: 31 characters do not fit a 58pt box even at 6.0pt - check the printed form"
+    ],
+    "error": "",
+    "render_checked": 30,
+    "render_bad": [
+      {
+        "key": "Text Field 98",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 99",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 101",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 136",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Kootenay"
+      },
+      {
+        "key": "Text Field 75",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Socie Kootenay R"
+      },
+      {
+        "key": "Text Field 77",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Art Kootenay Riversid"
+      },
+      {
+        "key": "Text Field 76",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Socie Kootenay R"
+      },
+      {
+        "key": "Text Field 78",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Art Kootenay Riversid"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 2.1,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-soc-record-keeper",
+    "path": "corpus/pdf/bc-soc-record-keeper.pdf",
+    "kind": "acroform",
+    "pages": 2,
+    "fields": 26,
+    "attempted": 25,
+    "verified": 25,
+    "refused": 0,
+    "skipped": [
+      "Signature Field 1: requires a hand signature - Forma will not sign for you"
+    ],
+    "failed": [],
+    "warnings": [
+      "Text Field 1033: shrank text to 9.7pt to fit a 143pt box (width estimated: MyriadPro-Bold cannot be measured here)",
+      "Text Field 40: value is too long for this field: 31 characters do not fit a 79pt box even at 6.0pt - check the printed form (width estimated: MyriadPro-Bold cannot be measured here)",
+      "Text Field 41: value is too long for this field: 31 characters do not fit a 79pt box even at 6.0pt - check the printed form (width estimated: MyriadPro-Bold cannot be measured here)",
+      "Text Field 42: value is too long for this field: 31 characters do not fit a 62pt box even at 6.0pt - check the printed form (width estimated: MyriadPro-Bold cannot be measured here)",
+      "Text Field 43: value is too long for this field: 31 characters do not fit a 62pt box even at 6.0pt - check the printed form (width estimated: MyriadPro-Bold cannot be measured here)",
+      "Text Field 49: shrank text to 8.6pt to fit a 127pt box (width estimated: MyriadPro-Bold cannot be measured here)",
+      "Text Field 32: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form (width estimated: MyriadPro-Bold cannot be measured here)",
+      "Text Field 33: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form (width estimated: MyriadPro-Bold cannot be measured here)",
+      "Text Field 34: shrank text to 6.3pt to fit a 94pt box (width estimated: MyriadPro-Bold cannot be measured here)",
+      "Text Field 35: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form (width estimated: MyriadPro-Bold cannot be measured here)"
+    ],
+    "error": "",
+    "render_checked": 21,
+    "render_bad": [
+      {
+        "key": "Text Field 40",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soci"
+      },
+      {
+        "key": "Text Field 41",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soci"
+      },
+      {
+        "key": "Text Field 42",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Ar"
+      },
+      {
+        "key": "Text Field 43",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Ar"
+      },
+      {
+        "key": "Text Field 32",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts S Kootenay "
+      },
+      {
+        "key": "Text Field 33",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE ety Kootenay Riverside ety Ko"
+      },
+      {
+        "key": "Text Field 35",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY s Society Kootenay Riverside Art"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 1.1,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-soc-register-correction",
+    "path": "corpus/pdf/bc-soc-register-correction.pdf",
+    "kind": "acroform",
+    "pages": 1,
+    "fields": 11,
+    "attempted": 11,
+    "verified": 11,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Text Field 138: shrank text to 6.4pt to fit a 88pt box",
+      "Text Field 139: value is too long for this field: 31 characters do not fit a 37pt box even at 6.0pt - check the printed form"
+    ],
+    "error": "",
+    "render_checked": 9,
+    "render_bad": [
+      {
+        "key": "Text Field 139",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Rive Kootenay Rive"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 0.5,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-soc-remove-director",
+    "path": "corpus/pdf/bc-soc-remove-director.pdf",
+    "kind": "acroform",
+    "pages": 2,
+    "fields": 27,
+    "attempted": 26,
+    "verified": 26,
+    "refused": 0,
+    "skipped": [
+      "Signature Field 4: requires a hand signature - Forma will not sign for you"
+    ],
+    "failed": [],
+    "warnings": [
+      "Text Field 19: shrank text to 6.3pt to fit a 94pt box (width estimated: MinionPro-Regular cannot be measured here)"
+    ],
+    "error": "",
+    "render_checked": 15,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 1.0,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-society-incorporation",
+    "path": "corpus/pdf/bc-society-incorporation.pdf",
+    "kind": "acroform",
+    "pages": 2,
+    "fields": 83,
+    "attempted": 83,
+    "verified": 83,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "Text Field 65: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 69: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 72: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 71: value is too long for this field: 31 characters do not fit a 54pt box even at 6.0pt - check the printed form",
+      "Text Field 70: shrank text to 7.1pt to fit a 98pt box",
+      "Text Field 185: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 190: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 191: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 193: value is too long for this field: 31 characters do not fit a 54pt box even at 6.0pt - check the printed form",
+      "Text Field 192: shrank text to 7.1pt to fit a 98pt box",
+      "Text Field 57: value is too long for this field: 31 characters do not fit a 80pt box even at 6.0pt - check the printed form",
+      "Text Field 58: value is too long for this field: 31 characters do not fit a 57pt box even at 6.0pt - check the printed form",
+      "Text Field 97: value is too long for this field: 31 characters do not fit a 80pt box even at 6.0pt - check the printed form",
+      "Text Field 98: value is too long for this field: 31 characters do not fit a 57pt box even at 6.0pt - check the printed form",
+      "Text Field 106: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 115: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 118: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 127: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 124: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 107: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 134: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 135: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 138: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 137: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 108: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 162: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 163: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 166: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 165: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 1012: shrank text to 9.9pt to fit a 135pt box",
+      "Text Field 168: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 169: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 172: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 171: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 213: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 214: value is too long for this field: 31 characters do not fit a 55pt box even at 6.0pt - check the printed form",
+      "Text Field 216: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Text Field 215: shrank text to 6.8pt to fit a 94pt box"
+    ],
+    "error": "",
+    "render_checked": 74,
+    "render_bad": [
+      {
+        "key": "Text Field 69",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 72",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 71",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Society Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 190",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc"
+      },
+      {
+        "key": "Text Field 191",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE y Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 193",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside A"
+      },
+      {
+        "key": "Text Field 58",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Ar Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 98",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Ar Kootenay Riverside"
+      },
+      {
+        "key": "Text Field 115",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc Kootena"
+      },
+      {
+        "key": "Text Field 118",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE y Kootenay Riverside A y Koot"
+      },
+      {
+        "key": "Text Field 127",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside Arts "
+      },
+      {
+        "key": "Text Field 124",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "POSTAL CODE y Kootenay Riverside A y Koo"
+      },
+      {
+        "key": "Text Field 134",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc Kootena"
+      },
+      {
+        "key": "Text Field 135",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE y Kootenay Riverside A y Koot"
+      },
+      {
+        "key": "Text Field 138",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside Arts "
+      },
+      {
+        "key": "Text Field 137",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "POSTAL CODE y Kootenay Riverside A y Koo"
+      },
+      {
+        "key": "Text Field 162",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc Kootena"
+      },
+      {
+        "key": "Text Field 163",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE y Kootenay Riverside A y Koot"
+      },
+      {
+        "key": "Text Field 166",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside Arts "
+      },
+      {
+        "key": "Text Field 165",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "POSTAL CODE y Kootenay Riverside A y Koo"
+      },
+      {
+        "key": "Text Field 168",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc Kootena"
+      },
+      {
+        "key": "Text Field 169",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE y Kootenay Riverside A y Koot"
+      },
+      {
+        "key": "Text Field 172",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside Arts "
+      },
+      {
+        "key": "Text Field 171",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "POSTAL CODE y Kootenay Riverside A y Koo"
+      },
+      {
+        "key": "Text Field 213",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "CITY Kootenay Riverside Arts Soc Kootena"
+      },
+      {
+        "key": "Text Field 214",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "PROV/STATE y Kootenay Riverside A y Koot"
+      },
+      {
+        "key": "Text Field 216",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "COUNTRY Society Kootenay Riverside Arts "
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 6.5,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-xca-annual-report",
+    "path": "corpus/pdf/bc-xca-annual-report.pdf",
+    "kind": "acroform",
+    "pages": 1,
+    "fields": 43,
+    "attempted": 43,
+    "verified": 43,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "txtLastName.0: shrank text to 7.4pt to fit a 110pt box",
+      "txtFirstNameInitials.0: value is too long for this field: 31 characters do not fit a 69pt box even at 6.0pt - check the printed form",
+      "txtLastName.1: shrank text to 7.4pt to fit a 110pt box",
+      "txtFirstNameInitials.1: value is too long for this field: 31 characters do not fit a 69pt box even at 6.0pt - check the printed form",
+      "txtLastName.2: shrank text to 7.4pt to fit a 110pt box",
+      "txtFirstNameInitials.2: value is too long for this field: 31 characters do not fit a 69pt box even at 6.0pt - check the printed form",
+      "txtLastName.3: shrank text to 7.4pt to fit a 110pt box",
+      "txtFirstNameInitials.3: value is too long for this field: 31 characters do not fit a 69pt box even at 6.0pt - check the printed form",
+      "txtLastName.4: shrank text to 7.4pt to fit a 110pt box",
+      "txtFirstNameInitials.4: value is too long for this field: 31 characters do not fit a 69pt box even at 6.0pt - check the printed form",
+      "txtLastName.5: shrank text to 7.4pt to fit a 110pt box",
+      "txtFirstNameInitials.5: value is too long for this field: 31 characters do not fit a 69pt box even at 6.0pt - check the printed form",
+      "txtLastName.6: shrank text to 7.4pt to fit a 110pt box",
+      "txtFirstNameInitials.6: value is too long for this field: 31 characters do not fit a 69pt box even at 6.0pt - check the printed form"
+    ],
+    "error": "",
+    "render_checked": 39,
+    "render_bad": [
+      {
+        "key": "txtFirstNameInitials.0",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts S Kootenay River"
+      },
+      {
+        "key": "txtFirstNameInitials.1",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts S Kootenay River"
+      },
+      {
+        "key": "txtFirstNameInitials.2",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts S Kootenay River"
+      },
+      {
+        "key": "txtFirstNameInitials.3",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts S Kootenay River"
+      },
+      {
+        "key": "txtFirstNameInitials.4",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts S Kootenay River"
+      },
+      {
+        "key": "txtFirstNameInitials.5",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts S Kootenay River"
+      },
+      {
+        "key": "txtFirstNameInitials.6",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts S Kootenay River"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 3.8,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "bc-xca-registration",
+    "path": "corpus/pdf/bc-xca-registration.pdf",
+    "kind": "acroform",
+    "pages": 3,
+    "fields": 85,
+    "attempted": 85,
+    "verified": 85,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "txtProv1: value is too long for this field: 31 characters do not fit a 44pt box even at 6.0pt - check the printed form",
+      "txtMiddleName: shrank text to 9.9pt to fit a 146pt box",
+      "txtProv2: value is too long for this field: 31 characters do not fit a 45pt box even at 6.0pt - check the printed form",
+      "txtProv3: value is too long for this field: 31 characters do not fit a 45pt box even at 6.0pt - check the printed form",
+      "txtProv4: value is too long for this field: 31 characters do not fit a 45pt box even at 6.0pt - check the printed form",
+      "txtProv5: value is too long for this field: 31 characters do not fit a 45pt box even at 6.0pt - check the printed form",
+      "txtProv6: value is too long for this field: 31 characters do not fit a 45pt box even at 6.0pt - check the printed form",
+      "txtProv7: value is too long for this field: 31 characters do not fit a 45pt box even at 6.0pt - check the printed form"
+    ],
+    "error": "",
+    "render_checked": 85,
+    "render_bad": [
+      {
+        "key": "txtProv1",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "ay Riverside Arts"
+      },
+      {
+        "key": "txtProv2",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "ay Riverside Arts"
+      },
+      {
+        "key": "txtProv3",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "in British Co ay Riverside Arts"
+      },
+      {
+        "key": "txtProv4",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "ay Riverside Arts ay Riverside Arts"
+      },
+      {
+        "key": "txtProv5",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "ay Riverside Arts ay Riverside Arts"
+      },
+      {
+        "key": "txtProv6",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "ay Riverside Arts ay Riverside Arts"
+      },
+      {
+        "key": "txtProv7",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "ay Riverside Arts ay Riverside Arts"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 6.3,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "castlegar-grants-in-aid",
+    "path": "corpus/pdf/castlegar-grants-in-aid.pdf",
+    "kind": "acroform",
+    "pages": 4,
+    "fields": 35,
+    "attempted": 34,
+    "verified": 34,
+    "refused": 0,
+    "skipped": [
+      "Signature of Authorized Representative: requires a hand signature - Forma will not sign for you"
+    ],
+    "failed": [],
+    "warnings": [],
+    "error": "",
+    "render_checked": 26,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 1.5,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "cbt-cultural-fire-worksheet",
+    "path": "corpus/pdf/cbt-cultural-fire-worksheet.pdf",
+    "kind": "flat",
+    "pages": 5,
+    "fields": 43,
+    "attempted": 43,
+    "verified": 43,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "proposed_project_activities_date_end_date: shrank text to 8.1pt to fit a 46pt line",
+      "date_end_date: shrank text to 8.1pt to fit a 46pt line",
+      "descriptions_of_your_proposed_by_start_date_end: shrank text to 8.7pt to fit a 49pt line",
+      "by_start_date_end: shrank text to 8.7pt to fit a 49pt line",
+      "p3_slot_13: shrank text to 6.2pt to fit a 93pt line",
+      "p3_slot_14: shrank text to 6.2pt to fit a 93pt line",
+      "source_name_confirmed_columbia_basin_trust_n: shrank text to 6.3pt to fit a 94pt line",
+      "columbia_basin_trust_n: shrank text to 6.3pt to fit a 94pt line",
+      "p4_slot_4: shrank text to 6.3pt to fit a 94pt line"
+    ],
+    "error": "",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 1.9,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "cbt-program-coordinator",
+    "path": "corpus/pdf/cbt-program-coordinator.pdf",
+    "kind": "flat",
+    "pages": 2,
+    "fields": 0,
+    "attempted": 0,
+    "verified": 0,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "declined (correct): cbt-program-coordinator.pdf has a text layer but no blank lines Forma could identify. It m",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": true,
+    "seconds": 0.0,
+    "accuracy": 0.0,
+    "coverage": 0.0
+  },
+  {
+    "name": "cbt-redi-worksheet",
+    "path": "corpus/pdf/cbt-redi-worksheet.pdf",
+    "kind": "flat",
+    "pages": 8,
+    "fields": 0,
+    "attempted": 0,
+    "verified": 0,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "declined (correct): cbt-redi-worksheet.pdf has a text layer but no blank lines Forma could identify. It may us",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": true,
+    "seconds": 0.0,
+    "accuracy": 0.0,
+    "coverage": 0.0
+  },
+  {
+    "name": "cvrd-sport-scholarship-2026",
+    "path": "corpus/pdf/cvrd-sport-scholarship-2026.pdf",
+    "kind": "acroform",
+    "pages": 2,
+    "fields": 26,
+    "attempted": 24,
+    "verified": 24,
+    "refused": 0,
+    "skipped": [
+      "Signature1_es_:signer:signature: requires a hand signature - Forma will not sign for you",
+      "Signature2_es_:signer:signature: requires a hand signature - Forma will not sign for you"
+    ],
+    "failed": [],
+    "warnings": [
+      "Current School: shrank text to 9.3pt to fit a 137pt box",
+      "Age of Applicant: shrank text to 8.9pt to fit a 131pt box",
+      "Occupation: shrank text to 10.6pt to fit a 155pt box",
+      "ParentGuardian 1: shrank text to 11.0pt to fit a 160pt box",
+      "ParentGuardian 2: shrank text to 11.0pt to fit a 161pt box",
+      "Occupation_2: shrank text to 10.6pt to fit a 155pt box",
+      "Years of Participation: shrank text to 9.2pt to fit a 135pt box",
+      "Current Level: shrank text to 9.9pt to fit a 146pt box",
+      "Position: shrank text to 11.7pt to fit a 171pt box",
+      "Coach: shrank text to 9.8pt to fit a 143pt box",
+      "Title: shrank text to 7.2pt to fit a 106pt box",
+      "Total Cost: shrank text to 11.0pt to fit a 161pt box"
+    ],
+    "error": "",
+    "render_checked": 24,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 1.5,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "golden-redi-projects",
+    "path": "corpus/pdf/golden-redi-projects.pdf",
+    "kind": "flat",
+    "pages": 1,
+    "fields": 0,
+    "attempted": 0,
+    "verified": 0,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "declined (correct): golden-redi-projects.pdf has a text layer but no blank lines Forma could identify. It may ",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": true,
+    "seconds": 2.4,
+    "accuracy": 0.0,
+    "coverage": 0.0
+  },
+  {
+    "name": "gst44-fill",
+    "path": "corpus/pdf/gst44-fill.pdf",
+    "kind": "acroform",
+    "pages": 4,
+    "fields": 31,
+    "attempted": 31,
+    "verified": 31,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "",
+    "render_checked": 26,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 2.0,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "gst66-fill",
+    "path": "corpus/pdf/gst66-fill.pdf",
+    "kind": "acroform",
+    "pages": 4,
+    "fields": 50,
+    "attempted": 50,
+    "verified": 50,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "form1[0].Page2[0].PartA_contd[0].PartA_contnd_ContactPerson[0].Extension[0]: shrank text to 7.5pt to fit a 60pt box"
+    ],
+    "error": "",
+    "render_checked": 43,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 3.4,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "halifax-community-grants",
+    "path": "corpus/pdf/halifax-community-grants.pdf",
+    "kind": "acroform",
+    "pages": 4,
+    "fields": 64,
+    "attempted": 62,
+    "verified": 62,
+    "refused": 0,
+    "skipped": [
+      "Digital Signature: requires a hand signature - Forma will not sign for you",
+      "Digital Signature 2: requires a hand signature - Forma will not sign for you"
+    ],
+    "failed": [],
+    "warnings": [],
+    "error": "",
+    "render_checked": 41,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 3.4,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "mackenzie-community-grants",
+    "path": "corpus/pdf/mackenzie-community-grants.pdf",
+    "kind": "acroform",
+    "pages": 7,
+    "fields": 97,
+    "attempted": 96,
+    "verified": 96,
+    "refused": 0,
+    "skipped": [
+      "Applicant Signature: requires a hand signature - Forma will not sign for you"
+    ],
+    "failed": [],
+    "warnings": [
+      "undefined: shrank text to 8.3pt to fit a 123pt box (width estimated: SegoeUI cannot be measured here)"
+    ],
+    "error": "",
+    "render_checked": 82,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 7.1,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "nanaimo-culture-project-grant",
+    "path": "corpus/pdf/nanaimo-culture-project-grant.pdf",
+    "kind": "acroform",
+    "pages": 17,
+    "fields": 94,
+    "attempted": 93,
+    "verified": 93,
+    "refused": 0,
+    "skipped": [
+      "Signature: requires a hand signature - Forma will not sign for you"
+    ],
+    "failed": [],
+    "warnings": [
+      "Position: shrank text to 8.5pt to fit a 126pt box",
+      "How many years have you been an organization: value is too long for this field: 31 characters do not fit a 66pt box even at 6.0pt - check the printed form",
+      "Pending Application Grant Type: shrank text to 10.1pt to fit a 148pt box",
+      "Position_2: shrank text to 7.8pt to fit a 115pt box",
+      "REVENUES: shrank text to 7.7pt to fit a 114pt box",
+      "REVENUE - EARNED specify 2: shrank text to 7.7pt to fit a 114pt box",
+      "REVENUE - FUNDRAISING specify 2: shrank text to 7.7pt to fit a 114pt box",
+      "REVENUE - OTHER specify 4: shrank text to 7.7pt to fit a 114pt box",
+      "TOTAL REVENUES: shrank text to 7.6pt to fit a 113pt box",
+      "EXPENSES: shrank text to 7.7pt to fit a 114pt box",
+      "FEES - ARTIST specify 1: shrank text to 7.7pt to fit a 114pt box",
+      "FEES - PRO sprecify 1: shrank text to 7.7pt to fit a 114pt box",
+      "FEES - OTHER specify 2: shrank text to 7.7pt to fit a 114pt box",
+      "FEES - RENTALS specify 1: shrank text to 7.7pt to fit a 114pt box",
+      "FEES - MATERIALS & SUPPLY specify 1: shrank text to 7.7pt to fit a 114pt box",
+      "FEES - INSURANCE specify 1: shrank text to 7.7pt to fit a 114pt box",
+      "FEES  - PERMITS specify 1: shrank text to 7.7pt to fit a 114pt box",
+      "FEES - OTHER specify 4: shrank text to 7.7pt to fit a 114pt box",
+      "FEES - ADVERTISING specify 1: shrank text to 7.7pt to fit a 114pt box",
+      "FEES - PRINT specify 2: shrank text to 7.7pt to fit a 114pt box",
+      "FEES - ADMIN specify 2: shrank text to 7.7pt to fit a 114pt box",
+      "FEES - OTHER specify 7: shrank text to 7.7pt to fit a 114pt box",
+      "TOTAL EXPENSES: shrank text to 7.6pt to fit a 113pt box",
+      "REVENUE - OTHER specify 2: shrank text to 7.7pt to fit a 114pt box",
+      "FEES - OTHER specify 5: shrank text to 7.8pt to fit a 115pt box",
+      "REVENUE - OTHER specify 1: shrank text to 7.8pt to fit a 115pt box",
+      "REVENUE - EARNED specify 1: shrank text to 7.8pt to fit a 115pt box",
+      "REVENUE - OTHER specify 3: shrank text to 7.7pt to fit a 114pt box",
+      "REVENUE - FUNDRAISING specify 1: shrank text to 7.8pt to fit a 116pt box",
+      "FEES - OTHER specify 1: shrank text to 7.7pt to fit a 114pt box",
+      "FEES - OTHER specify 3: shrank text to 7.8pt to fit a 115pt box",
+      "FEES - PRINT specify 1: shrank text to 7.7pt to fit a 114pt box",
+      "FEES - ADMIN specify 1: shrank text to 7.8pt to fit a 115pt box",
+      "FEES - OTHER specify 6: shrank text to 7.8pt to fit a 116pt box"
+    ],
+    "error": "",
+    "render_checked": 82,
+    "render_bad": [
+      {
+        "key": "How many years have you been an organization",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "____________ Kootenay Riverside Arts y R"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 14.0,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "nanaimo-event-revitalization",
+    "path": "corpus/pdf/nanaimo-event-revitalization.pdf",
+    "kind": "acroform",
+    "pages": 19,
+    "fields": 96,
+    "attempted": 95,
+    "verified": 95,
+    "refused": 0,
+    "skipped": [
+      "Signature17: requires a hand signature - Forma will not sign for you"
+    ],
+    "failed": [],
+    "warnings": [
+      "Position: shrank text to 8.5pt to fit a 126pt box",
+      "Website: shrank text to 10.0pt to fit a 142pt box",
+      "For how many years have you been holding this eventfestival: value is too long for this field: 31 characters do not fit a 33pt box even at 6.0pt - check the printed form",
+      "Is your organization a registered nonprofit society If so please indicate your BC Society Registration No: value is too long for this field: 31 characters do not fit a 77pt box even at 6.0pt - check the printed form",
+      "and the year of your incorporation: value is too long for this field: 31 characters do not fit a 66pt box even at 6.0pt - check the printed form",
+      "Text1: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "Number of years initiative has been held in Nanaimo: shrank text to 10.0pt to fit a 49pt box",
+      "New initiative: value is too long for this field: 31 characters do not fit a 60pt box even at 6.0pt - check the printed form",
+      "Participants: value is too long for this field: 31 characters do not fit a 66pt box even at 6.0pt - check the printed form",
+      "Organizers: value is too long for this field: 31 characters do not fit a 60pt box even at 6.0pt - check the printed form",
+      "Volunteers: value is too long for this field: 31 characters do not fit a 66pt box even at 6.0pt - check the printed form",
+      "Spectators: value is too long for this field: 31 characters do not fit a 60pt box even at 6.0pt - check the printed form",
+      "overnight stays: value is too long for this field: 31 characters do not fit a 71pt box even at 6.0pt - check the printed form",
+      "Grant Type: shrank text to 6.6pt to fit a 99pt box",
+      "Position_2: shrank text to 7.8pt to fit a 115pt box",
+      "PUBLIC FUNDING: shrank text to 7.7pt to fit a 114pt box",
+      "Other specify: shrank text to 7.7pt to fit a 114pt box",
+      "EARNED REVENUE specify: shrank text to 7.7pt to fit a 114pt box",
+      "FUNDRAISING specify: shrank text to 7.7pt to fit a 114pt box",
+      "OTHER specify: shrank text to 7.7pt to fit a 114pt box",
+      "TOTAL REVENUES: shrank text to 7.6pt to fit a 113pt box",
+      "EXPENSES: shrank text to 7.7pt to fit a 114pt box",
+      "FEES: shrank text to 7.7pt to fit a 114pt box",
+      "Artist Fees: shrank text to 7.7pt to fit a 114pt box",
+      "Professional Fees: shrank text to 7.7pt to fit a 114pt box",
+      "Other specify_2: shrank text to 7.7pt to fit a 114pt box",
+      "PRODUCTION EXPENSES: shrank text to 7.7pt to fit a 114pt box",
+      "Rentals: shrank text to 7.7pt to fit a 114pt box",
+      "Materials and Supplies specify: shrank text to 7.7pt to fit a 114pt box",
+      "Insurance: shrank text to 7.7pt to fit a 114pt box",
+      "Permits: shrank text to 7.7pt to fit a 114pt box",
+      "Other specify_3: shrank text to 7.7pt to fit a 114pt box",
+      "MARKETING AND PROMOTION: shrank text to 7.7pt to fit a 114pt box",
+      "Advertising: shrank text to 7.7pt to fit a 114pt box",
+      "Print Materials: shrank text to 7.7pt to fit a 114pt box",
+      "ADMINISTRATION specify: shrank text to 7.7pt to fit a 114pt box",
+      "OTHER specify_2: shrank text to 7.7pt to fit a 114pt box",
+      "TOTAL EXPENSES: shrank text to 7.6pt to fit a 113pt box"
+    ],
+    "error": "",
+    "render_checked": 81,
+    "render_bad": [
+      {
+        "key": "For how many years have you been holding this eventfestival",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "______ Kootenay R"
+      },
+      {
+        "key": "Is your organization a registered nonprofit society If so please indicate your BC Society Registration No",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Is your organizatio ______________ Koote"
+      },
+      {
+        "key": "and the year of your incorporation",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "f so, please indi ____________. Kootenay"
+      },
+      {
+        "key": "Text1",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "r ____________ Kootenay Riverside Arts S"
+      },
+      {
+        "key": "New initiative",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "____________ ___________ Kootenay Rivers"
+      },
+      {
+        "key": "Participants",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "# Participants ____________ Kootenay Riv"
+      },
+      {
+        "key": "Organizers",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "# Organizers ___________ Kootenay Rivers"
+      },
+      {
+        "key": "Volunteers",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "# Volunteers ____________ Kootenay River"
+      },
+      {
+        "key": "Spectators",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "# Spectators ___________ Kootenay Rivers"
+      },
+      {
+        "key": "overnight stays",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "# overnight stays _____________ Kootenay"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 10.7,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "rc1-e",
+    "path": "corpus/pdf/rc1-e.pdf",
+    "kind": "flat",
+    "pages": 13,
+    "fields": 360,
+    "attempted": 360,
+    "verified": 360,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "insurance_number: shrank text to 7.0pt to fit a 36pt line",
+      "insurance_number_2: shrank text to 7.0pt to fit a 36pt line",
+      "number: shrank text to 7.0pt to fit a 36pt line",
+      "number_2: shrank text to 7.2pt to fit a 37pt line",
+      "number_ext_work: shrank text to 9.6pt to fit a 48pt line",
+      "number_ext_work_2: shrank text to 9.6pt to fit a 48pt line",
+      "social: shrank text to 6.8pt to fit a 102pt line",
+      "social_2: shrank text to 6.8pt to fit a 102pt line",
+      "include_the_information_on_a_separate_piece_of_p: shrank text to 6.9pt to fit a 103pt line",
+      "include_the_information_on_a_separate_piece_of_p_2: shrank text to 6.9pt to fit a 103pt line",
+      "p3_slot: shrank text to 7.3pt to fit a 109pt line",
+      "p3_slot_2: shrank text to 7.3pt to fit a 109pt line",
+      "canada_ca_cra_sign_in_services: shrank text to 7.3pt to fit a 109pt line",
+      "or_by_efile: shrank text to 7.3pt to fit a 202pt line",
+      "yes_no: shrank text to 9.8pt to fit a 570pt line",
+      "yes_no_2: shrank text to 9.8pt to fit a 570pt line",
+      "date_mmdd: shrank text to 8.6pt to fit a 48pt line",
+      "date_mmdd_2: shrank text to 8.6pt to fit a 48pt line",
+      "date_yyyymmdd: shrank text to 8.6pt to fit a 48pt line",
+      "date_yyyymmdd_2: shrank text to 8.6pt to fit a 48pt line",
+      "date_yyyymmdd_3: shrank text to 8.6pt to fit a 48pt line",
+      "date_yyyymmdd_4: shrank text to 8.6pt to fit a 48pt line",
+      "date_of_incorporation: shrank text to 8.6pt to fit a 48pt line",
+      "date_of_incorporation_2: shrank text to 8.6pt to fit a 48pt line",
+      "date_of_amalgamation: shrank text to 8.6pt to fit a 48pt line",
+      "date_of_amalgamation_2: shrank text to 8.6pt to fit a 48pt line",
+      "date_yyyymmdd_5: shrank text to 8.6pt to fit a 48pt line",
+      "date_yyyymmdd_6: shrank text to 8.6pt to fit a 48pt line",
+      "program_account_types_tick_only_one: shrank text to 6.8pt to fit a 102pt line",
+      "p11_slot_2: shrank text to 6.8pt to fit a 102pt line",
+      "p11_slot_3: shrank text to 6.8pt to fit a 102pt line"
+    ],
+    "error": "",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 27.7,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "rc1-fill",
+    "path": "corpus/pdf/rc1-fill.pdf",
+    "kind": "acroform",
+    "pages": 13,
+    "fields": 257,
+    "attempted": 257,
+    "verified": 257,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "form1[0].Page3[0].PA2_sf[0].PA2_Ln2_sf[0].PA2_Ln2_inpt3[0]: shrank text to 6.7pt to fit a 46pt box",
+      "form1[0].Page3[0].PA2_sf[0].PA2_Ln3_sf[0].PA2_Ln3_inpt3[0]: shrank text to 6.7pt to fit a 46pt box",
+      "form1[0].Page3[0].PA2_sf[0].PA2_Ln5_sf[0].PA2_Ln5_inpt3[0]: shrank text to 6.7pt to fit a 46pt box",
+      "form1[0].Page3[0].PA2_sf[0].PA2_Ln6_sf[0].PA2_Ln6_inpt3[0]: shrank text to 6.7pt to fit a 46pt box",
+      "form1[0].Page4[0].PA4_sf[0].PA4_Ln2_sf[0].PA4_Ln2_grp1[0].PA4_Ln2_grp1_Percent1[0]: value is too long for this field: 31 characters do not fit a 33pt box even at 6.0pt - check the printed form",
+      "form1[0].Page4[0].PA4_sf[0].PA4_Ln2_sf[0].PA4_Ln2_grp2[0].PA4_Ln2_grp2_Percent2[0]: value is too long for this field: 31 characters do not fit a 33pt box even at 6.0pt - check the printed form",
+      "form1[0].Page4[0].PA4_sf[0].PA4_Ln2_sf[0].PA4_Ln2_grp3[0].PA4_Ln2_grp3_Percent3[0]: value is too long for this field: 31 characters do not fit a 33pt box even at 6.0pt - check the printed form",
+      "form1[0].Page9[0].PC2_sf[0].PC2_Ln4_sf[0].PC2_Ln4_grp[0].PC2_Ln4_grp_Slry[0]: value is too long for this field: 31 characters do not fit a 90pt box even at 6.0pt - check the printed form"
+    ],
+    "error": "",
+    "render_checked": 163,
+    "render_bad": [
+      {
+        "key": "form1[0].Page4[0].PA4_sf[0].PA4_Ln2_sf[0].PA4_Ln2_grp1[0].PA4_Ln2_grp1_Percent1[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Arts Society"
+      },
+      {
+        "key": "form1[0].Page4[0].PA4_sf[0].PA4_Ln2_sf[0].PA4_Ln2_grp2[0].PA4_Ln2_grp2_Percent2[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Arts Society"
+      },
+      {
+        "key": "form1[0].Page4[0].PA4_sf[0].PA4_Ln2_sf[0].PA4_Ln2_grp3[0].PA4_Ln2_grp3_Percent3[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Arts Society"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 40.2,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "rc4288-fill",
+    "path": "corpus/pdf/rc4288-fill.pdf",
+    "kind": "acroform",
+    "pages": 4,
+    "fields": 49,
+    "attempted": 49,
+    "verified": 49,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "",
+    "render_checked": 35,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 3.4,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "rc66-fill",
+    "path": "corpus/pdf/rc66-fill.pdf",
+    "kind": "acroform",
+    "pages": 6,
+    "fields": 70,
+    "attempted": 70,
+    "verified": 70,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "form1[0].Page1[0].Step1[0].Extension[0]: shrank text to 7.1pt to fit a 48pt box"
+    ],
+    "error": "",
+    "render_checked": 35,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 5.4,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "rdck-redi-2026-guide",
+    "path": "corpus/pdf/rdck-redi-2026-guide.pdf",
+    "kind": "flat",
+    "pages": 6,
+    "fields": 52,
+    "attempted": 52,
+    "verified": 52,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "electoral_area_a_wynndel_east_shore_kootenay_lak: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_b: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_c: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_d_lardeau_valley: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_d_village_of_kaslo: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_e: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_f: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_g_village_of_salmo: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_h_the_slocan_valley: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_i: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_j_lower_arrow_columbia: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_h_the_slocan_valley_2: shrank text to 9.1pt to fit a 325pt line",
+      "electoral_area_j_lower_arrow_columbia_2: shrank text to 7.7pt to fit a 325pt line",
+      "p4_slot: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_k_arrow_park: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_k_burton: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_k_edgewood: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_k_fauquier: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_k_village_of_nakusp_bayview_rural: shrank text to 9.6pt to fit a 141pt line",
+      "village_of_new_denver: shrank text to 9.6pt to fit a 141pt line",
+      "village_of_silverton: shrank text to 9.6pt to fit a 141pt line",
+      "village_of_slocan: shrank text to 9.6pt to fit a 141pt line"
+    ],
+    "error": "",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 3.4,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "rdck-redi-guide",
+    "path": "corpus/pdf/rdck-redi-guide.pdf",
+    "kind": "flat",
+    "pages": 6,
+    "fields": 52,
+    "attempted": 52,
+    "verified": 52,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "electoral_area_b: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_c: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_d_lardeau_valley: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_d_village_of_kaslo: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_e: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_f: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_g_village_of_salmo: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_h_the_slocan_valley: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_i: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_j_lower_arrow_columbia: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_h_the_slocan_valley_2: shrank text to 9.1pt to fit a 325pt line",
+      "electoral_area_j_lower_arrow_columbia_2: shrank text to 7.7pt to fit a 325pt line",
+      "p4_slot: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_k_arrow_park: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_k_burton: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_k_edgewood: shrank text to 9.6pt to fit a 141pt line",
+      "electoral_area_k_fauquier: shrank text to 9.6pt to fit a 141pt line",
+      "village_of_new_denver: shrank text to 9.6pt to fit a 141pt line",
+      "village_of_silverton: shrank text to 9.6pt to fit a 141pt line",
+      "village_of_slocan: shrank text to 9.6pt to fit a 141pt line"
+    ],
+    "error": "",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 3.5,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "rdn-d69-recreation-grant",
+    "path": "corpus/pdf/rdn-d69-recreation-grant.pdf",
+    "kind": "flat",
+    "pages": 3,
+    "fields": 0,
+    "attempted": 0,
+    "verified": 0,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "declined (correct): rdn-d69-recreation-grant.pdf has a text layer but no blank lines Forma could identify. It ",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": true,
+    "seconds": 0.0,
+    "accuracy": 0.0,
+    "coverage": 0.0
+  },
+  {
+    "name": "sshrc-institutional-grant",
+    "path": "corpus/pdf/sshrc-institutional-grant.pdf",
+    "kind": "acroform",
+    "pages": 14,
+    "fields": 166,
+    "attempted": 166,
+    "verified": 166,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "position: shrank text to 11.7pt to fit a 171pt box (width estimated: TimesNewRomanPSMT cannot be measured here)",
+      "get_institution_name: shrank text to 11.1pt to fit a 163pt box (width estimated: TimesNewRomanPSMT cannot be measured here)"
+    ],
+    "error": "",
+    "render_checked": 161,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 17.6,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "t1044-e",
+    "path": "corpus/pdf/t1044-e.pdf",
+    "kind": "flat",
+    "pages": 2,
+    "fields": 75,
+    "attempted": 75,
+    "verified": 75,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "total_receipts_add_lines_100_to_106_107: shrank text to 6.6pt to fit a 99pt line",
+      "other_assets_specify_add_lines_108_to_115_116: shrank text to 6.6pt to fit a 99pt line",
+      "from: shrank text to 7.2pt to fit a 108pt line",
+      "mail_your_completed_return_to: shrank text to 9.3pt to fit a 138pt line"
+    ],
+    "error": "",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 5.7,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "t1044-fill",
+    "path": "corpus/pdf/t1044-fill.pdf",
+    "kind": "acroform",
+    "pages": 2,
+    "fields": 62,
+    "attempted": 62,
+    "verified": 62,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "form1[0].Page1[0].P2[0].P2_Ln100_inpt[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P2[0].P2_Ln101_inpt[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P2[0].P2_Ln102_inpt[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P2[0].P2_Ln103_inpt[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P2[0].P2_Ln104_inpt[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P2[0].P2_Ln105_inpt[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P2[0].P2_Ln106_inpt2[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P2[0].P2_Ln107_grp1[0].P2_Ln107_inpt1[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P2[0].P2_Ln107_grp2[0].P2_Ln107_inpt2[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P3[0].P3_Ln108_inpt[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P3[0].P3_Ln111_inpt[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P3[0].P3_Ln112_inpt[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P3[0].P3_Ln113_inpt[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P3[0].P3_Ln114_inpt[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P3[0].P3_Ln115_inpt2[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P3[0].P3_Ln116_inpt1_grp[0].P3_Ln116_inpt1[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P3[0].P3_Ln116_inpt2_grp[0].P3_Ln116_inpt2[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P3[0].P3_Ln119_grp1[0].P3_Ln119_inpt1[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page1[0].P3[0].P3_Ln119_grp2[0].P3_Ln119_inpt2[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page2[0].P4[0].P4_Ln120_inpt[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page2[0].P4[0].P4_Ln121_inpt[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page2[0].P4[0].P4_Ln122_inpt2[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form",
+      "form1[0].Page2[0].P4[0].P4_Ln1_inpt[0]: value is too long for this field: 31 characters do not fit a 78pt box even at 6.0pt - check the printed form"
+    ],
+    "error": "",
+    "render_checked": 53,
+    "render_bad": [
+      {
+        "key": "form1[0].Page1[0].P2[0].P2_Ln100_inpt[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P2[0].P2_Ln101_inpt[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P2[0].P2_Ln102_inpt[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P2[0].P2_Ln103_inpt[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P2[0].P2_Ln104_inpt[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P2[0].P2_Ln105_inpt[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P2[0].P2_Ln106_inpt2[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P2[0].P2_Ln107_grp1[0].P2_Ln107_inpt1[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P2[0].P2_Ln107_grp2[0].P2_Ln107_inpt2[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P3[0].P3_Ln108_inpt[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P3[0].P3_Ln111_inpt[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P3[0].P3_Ln112_inpt[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P3[0].P3_Ln113_inpt[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P3[0].P3_Ln114_inpt[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P3[0].P3_Ln115_inpt2[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P3[0].P3_Ln116_inpt1_grp[0].P3_Ln116_inpt1[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P3[0].P3_Ln116_inpt2_grp[0].P3_Ln116_inpt2[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P3[0].P3_Ln119_grp1[0].P3_Ln119_inpt1[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page1[0].P3[0].P3_Ln119_grp2[0].P3_Ln119_inpt2[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page2[0].P4[0].P4_Ln120_inpt[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society otenay Riv"
+      },
+      {
+        "key": "form1[0].Page2[0].P4[0].P4_Ln121_inpt[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society otenay Riv"
+      },
+      {
+        "key": "form1[0].Page2[0].P4[0].P4_Ln122_inpt2[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society otenay Riv"
+      },
+      {
+        "key": "form1[0].Page2[0].P4[0].P4_Ln1_inpt[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Society otenay Riv"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 21.1,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "t1235-e",
+    "path": "corpus/pdf/t1235-e.pdf",
+    "kind": "flat",
+    "pages": 2,
+    "fields": 27,
+    "attempted": 27,
+    "verified": 27,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "and_city_phone: shrank text to 7.0pt to fit a 48pt line",
+      "city_phone: shrank text to 7.0pt to fit a 48pt line",
+      "city_phone_2: shrank text to 7.0pt to fit a 48pt line",
+      "city_phone_3: shrank text to 7.0pt to fit a 48pt line",
+      "city_phone_4: shrank text to 7.0pt to fit a 48pt line",
+      "city_phone_city_phone: shrank text to 7.0pt to fit a 48pt line",
+      "city_phone_city_phone_2: shrank text to 7.0pt to fit a 48pt line",
+      "city_phone_5: shrank text to 7.0pt to fit a 48pt line"
+    ],
+    "error": "",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 9.2,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "t1235-fill",
+    "path": "corpus/pdf/t1235-fill.pdf",
+    "kind": "xfa",
+    "pages": 1,
+    "fields": 0,
+    "attempted": 0,
+    "verified": 0,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "declined (correct): t1235-fill.pdf has no AcroForm fields. If it still has a text layer (most municipal forms ",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": true,
+    "seconds": 0.0,
+    "accuracy": 0.0,
+    "coverage": 0.0
+  },
+  {
+    "name": "t1236-e",
+    "path": "corpus/pdf/t1236-e.pdf",
+    "kind": "flat",
+    "pages": 2,
+    "fields": 96,
+    "attempted": 96,
+    "verified": 96,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "p1_slot_13: shrank text to 9.5pt to fit a 141pt line",
+      "p1_slot_14: shrank text to 9.5pt to fit a 141pt line",
+      "p1_slot_15: shrank text to 9.5pt to fit a 141pt line",
+      "p1_slot_16: shrank text to 9.5pt to fit a 141pt line",
+      "p1_slot_17: shrank text to 9.5pt to fit a 141pt line",
+      "p1_slot_18: shrank text to 9.5pt to fit a 141pt line",
+      "p1_slot_19: shrank text to 9.7pt to fit a 143pt line",
+      "p1_slot_20: shrank text to 9.7pt to fit a 143pt line",
+      "p1_slot_21: shrank text to 9.7pt to fit a 143pt line",
+      "p1_slot_22: shrank text to 9.7pt to fit a 143pt line",
+      "p1_slot_23: shrank text to 9.7pt to fit a 143pt line",
+      "p1_slot_24: shrank text to 9.7pt to fit a 143pt line"
+    ],
+    "error": "",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 38.6,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "t1236-fill",
+    "path": "corpus/pdf/t1236-fill.pdf",
+    "kind": "xfa",
+    "pages": 1,
+    "fields": 0,
+    "attempted": 0,
+    "verified": 0,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "declined (correct): t1236-fill.pdf has no AcroForm fields. If it still has a text layer (most municipal forms ",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": true,
+    "seconds": 0.0,
+    "accuracy": 0.0,
+    "coverage": 0.0
+  },
+  {
+    "name": "t1261-fill",
+    "path": "corpus/pdf/t1261-fill.pdf",
+    "kind": "acroform",
+    "pages": 2,
+    "fields": 32,
+    "attempted": 32,
+    "verified": 32,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "",
+    "render_checked": 20,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 19.4,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "t2-e",
+    "path": "corpus/pdf/t2-e.pdf",
+    "kind": "flat",
+    "pages": 9,
+    "fields": 372,
+    "attempted": 372,
+    "verified": 372,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "during_the_tax_year_provide_the_the_change_043: shrank text to 6.6pt to fit a 99pt line",
+      "section_261_state_the_functional_currency_used_0: shrank text to 6.8pt to fit a 102pt line",
+      "015: shrank text to 7.0pt to fit a 105pt line",
+      "017: shrank text to 7.0pt to fit a 105pt line",
+      "025: shrank text to 7.0pt to fit a 105pt line",
+      "027: shrank text to 7.0pt to fit a 105pt line",
+      "035: shrank text to 7.0pt to fit a 105pt line",
+      "037: shrank text to 7.0pt to fit a 105pt line",
+      "012: shrank text to 7.2pt to fit a 107pt line",
+      "023: shrank text to 7.2pt to fit a 107pt line",
+      "032: shrank text to 7.2pt to fit a 107pt line",
+      "corporation_income_tax_guide: shrank text to 7.2pt to fit a 108pt line",
+      "months_after_the_end_of_the_corporation_s_tax_ye: shrank text to 8.3pt to fit a 123pt line",
+      "p1_slot: shrank text to 9.2pt to fit a 136pt line",
+      "p1_slot_2: shrank text to 9.2pt to fit a 136pt line",
+      "032_2: shrank text to 9.2pt to fit a 136pt line",
+      "5_other_corporation_specify: shrank text to 9.3pt to fit a 138pt line",
+      "employer_deduction_for_non_qualified_securities_: shrank text to 6.8pt to fit a 102pt line",
+      "total_510: shrank text to 8.1pt to fit a 120pt line",
+      "p5_slot_3: shrank text to 8.1pt to fit a 120pt line",
+      "1: shrank text to 8.1pt to fit a 120pt line",
+      "500: shrank text to 8.1pt to fit a 120pt line",
+      "505: shrank text to 8.1pt to fit a 120pt line",
+      "2: shrank text to 8.1pt to fit a 120pt line",
+      "p5_slot_5: shrank text to 8.1pt to fit a 120pt line",
+      "p5_slot_6: shrank text to 8.1pt to fit a 120pt line",
+      "3: shrank text to 8.1pt to fit a 120pt line",
+      "p5_slot_7: shrank text to 8.1pt to fit a 120pt line",
+      "p5_slot_8: shrank text to 8.1pt to fit a 120pt line",
+      "4: shrank text to 8.1pt to fit a 120pt line",
+      "4_2: shrank text to 8.1pt to fit a 120pt line",
+      "p5_slot_9: shrank text to 8.1pt to fit a 120pt line",
+      "income_tax_credit_from_line_632_on_page_8: shrank text to 8.9pt to fit a 132pt line",
+      "tax_credit_from_line_636_on_page_8: shrank text to 8.8pt to fit a 131pt line",
+      "p6_slot_2: shrank text to 6.0pt to fit a 91pt line",
+      "k_30_2_3: shrank text to 6.0pt to fit a 91pt line",
+      "refund_line_700_minus_line_780_from_page_9: shrank text to 6.0pt to fit a 91pt line",
+      "e_l_or_m_whichever_is_the_least_450: shrank text to 6.0pt to fit a 91pt line",
+      "year_line_530_of_the_preceding_tax_year_520: shrank text to 6.2pt to fit a 93pt line",
+      "the_previous_tax_year_line_545_of_the_preceding: shrank text to 6.2pt to fit a 93pt line",
+      "an_amalgamation_or_the_wind_up_of_a_subsidiary_5: shrank text to 6.2pt to fit a 93pt line",
+      "erdtoh_dividend_refund_for_the_previous_tax_year: shrank text to 6.2pt to fit a 93pt line",
+      "an_amalgamation_or_the_wind_up_of_a_subsidiary_5_2: shrank text to 6.2pt to fit a 93pt line",
+      "on_an_amalgamation_or_the_wind_up_of_a_subsidiar: shrank text to 6.2pt to fit a 93pt line",
+      "nerdtoh_dividend_refund_for_the_previous_tax_yea: shrank text to 6.2pt to fit a 93pt line",
+      "at_the_end_of_the_tax_year_line_530: shrank text to 6.4pt to fit a 96pt line",
+      "at_the_end_of_the_tax_year_line_545: shrank text to 6.4pt to fit a 96pt line",
+      "on_an_amalgamation_or_the_wind_up_of_a_subsidiar_2: shrank text to 6.3pt to fit a 94pt line",
+      "investment_tax_credit_from_schedule_31_652_subto: shrank text to 7.7pt to fit a 114pt line",
+      "tax_instalments_paid_840_total_credits_890: shrank text to 8.1pt to fit a 120pt line",
+      "956: shrank text to 7.4pt to fit a 111pt line",
+      "959: shrank text to 7.4pt to fit a 111pt line"
+    ],
+    "error": "",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 57.8,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "t2-fill",
+    "path": "corpus/pdf/t2-fill.pdf",
+    "kind": "acroform",
+    "pages": 9,
+    "fields": 340,
+    "attempted": 340,
+    "verified": 340,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "form1[0].Page1[0].ID_Sub[0].Right_sun[0].Field_079[0]: shrank text to 6.2pt to fit a 100pt box",
+      "form1[0].Page3[0].Additionnal_info_sub[0].Percentage_285[0].Numeric_Percent_Underlined[0]: value is too long for this field: 31 characters do not fit a 31pt box even at 6.0pt - check the printed form",
+      "form1[0].Page3[0].Additionnal_info_sub[0].Percentage_287[0].Numeric_Percent_Underlined[1]: value is too long for this field: 31 characters do not fit a 31pt box even at 6.0pt - check the printed form",
+      "form1[0].Page3[0].Additionnal_info_sub[0].Percentage_289[0].Numeric_Percent_Underlined[2]: value is too long for this field: 31 characters do not fit a 31pt box even at 6.0pt - check the printed form",
+      "form1[0].Page5[0].Small_Bus_Ded_Suite[0].Table_pt2[0].Row1[0].Assigned_Income[0]: shrank text to 7.4pt to fit a 118pt box",
+      "form1[0].Page5[0].Small_Bus_Ded_Suite[0].Table_pt2[0].Row1[0].Assigned_Limit[0]: shrank text to 7.4pt to fit a 118pt box",
+      "form1[0].Page5[0].Small_Bus_Ded_Suite[0].Table_pt2[0].Row2[0].Assigned_Income[0]: shrank text to 7.4pt to fit a 118pt box",
+      "form1[0].Page5[0].Small_Bus_Ded_Suite[0].Table_pt2[0].Row2[0].Assigned_Limit[0]: shrank text to 7.4pt to fit a 118pt box",
+      "form1[0].Page5[0].Small_Bus_Ded_Suite[0].Table_pt2[0].Row3[0].Assigned_Income[0]: shrank text to 7.4pt to fit a 118pt box",
+      "form1[0].Page5[0].Small_Bus_Ded_Suite[0].Table_pt2[0].Row3[0].Assigned_Limit[0]: shrank text to 7.4pt to fit a 118pt box",
+      "form1[0].Page5[0].Small_Bus_Ded_Suite[0].Table_pt2[0].Row4[0].Assigned_Income[0]: shrank text to 7.4pt to fit a 118pt box",
+      "form1[0].Page5[0].Small_Bus_Ded_Suite[0].Table_pt2[0].Row4[0].Assigned_Limit[0]: shrank text to 7.4pt to fit a 118pt box",
+      "form1[0].Page9[0].Summary_sub[0].Field_894[0]: value is too long for this field: 31 characters do not fit a 10pt box even at 6.0pt - check the printed form",
+      "form1[0].Page9[0].Summary_sub[0].Field_925[0]: value is too long for this field: 31 characters do not fit a 70pt box even at 6.0pt - check the printed form",
+      "form1[0].Page9[0].Language_sub[0].Field_990[0]: value is too long for this field: 31 characters do not fit a 10pt box even at 6.0pt - check the printed form"
+    ],
+    "error": "",
+    "render_checked": 228,
+    "render_bad": [
+      {
+        "key": "form1[0].Page3[0].Additionnal_info_sub[0].Percentage_285[0].Numeric_Percent_Underlined[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Arts Society"
+      },
+      {
+        "key": "form1[0].Page3[0].Additionnal_info_sub[0].Percentage_287[0].Numeric_Percent_Underlined[1]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Arts Society"
+      },
+      {
+        "key": "form1[0].Page3[0].Additionnal_info_sub[0].Percentage_289[0].Numeric_Percent_Underlined[2]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Arts Society"
+      },
+      {
+        "key": "form1[0].Page9[0].Summary_sub[0].Field_894[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "ety ety"
+      },
+      {
+        "key": "form1[0].Page9[0].Summary_sub[0].Field_925[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "otenay Riverside Arts Socie otenay River"
+      },
+      {
+        "key": "form1[0].Page9[0].Language_sub[0].Field_990[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "ersid ersid"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 281.4,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "t2200-fill",
+    "path": "corpus/pdf/t2200-fill.pdf",
+    "kind": "acroform",
+    "pages": 3,
+    "fields": 84,
+    "attempted": 84,
+    "verified": 84,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "form1[0].Page1[0].PartA[0].Ident[0].Tax_Year_Fill[0]: value is too long for this field: 31 characters do not fit a 72pt box even at 6.0pt - check the printed form",
+      "form1[0].Page3[0].PartD[0].Declaration1[0].PhoneNumber[0].Ext_Fill[0]: value is too long for this field: 12 characters do not fit a 33pt box even at 6.0pt - check the printed form"
+    ],
+    "error": "",
+    "render_checked": 46,
+    "render_bad": [
+      {
+        "key": "form1[0].Page1[0].PartA[0].Ident[0].Tax_Year_Fill[0]",
+        "want": "Kootenay Riverside Arts Society",
+        "shown": "Kootenay Riverside Arts S"
+      }
+    ],
+    "declined_ok": false,
+    "seconds": 17.8,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "t3010-24e",
+    "path": "corpus/pdf/t3010-24e.pdf",
+    "kind": "flat",
+    "pages": 11,
+    "fields": 334,
+    "attempted": 334,
+    "verified": 334,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [
+      "bn_9_digits_2_letters_4_digits_example_123456789: shrank text to 6.6pt to fit a 201pt line",
+      "collected_by_the_fundraisers_on_behalf_of_the_ch: shrank text to 8.3pt to fit a 77pt line",
+      "2660_specify: shrank text to 6.6pt to fit a 99pt line",
+      "2790_specify: shrank text to 9.0pt to fit a 133pt line",
+      "a_tax_receipt_was_not_issued_by_the_charity: shrank text to 8.3pt to fit a 77pt line",
+      "name_print: shrank text to 8.2pt to fit a 122pt line",
+      "complete_street_address: shrank text to 9.9pt to fit a 180pt line",
+      "p6_slot_3: shrank text to 6.6pt to fit a 99pt line",
+      "p6_slot_4: shrank text to 6.6pt to fit a 99pt line",
+      "p6_slot_5: shrank text to 6.6pt to fit a 99pt line",
+      "2_canadian_dollar: shrank text to 7.0pt to fit a 104pt line",
+      "p6_slot_6: shrank text to 7.0pt to fit a 104pt line",
+      "p6_slot_7: shrank text to 7.0pt to fit a 104pt line",
+      "p6_slot_8: shrank text to 7.5pt to fit a 112pt line",
+      "on_programs_or_devoted_any_of: shrank text to 7.6pt to fit a 113pt line",
+      "3_using_the_table_below: shrank text to 7.6pt to fit a 113pt line",
+      "the_countries_outside: shrank text to 7.6pt to fit a 113pt line",
+      "p6_slot_9: shrank text to 7.6pt to fit a 113pt line",
+      "p6_slot_10: shrank text to 7.6pt to fit a 113pt line",
+      "p6_slot_11: shrank text to 7.6pt to fit a 113pt line",
+      "p6_slot_12: shrank text to 7.6pt to fit a 113pt line",
+      "p6_slot_13: shrank text to 7.6pt to fit a 113pt line",
+      "p6_slot_14: shrank text to 7.6pt to fit a 113pt line",
+      "p6_slot_15: shrank text to 7.6pt to fit a 113pt line",
+      "p6_slot_16: shrank text to 7.6pt to fit a 113pt line",
+      "see_list_at_the_end_of_schedule_2: shrank text to 9.4pt to fit a 138pt line",
+      "p6_slot_17: shrank text to 9.4pt to fit a 138pt line",
+      "for_example_seasonal_employees_the_charity_emplo: shrank text to 9.3pt to fit a 85pt line",
+      "565_specify: shrank text to 7.7pt to fit a 114pt line",
+      "the_charity_has_issued_or_will_issue_tax_receipt: shrank text to 6.6pt to fit a 62pt line",
+      "of_all_donated_goods_used_in_charity_s_own_activ: shrank text to 6.6pt to fit a 62pt line",
+      "grants_and_scholarships_as_part_of_charity_s_own: shrank text to 6.6pt to fit a 62pt line",
+      "line_835_this_is_your_charity_s_disbursement_quo: shrank text to 6.6pt to fit a 62pt line"
+    ],
+    "error": "",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": false,
+    "seconds": 50.1,
+    "accuracy": 1.0,
+    "coverage": 1.0
+  },
+  {
+    "name": "t3010-fill",
+    "path": "corpus/pdf/t3010-fill.pdf",
+    "kind": "xfa",
+    "pages": 1,
+    "fields": 0,
+    "attempted": 0,
+    "verified": 0,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "declined (correct): t3010-fill.pdf has no AcroForm fields. If it still has a text layer (most municipal forms ",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": true,
+    "seconds": 0.0,
+    "accuracy": 0.0,
+    "coverage": 0.0
+  },
+  {
+    "name": "victoria-foundation-guidelines",
+    "path": "corpus/pdf/victoria-foundation-guidelines.pdf",
+    "kind": "flat",
+    "pages": 17,
+    "fields": 0,
+    "attempted": 0,
+    "verified": 0,
+    "refused": 0,
+    "skipped": [],
+    "failed": [],
+    "warnings": [],
+    "error": "declined (correct): victoria-foundation-guidelines.pdf does not look like a form: only 1.7 blanks per page ove",
+    "render_checked": 0,
+    "render_bad": [],
+    "declined_ok": true,
+    "seconds": 0.8,
+    "accuracy": 0.0,
+    "coverage": 0.0
+  }
+]

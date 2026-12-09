@@ -1,0 +1,394 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_da6ca5465f083e89715e75c7",
+  "source": "https://rdck.jotform.com/211086574870864",
+  "summary": {
+    "commit": {
+      "submitted": false,
+      "url": "https://rdck.jotform.com/211086574870864"
+    },
+    "failed": [
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q18_projectStart[year]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q18_projectStart[month]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q18_projectStart[day]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q19_projectEnd[year]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q19_projectEnd[month]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q19_projectEnd[day]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q37_date37[year]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q37_date37[month]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q37_date37[day]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "website"
+      }
+    ],
+    "filled": [
+      {
+        "key": "q44_monthyearGrant44",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q41_area",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q8_applicantsocietyName",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q46_projectTitle",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "q17_contactName[first]",
+        "read_back": "Avery",
+        "value": "Avery"
+      },
+      {
+        "key": "q17_contactName[last]",
+        "read_back": "Lindqvist",
+        "value": "Lindqvist"
+      },
+      {
+        "key": "q10_websiteif",
+        "read_back": "https://kootenayriversidearts.ca",
+        "value": "https://kootenayriversidearts.ca"
+      },
+      {
+        "key": "q11_phoneNumber11[full]",
+        "read_back": "(250) 352-4417",
+        "value": "(250) 352-4417"
+      },
+      {
+        "key": "q43_email",
+        "read_back": "avery@kootenayriversidearts.ca",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "key": "lite_mode_18",
+        "read_back": "2026-11-01",
+        "value": "2026-11-01"
+      },
+      {
+        "key": "lite_mode_19",
+        "read_back": "2027-03-31",
+        "value": "2027-03-31"
+      },
+      {
+        "key": "q24_pleaseDiscuss",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "q26_revenue[0][]",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q26_revenue[0][]#19",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q26_revenue[1][]",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q26_revenue[1][]#21",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q26_revenue[2][]",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q26_revenue[2][]#23",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q26_revenue[3][]",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q26_revenue[3][]#25",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q26_revenue[4][]",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q26_revenue[4][]#27",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q29_expenditures[0][]",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q29_expenditures[0][]#29",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q29_expenditures[0][]#30",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q29_expenditures[1][]",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q29_expenditures[1][]#32",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q29_expenditures[1][]#33",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q29_expenditures[2][]",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q29_expenditures[2][]#35",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q29_expenditures[2][]#36",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q29_expenditures[3][]",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q29_expenditures[3][]#38",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q29_expenditures[3][]#39",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q29_expenditures[4][]",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q29_expenditures[4][]#41",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q29_expenditures[4][]#42",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q29_expenditures[5][]",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q29_expenditures[5][]#44",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q29_expenditures[5][]#45",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q29_expenditures[6][]",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q29_expenditures[6][]#47",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q29_expenditures[6][]#48",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "q29_expenditures[7][]",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q29_expenditures[7][]#50",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q29_expenditures[7][]#51",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "file",
+        "read_back": 1,
+        "value": "corpus/attachments/budget.pdf"
+      },
+      {
+        "key": "file#53",
+        "read_back": 1,
+        "value": "corpus/attachments/budget.pdf"
+      },
+      {
+        "key": "q39_iAcknowledge[]",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "lite_mode_37",
+        "read_back": "2026-09-26",
+        "value": "2026-09-26"
+      },
+      {
+        "key": "q40_fullName[first]",
+        "read_back": "Avery",
+        "value": "Avery"
+      },
+      {
+        "key": "q40_fullName[last]",
+        "read_back": "Lindqvist",
+        "value": "Lindqvist"
+      }
+    ],
+    "form": {
+      "channel": "web",
+      "fields": 62,
+      "fingerprint": "f1_da6ca5465f083e89715e75c7",
+      "source": "https://rdck.jotform.com/211086574870864",
+      "title": "Community Development Grant - Financial Report"
+    },
+    "needs_signature": [],
+    "ok": false,
+    "recognition_score": 0.02,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "file": "attachment",
+      "file#53": "attachment",
+      "lite_mode_18": "interview",
+      "lite_mode_19": "interview",
+      "lite_mode_37": "interview",
+      "q10_websiteif": "interview",
+      "q11_phoneNumber11[full]": "interview",
+      "q17_contactName[first]": "interview",
+      "q17_contactName[last]": "interview",
+      "q18_projectStart[day]": "interview",
+      "q18_projectStart[month]": "interview",
+      "q18_projectStart[year]": "interview",
+      "q19_projectEnd[day]": "interview",
+      "q19_projectEnd[month]": "interview",
+      "q19_projectEnd[year]": "interview",
+      "q24_pleaseDiscuss": "interview",
+      "q26_revenue[0][]": "interview",
+      "q26_revenue[0][]#19": "interview",
+      "q26_revenue[1][]": "interview",
+      "q26_revenue[1][]#21": "interview",
+      "q26_revenue[2][]": "interview",
+      "q26_revenue[2][]#23": "interview",
+      "q26_revenue[3][]": "interview",
+      "q26_revenue[3][]#25": "interview",
+      "q26_revenue[4][]": "interview",
+      "q26_revenue[4][]#27": "interview",
+      "q29_expenditures[0][]": "interview",
+      "q29_expenditures[0][]#29": "interview",
+      "q29_expenditures[0][]#30": "interview",
+      "q29_expenditures[1][]": "interview",
+      "q29_expenditures[1][]#32": "interview",
+      "q29_expenditures[1][]#33": "interview",
+      "q29_expenditures[2][]": "interview",
+      "q29_expenditures[2][]#35": "interview",
+      "q29_expenditures[2][]#36": "interview",
+      "q29_expenditures[3][]": "interview",
+      "q29_expenditures[3][]#38": "interview",
+      "q29_expenditures[3][]#39": "interview",
+      "q29_expenditures[4][]": "interview",
+      "q29_expenditures[4][]#41": "interview",
+      "q29_expenditures[4][]#42": "interview",
+      "q29_expenditures[5][]": "interview",
+      "q29_expenditures[5][]#44": "interview",
+      "q29_expenditures[5][]#45": "interview",
+      "q29_expenditures[6][]": "interview",
+      "q29_expenditures[6][]#47": "interview",
+      "q29_expenditures[6][]#48": "interview",
+      "q29_expenditures[7][]": "interview",
+      "q29_expenditures[7][]#50": "interview",
+      "q29_expenditures[7][]#51": "interview",
+      "q37_date37[day]": "interview",
+      "q37_date37[month]": "interview",
+      "q37_date37[year]": "interview",
+      "q39_iAcknowledge[]": "interview",
+      "q40_fullName[first]": "interview",
+      "q40_fullName[last]": "interview",
+      "q41_area": "interview",
+      "q43_email": "interview",
+      "q44_monthyearGrant44": "interview",
+      "q46_projectTitle": "interview",
+      "q8_applicantsocietyName": "interview",
+      "website": "interview"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

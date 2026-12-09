@@ -1,0 +1,39 @@
+{
+  "channel": "web",
+  "created": 1790785305.601842,
+  "field_keys": [
+    "xf-518≡xf-2793",
+    "message",
+    "clientEmail",
+    "consent"
+  ],
+  "fills": 1,
+  "fingerprint": "f1_6def542f32557e16c0a11573",
+  "geometry": [],
+  "mappings": {
+    "clientEmail": {
+      "fact_key": "form.enter_your_email_address_if_you_would_like_a_reply",
+      "hits": 1,
+      "label": "Enter your email address if you would like a reply:",
+      "updated": 1790785305.610293
+    },
+    "consent": {
+      "fact_key": "form.i_consent",
+      "hits": 1,
+      "label": "I consent",
+      "updated": 1790785305.613291
+    },
+    "message": {
+      "fact_key": "form.don_t_provide_personal_information_._comments_will_be_sent_to_servicebc_gov.bc.ca",
+      "hits": 1,
+      "label": "*Don't provide personal information . Comments will be sent to 'servicebc@gov.bc.ca'",
+      "updated": 1790785305.605692
+    }
+  },
+  "name": "Vehicle Disposal Application - Province of British Columbia",
+  "schema": 1,
+  "sources": [
+    "https://forms2.gov.bc.ca/forms/content?id=C71E47EABDAE4182922F89065301C2C0"
+  ],
+  "updated": 1790785305.613292
+}

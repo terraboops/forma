@@ -1,0 +1,384 @@
+{
+  "channel": "pdf",
+  "fingerprint": "f1_d12ee208ea4cece20bd66887",
+  "source": "corpus/pdf/rc4288-fill.pdf",
+  "summary": {
+    "commit": {
+      "flattened": false,
+      "output": "corpus/out/coldstart/rc4288-fill-coldstart.pdf",
+      "source": "corpus/pdf/rc4288-fill.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "form1[0].#pageSet[0].Page1[0].ClearData_EN[0]",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "form1[0].#pageSet[0].Page1[1].ClearData_EN[0]",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "form1[0].Page2[0].NameAddress_subform[0].Taxpayer[0]",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "form1[0].Page2[0].NameAddress_subform[0].MailingAddress[0]",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "form1[0].Page2[0].NameAddress_subform[0].City[0]",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "form1[0].Page2[0].NameAddress_subform[0].ProvStateTerr[0]",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "form1[0].Page2[0].NameAddress_subform[0].ID_PostalCode[0]",
+        "read_back": "V4",
+        "value": "V4"
+      },
+      {
+        "key": "form1[0].Page2[0].NameAddress_subform[0].Country[0]",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "form1[0].Page2[0].AcctNumber_subform[0].SIN_subform[0].SIN_Comb[0].SIN[0]",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "form1[0].Page2[0].AcctNumber_subform[0].Employer_subform[0].Employer_AcctNum[0].Account_Number_RT1[0]",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "form1[0].Page2[0].AcctNumber_subform[0].GST_subform[0].GSTHST_registrant[0].Account_Number_RT1[0]",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "form1[0].Page2[0].AcctNumber_subform[0].Corp_subform[0].GSTHST_AcctNum[0].Account_Number_RT1[0]",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "form1[0].Page2[0].AcctNumber_subform[0].OtherAcctNumber[0]",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "form1[0].Page2[0].Telephone_subform[0].HomePhoneNumber_group[0].Home[0]",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "form1[0].Page2[0].Telephone_subform[0].WorkPhoneNumber_group[0].Work[0]",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "form1[0].Page2[0].Section2_subform[0].Sub_Section1[0].Penalty[0]",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "form1[0].Page2[0].Section2_subform[0].Sub_Section1[0].Interest[0]",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].OtherSpecify1[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].OtherSpecify2[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].TaxationYear[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].PayPeriods[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].ReportingPeriods[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].PeriodInvolved[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].#pageSet[0].Page1[2].ClearData_EN[0]",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "form1[0].Page3[0].Describe_group[0].Describe[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page3[0].Section_3_sf[0].NameofRep[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page3[0].Section_3_sf[0].Title[0]",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "form1[0].Page3[0].Section_3_sf[0].NameofFirm[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].Page3[0].Section_3_sf[0].Address[0]",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "form1[0].Page3[0].Section_3_sf[0].Home_PhoneNumber_group[0].Home[0]",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "form1[0].Page3[0].Section_3_sf[0].Business_PhoneNumber_group[0].Home[1]",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "form1[0].#pageSet[0].Page1[3].ClearData_EN[0]",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      }
+    ],
+    "form": {
+      "channel": "pdf",
+      "fields": 49,
+      "fingerprint": "f1_d12ee208ea4cece20bd66887",
+      "source": "corpus/pdf/rc4288-fill.pdf",
+      "title": "Request for Taxpayer Relief – Cancel or Waive Penalties or Interest"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 1.0,
+    "recognized": true,
+    "render_evidence": {
+      "form1[0].Page2[0].AcctNumber_subform[0].Corp_subform[0].GSTHST_AcctNum[0].Account_Number_RT1[0]": {
+        "ok": true,
+        "page_shows": "S 0 0 7 1 8 8 2",
+        "wrote": "S0071882"
+      },
+      "form1[0].Page2[0].AcctNumber_subform[0].Employer_subform[0].Employer_AcctNum[0].Account_Number_RT1[0]": {
+        "ok": true,
+        "page_shows": "S 0 0 7 1 8 8 2",
+        "wrote": "S0071882"
+      },
+      "form1[0].Page2[0].AcctNumber_subform[0].GST_subform[0].GSTHST_registrant[0].Account_Number_RT1[0]": {
+        "ok": true,
+        "page_shows": "S 0 0 7 1 8 8 2",
+        "wrote": "S0071882"
+      },
+      "form1[0].Page2[0].AcctNumber_subform[0].OtherAcctNumber[0]": {
+        "ok": true,
+        "page_shows": "S0071882",
+        "wrote": "S0071882"
+      },
+      "form1[0].Page2[0].AcctNumber_subform[0].SIN_subform[0].SIN_Comb[0].SIN[0]": {
+        "ok": true,
+        "page_shows": "S 0 0 7 1 8 8 2",
+        "wrote": "S0071882"
+      },
+      "form1[0].Page2[0].NameAddress_subform[0].City[0]": {
+        "ok": true,
+        "page_shows": "412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "form1[0].Page2[0].NameAddress_subform[0].Country[0]": {
+        "ok": true,
+        "page_shows": "412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "form1[0].Page2[0].NameAddress_subform[0].ID_PostalCode[0]": {
+        "ok": true,
+        "page_shows": "V4",
+        "wrote": "V4"
+      },
+      "form1[0].Page2[0].NameAddress_subform[0].MailingAddress[0]": {
+        "ok": true,
+        "page_shows": "412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "form1[0].Page2[0].NameAddress_subform[0].ProvStateTerr[0]": {
+        "ok": true,
+        "page_shows": "412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "form1[0].Page2[0].NameAddress_subform[0].Taxpayer[0]": {
+        "ok": true,
+        "page_shows": "412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section1[0].Interest[0]": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section1[0].Penalty[0]": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].OtherSpecify1[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].OtherSpecify2[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].PayPeriods[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].PeriodInvolved[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].ReportingPeriods[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].TaxationYear[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].Page2[0].Telephone_subform[0].HomePhoneNumber_group[0].Home[0]": {
+        "ok": true,
+        "page_shows": "2 5 0 - 3 5 2 - 4 4 1 7",
+        "wrote": "250-352-4417"
+      },
+      "form1[0].Page2[0].Telephone_subform[0].WorkPhoneNumber_group[0].Work[0]": {
+        "ok": true,
+        "page_shows": "2 5 0 - 3 5 2 - 4 4 1 7",
+        "wrote": "250-352-4417"
+      },
+      "form1[0].Page3[0].Describe_group[0].Describe[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].Page3[0].Section_3_sf[0].Address[0]": {
+        "ok": true,
+        "page_shows": "412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "form1[0].Page3[0].Section_3_sf[0].Business_PhoneNumber_group[0].Home[1]": {
+        "ok": true,
+        "page_shows": "Business telephone number 2 5 0 - 3 5 2 - 4 4 1 7",
+        "wrote": "250-352-4417"
+      },
+      "form1[0].Page3[0].Section_3_sf[0].Home_PhoneNumber_group[0].Home[0]": {
+        "ok": true,
+        "page_shows": "Home telephone number 2 5 0 - 3 5 2 - 4 4 1 7",
+        "wrote": "250-352-4417"
+      },
+      "form1[0].Page3[0].Section_3_sf[0].NameofFirm[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].Page3[0].Section_3_sf[0].NameofRep[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].Page3[0].Section_3_sf[0].Title[0]": {
+        "ok": true,
+        "page_shows": "Riverside Winter Concert Series",
+        "wrote": "Riverside Winter Concert Series"
+      }
+    },
+    "skipped": [
+      "form1[0].Page2[0].AcctNumber_subform[0].Employer_subform[0].Employer_AcctNum[0].Account_Number_RT[0]",
+      "form1[0].Page2[0].AcctNumber_subform[0].Employer_subform[0].Employer_AcctNum[0].Account_Number_RT2[0]",
+      "form1[0].Page2[0].AcctNumber_subform[0].GST_subform[0].GSTHST_registrant[0].Account_Number_RT[0]",
+      "form1[0].Page2[0].AcctNumber_subform[0].GST_subform[0].GSTHST_registrant[0].Account_Number_RT2[0]",
+      "form1[0].Page2[0].AcctNumber_subform[0].Corp_subform[0].GSTHST_AcctNum[0].Account_Number_RT[0]",
+      "form1[0].Page2[0].AcctNumber_subform[0].Corp_subform[0].GSTHST_AcctNum[0].Account_Number_RT2[0]",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section1[0].PenaltyWaiver[0]",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section1[0].InterestWaiver[0]",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].Error_chk[0]",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].Disaster_chk[0]",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].Delay_chk[0]",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].Death_chk[0]",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].Hardship_chk[0]",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].Disturbance_chk[0]",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].Other_chk[0]",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section4[0].RadioButtonGroup[0]",
+      "form1[0].Page3[0].Section_3_sf[0].Date_Comb[0].SignDate[0]"
+    ],
+    "sources": {
+      "form1[0].#pageSet[0].Page1[0].ClearData_EN[0]": "fact:form.clear_data",
+      "form1[0].#pageSet[0].Page1[1].ClearData_EN[0]": "fact:form.clear_data",
+      "form1[0].#pageSet[0].Page1[2].ClearData_EN[0]": "fact:form.clear_data",
+      "form1[0].#pageSet[0].Page1[3].ClearData_EN[0]": "fact:form.clear_data",
+      "form1[0].Page2[0].AcctNumber_subform[0].Corp_subform[0].GSTHST_AcctNum[0].Account_Number_RT1[0]": "fact:form.first_9_digits_of_the_corporation_account_number",
+      "form1[0].Page2[0].AcctNumber_subform[0].Employer_subform[0].Employer_AcctNum[0].Account_Number_RT1[0]": "fact:form.first_9_digits_of_the_employer_account_number",
+      "form1[0].Page2[0].AcctNumber_subform[0].GST_subform[0].GSTHST_registrant[0].Account_Number_RT1[0]": "fact:form.first_9_digits_of_the_gst_hst_registrant_account_number",
+      "form1[0].Page2[0].AcctNumber_subform[0].OtherAcctNumber[0]": "fact:form.other_account_number_type_of_return_etcetera",
+      "form1[0].Page2[0].AcctNumber_subform[0].SIN_subform[0].SIN_Comb[0].SIN[0]": "fact:form.individual._social_insurance_number._9_digits",
+      "form1[0].Page2[0].NameAddress_subform[0].City[0]": "fact:form.taxpayer_s_mailing_address._city",
+      "form1[0].Page2[0].NameAddress_subform[0].Country[0]": "fact:form.taxpayer_s_mailing_address._country_if_other_than_canada",
+      "form1[0].Page2[0].NameAddress_subform[0].ID_PostalCode[0]": "fact:form.taxpayer_s_mailing_address._postal_code_6_characters_or_zip_code_5_digits",
+      "form1[0].Page2[0].NameAddress_subform[0].MailingAddress[0]": "fact:form.taxpayer_s_mailing_address",
+      "form1[0].Page2[0].NameAddress_subform[0].ProvStateTerr[0]": "fact:form.taxpayer_s_mailing_address._province_territory_or_state",
+      "form1[0].Page2[0].NameAddress_subform[0].Taxpayer[0]": "fact:form.taxpayer_name",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section1[0].Interest[0]": "fact:form.interest_relief._specify_type_of_interest_and_amount_if_known",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section1[0].Penalty[0]": "fact:form.penalty_relief._specify_type_of_penalty_and_amount_if_known",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].OtherSpecify1[0]": "fact:form.other_circumstances._specify",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].OtherSpecify2[0]": "fact:form.other_circumstances._specify._continued",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].PayPeriods[0]": "fact:form.years_s_period_s_involved._employers_indicate_the_pay_period_s_or_type_of_information_return_involved",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].PeriodInvolved[0]": "fact:form.years_s_period_s_involved._others_indicate_period_s_year_s_involved",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].ReportingPeriods[0]": "fact:form.years_s_period_s_involved._gst_hst_registrants_indicate_the_reporting_period_s_involved",
+      "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].TaxationYear[0]": "fact:form.years_s_period_s_involved._individuals_corporations_indicate_the_taxation_year_s_taxation_year-end_s",
+      "form1[0].Page2[0].Telephone_subform[0].HomePhoneNumber_group[0].Home[0]": "fact:form.home_telephone_number._10_digits_for_a_north_american_telephone_number_or_up_to_15_digits_for_an_international_number",
+      "form1[0].Page2[0].Telephone_subform[0].WorkPhoneNumber_group[0].Work[0]": "fact:form.work_telephone_number._10_digits_for_a_north_american_telephone_number_or_up_to_15_digits_for_an_international_number",
+      "form1[0].Page3[0].Describe_group[0].Describe[0]": "fact:form.first_review_describe_all_the_circumstances_and_facts_supporting_your_request_for_relief_from_penalties_and_interest._explain_how_the_circumstances_prevented_you_from_meeting_your_tax_obligations._pr",
+      "form1[0].Page3[0].Section_3_sf[0].Address[0]": "fact:form.representative_s_address",
+      "form1[0].Page3[0].Section_3_sf[0].Business_PhoneNumber_group[0].Home[1]": "fact:form.business_telephone_number._10_digits_for_a_north_american_telephone_number_or_up_to_15_digits_for_an_international_number",
+      "form1[0].Page3[0].Section_3_sf[0].Home_PhoneNumber_group[0].Home[0]": "fact:form.home_telephone_number._10_digits_for_a_north_american_telephone_number_or_up_to_15_digits_for_an_international_number",
+      "form1[0].Page3[0].Section_3_sf[0].NameofFirm[0]": "fact:form.representative_s_firm_if_applicable",
+      "form1[0].Page3[0].Section_3_sf[0].NameofRep[0]": "fact:form.name_of_taxpayer_or_representative",
+      "form1[0].Page3[0].Section_3_sf[0].Title[0]": "fact:form.title_of_representative_if_applicable"
+    },
+    "submitted": true,
+    "warnings": []
+  }
+}

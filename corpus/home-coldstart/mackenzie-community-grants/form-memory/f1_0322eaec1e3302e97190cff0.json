@@ -1,0 +1,606 @@
+{
+  "channel": "pdf",
+  "created": 1790573928.518511,
+  "field_keys": [
+    "CONTACT INFORMATION 1",
+    "CONTACT INFORMATION 2",
+    "1",
+    "2",
+    "3",
+    "1_2",
+    "2_2",
+    "Text1",
+    "How long has the organization operated in the community",
+    "Pres",
+    "Vice Pres",
+    "Secretary",
+    "Treasurer",
+    "Check Box2",
+    "Check Box3",
+    "undefined",
+    "Check Box4",
+    "Check Box5",
+    "Check Box6",
+    "Check Box7",
+    "Text8.0",
+    "Text8.1",
+    "Text8.2",
+    "Text8.3",
+    "Text8.4.0",
+    "Text9.0",
+    "Text9.1",
+    "Text9.2.0",
+    "Text9.2.1",
+    "Text9.2.2",
+    "Text10.0",
+    "Check Box12",
+    "Check Box11",
+    "Text10.1",
+    "undefined_2",
+    "undefined_3",
+    "Text13",
+    "DescriptionRow1",
+    "Amount Row1.0",
+    "SECURED FUNDSRow1",
+    "Secured Amount 1",
+    "DescriptionRow2",
+    "Amount Row1.1",
+    "SECURED FUNDSRow2",
+    "Secured Amount 2",
+    "DescriptionRow3",
+    "Amount Row1.2",
+    "SECURED FUNDSRow3",
+    "Secured Amount 3",
+    "DescriptionRow4",
+    "Amount Row1.3",
+    "SECURED FUNDSRow4",
+    "Secured Amount 4",
+    "DescriptionRow5",
+    "Amount Row1.4",
+    "SECURED FUNDSRow5",
+    "Secured Amount 5",
+    "DescriptionRow6",
+    "Amount Row1.5",
+    "Secured TOTAL",
+    "DescriptionRow7",
+    "Amount Row1.6",
+    "DescriptionRow8",
+    "Amount Row1.7",
+    "ANTICIPATED FUNDSRow1",
+    "Amount Row9",
+    "DescriptionRow9",
+    "Amount Row1.8",
+    "ANTICIPATED FUNDSRow2",
+    "Amount Row10",
+    "DescriptionRow10",
+    "Amount Row1.9",
+    "ANTICIPATED FUNDSRow3",
+    "Amount Row11",
+    "DescriptionRow11",
+    "Amount Row1.10",
+    "ANTICIPATED FUNDSRow4",
+    "Amount Row12",
+    "DescriptionRow12",
+    "Amount Row1.11",
+    "ANTICIPATED FUNDSRow5",
+    "Amount Row13",
+    "DescriptionRow13",
+    "Amount Row1.12",
+    "Anticipated TOTAL",
+    "DescriptionRow14",
+    "Amount Row1.13",
+    "Amount TOTAL FUNDING",
+    "Amount TOTAL EXPENDITURES",
+    "Check Box14",
+    "Check Box15",
+    "Check Box16",
+    "Check Box17",
+    "Check Box18",
+    "Check Box19",
+    "Applicant Signature",
+    "Date"
+  ],
+  "fills": 0,
+  "fingerprint": "f1_0322eaec1e3302e97190cff0",
+  "geometry": [],
+  "mappings": {
+    "1": {
+      "fact_key": "form.1",
+      "hits": 1,
+      "label": "[1]",
+      "updated": 1790573928.520316
+    },
+    "1_2": {
+      "fact_key": "form.1",
+      "hits": 1,
+      "label": "[1]",
+      "updated": 1790573928.523597
+    },
+    "2": {
+      "fact_key": "form.2",
+      "hits": 1,
+      "label": "[2]",
+      "updated": 1790573928.521216
+    },
+    "2_2": {
+      "fact_key": "form.2",
+      "hits": 1,
+      "label": "[2]",
+      "updated": 1790573928.5247848
+    },
+    "3": {
+      "fact_key": "form.3",
+      "hits": 1,
+      "label": "[3]",
+      "updated": 1790573928.522254
+    },
+    "ANTICIPATED FUNDSRow1": {
+      "fact_key": "form.anticipated_funds_row_1",
+      "hits": 1,
+      "label": "ANTICIPATED FUNDS_Row_1",
+      "updated": 1790573928.6042979
+    },
+    "ANTICIPATED FUNDSRow2": {
+      "fact_key": "form.anticipated_funds_row_2",
+      "hits": 1,
+      "label": "ANTICIPATED FUNDS_Row_2",
+      "updated": 1790573928.6129699
+    },
+    "ANTICIPATED FUNDSRow3": {
+      "fact_key": "form.anticipated_funds_row_3",
+      "hits": 1,
+      "label": "ANTICIPATED FUNDS_Row_3",
+      "updated": 1790573928.621418
+    },
+    "ANTICIPATED FUNDSRow4": {
+      "fact_key": "form.anticipated_funds_row_4",
+      "hits": 1,
+      "label": "ANTICIPATED FUNDS_Row_4",
+      "updated": 1790573928.631489
+    },
+    "ANTICIPATED FUNDSRow5": {
+      "fact_key": "form.anticipated_funds_row_5",
+      "hits": 1,
+      "label": "ANTICIPATED FUNDS_Row_5",
+      "updated": 1790573928.640471
+    },
+    "Amount Row1.0": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573928.5560079
+    },
+    "Amount Row1.1": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573928.563158
+    },
+    "Amount Row1.10": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573928.6290681
+    },
+    "Amount Row1.11": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573928.638199
+    },
+    "Amount Row1.12": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573928.648155
+    },
+    "Amount Row1.13": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573928.6555462
+    },
+    "Amount Row1.2": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573928.5696151
+    },
+    "Amount Row1.3": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573928.576767
+    },
+    "Amount Row1.4": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573928.583979
+    },
+    "Amount Row1.5": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573928.591511
+    },
+    "Amount Row1.6": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573928.59803
+    },
+    "Amount Row1.7": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573928.601974
+    },
+    "Amount Row1.8": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573928.6107252
+    },
+    "Amount Row1.9": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573928.619261
+    },
+    "Amount Row10": {
+      "fact_key": "form.amount__row_10",
+      "hits": 1,
+      "label": "Amount ($)_Row_10",
+      "updated": 1790573928.615103
+    },
+    "Amount Row11": {
+      "fact_key": "form.amount__row_11",
+      "hits": 1,
+      "label": "Amount ($)_Row_11",
+      "updated": 1790573928.623948
+    },
+    "Amount Row12": {
+      "fact_key": "form.amount__row_12",
+      "hits": 1,
+      "label": "Amount ($)_Row_12",
+      "updated": 1790573928.6337438
+    },
+    "Amount Row13": {
+      "fact_key": "form.amount__row_13",
+      "hits": 1,
+      "label": "Amount ($)_Row_13",
+      "updated": 1790573928.642904
+    },
+    "Amount Row9": {
+      "fact_key": "form.amount__row_9",
+      "hits": 1,
+      "label": "Amount ($)_Row_9",
+      "updated": 1790573928.606466
+    },
+    "Amount TOTAL EXPENDITURES": {
+      "fact_key": "form.amount__total_expenditures",
+      "hits": 1,
+      "label": "Amount ($)_TOTAL EXPENDITURES",
+      "updated": 1790573928.6612108
+    },
+    "Amount TOTAL FUNDING": {
+      "fact_key": "form.amount__total_funding",
+      "hits": 1,
+      "label": "Amount ($)_TOTAL FUNDING",
+      "updated": 1790573928.658287
+    },
+    "Anticipated TOTAL": {
+      "fact_key": "form.amount__anticipated_funds_subtotal",
+      "hits": 1,
+      "label": "Amount ($)_ANTICIPATED FUNDS SUBTOTAL",
+      "updated": 1790573928.650551
+    },
+    "CONTACT INFORMATION 1": {
+      "fact_key": "form.contact_information_1",
+      "hits": 1,
+      "label": "CONTACT INFORMATION [1]",
+      "updated": 1790573928.518512
+    },
+    "CONTACT INFORMATION 2": {
+      "fact_key": "form.contact_information_2",
+      "hits": 1,
+      "label": "CONTACT INFORMATION [2]",
+      "updated": 1790573928.519422
+    },
+    "Date": {
+      "fact_key": "form.date",
+      "hits": 1,
+      "label": "Date",
+      "updated": 1790573928.663841
+    },
+    "DescriptionRow1": {
+      "fact_key": "form.description_row_1",
+      "hits": 1,
+      "label": "Description_Row_1",
+      "updated": 1790573928.554521
+    },
+    "DescriptionRow10": {
+      "fact_key": "form.description_row_10",
+      "hits": 1,
+      "label": "Description_Row_10",
+      "updated": 1790573928.617116
+    },
+    "DescriptionRow11": {
+      "fact_key": "form.description_row_11",
+      "hits": 1,
+      "label": "Description_Row_11",
+      "updated": 1790573928.626749
+    },
+    "DescriptionRow12": {
+      "fact_key": "form.description_row_12",
+      "hits": 1,
+      "label": "Description_Row_12",
+      "updated": 1790573928.636022
+    },
+    "DescriptionRow13": {
+      "fact_key": "form.description_row_13",
+      "hits": 1,
+      "label": "Description_Row_13",
+      "updated": 1790573928.645634
+    },
+    "DescriptionRow14": {
+      "fact_key": "form.description_row_14",
+      "hits": 1,
+      "label": "Description_Row_14",
+      "updated": 1790573928.653001
+    },
+    "DescriptionRow2": {
+      "fact_key": "form.description_row_2",
+      "hits": 1,
+      "label": "Description_Row_2",
+      "updated": 1790573928.561482
+    },
+    "DescriptionRow3": {
+      "fact_key": "form.description_row_3",
+      "hits": 1,
+      "label": "Description_Row_3",
+      "updated": 1790573928.56805
+    },
+    "DescriptionRow4": {
+      "fact_key": "form.description_row_4",
+      "hits": 1,
+      "label": "Description_Row_4",
+      "updated": 1790573928.574899
+    },
+    "DescriptionRow5": {
+      "fact_key": "form.description_row_5",
+      "hits": 1,
+      "label": "Description_Row_5",
+      "updated": 1790573928.5822232
+    },
+    "DescriptionRow6": {
+      "fact_key": "form.description_row_6",
+      "hits": 1,
+      "label": "Description_Row_6",
+      "updated": 1790573928.589252
+    },
+    "DescriptionRow7": {
+      "fact_key": "form.description_row_7",
+      "hits": 1,
+      "label": "Description_Row_7",
+      "updated": 1790573928.5958881
+    },
+    "DescriptionRow8": {
+      "fact_key": "form.description_row_8",
+      "hits": 1,
+      "label": "Description_Row_8",
+      "updated": 1790573928.599946
+    },
+    "DescriptionRow9": {
+      "fact_key": "form.description_row_9",
+      "hits": 1,
+      "label": "Description_Row_9",
+      "updated": 1790573928.6085918
+    },
+    "How long has the organization operated in the community": {
+      "fact_key": "form.how_long_has_the_organization_operated_in_the_community",
+      "hits": 1,
+      "label": "How long has the organization operated in the community",
+      "updated": 1790573928.5267808
+    },
+    "Pres": {
+      "fact_key": "form.pres",
+      "hits": 1,
+      "label": "Pres",
+      "updated": 1790573928.527832
+    },
+    "SECURED FUNDSRow1": {
+      "fact_key": "form.secured_funds_row_1",
+      "hits": 1,
+      "label": "SECURED FUNDS_Row_1",
+      "updated": 1790573928.557761
+    },
+    "SECURED FUNDSRow2": {
+      "fact_key": "form.secured_funds_row_2",
+      "hits": 1,
+      "label": "SECURED FUNDS_Row_2",
+      "updated": 1790573928.5647428
+    },
+    "SECURED FUNDSRow3": {
+      "fact_key": "form.secured_funds_row_3",
+      "hits": 1,
+      "label": "SECURED FUNDS_Row_3",
+      "updated": 1790573928.571371
+    },
+    "SECURED FUNDSRow4": {
+      "fact_key": "form.secured_funds_row_4",
+      "hits": 1,
+      "label": "SECURED FUNDS_Row_4",
+      "updated": 1790573928.578589
+    },
+    "SECURED FUNDSRow5": {
+      "fact_key": "form.secured_funds_row_5",
+      "hits": 1,
+      "label": "SECURED FUNDS_Row_5",
+      "updated": 1790573928.585736
+    },
+    "Secretary": {
+      "fact_key": "form.secretary",
+      "hits": 1,
+      "label": "Secretary",
+      "updated": 1790573928.53032
+    },
+    "Secured Amount 1": {
+      "fact_key": "form.amount__row_2",
+      "hits": 1,
+      "label": "Amount ($)_Row_2",
+      "updated": 1790573928.559695
+    },
+    "Secured Amount 2": {
+      "fact_key": "form.amount__row_3",
+      "hits": 1,
+      "label": "Amount ($)_Row_3",
+      "updated": 1790573928.566447
+    },
+    "Secured Amount 3": {
+      "fact_key": "form.amount__row_4",
+      "hits": 1,
+      "label": "Amount ($)_Row_4",
+      "updated": 1790573928.573099
+    },
+    "Secured Amount 4": {
+      "fact_key": "form.amount__row_5",
+      "hits": 1,
+      "label": "Amount ($)_Row_5",
+      "updated": 1790573928.580432
+    },
+    "Secured Amount 5": {
+      "fact_key": "form.amount__row_6",
+      "hits": 1,
+      "label": "Amount ($)_Row_6",
+      "updated": 1790573928.58749
+    },
+    "Secured TOTAL": {
+      "fact_key": "form.amount__secured_funds_subtotal",
+      "hits": 1,
+      "label": "Amount ($)_SECURED FUNDS SUBTOTAL",
+      "updated": 1790573928.593659
+    },
+    "Text1": {
+      "fact_key": "form.text1",
+      "hits": 1,
+      "label": "Text1",
+      "updated": 1790573928.525769
+    },
+    "Text10.0": {
+      "fact_key": "form.text10.0",
+      "hits": 1,
+      "label": "Text10.0",
+      "updated": 1790573928.546937
+    },
+    "Text10.1": {
+      "fact_key": "form.text10.1",
+      "hits": 1,
+      "label": "Text10.1",
+      "updated": 1790573928.548314
+    },
+    "Text13": {
+      "fact_key": "form.text13",
+      "hits": 1,
+      "label": "Text13",
+      "updated": 1790573928.5527308
+    },
+    "Text8.0": {
+      "fact_key": "form.text8.0",
+      "hits": 1,
+      "label": "Text8.0",
+      "updated": 1790573928.533866
+    },
+    "Text8.1": {
+      "fact_key": "form.text8.1",
+      "hits": 1,
+      "label": "Text8.1",
+      "updated": 1790573928.535087
+    },
+    "Text8.2": {
+      "fact_key": "form.text8.2",
+      "hits": 1,
+      "label": "Text8.2",
+      "updated": 1790573928.536246
+    },
+    "Text8.3": {
+      "fact_key": "form.text8.3",
+      "hits": 1,
+      "label": "Text8.3",
+      "updated": 1790573928.537406
+    },
+    "Text8.4.0": {
+      "fact_key": "form.text8.4.0",
+      "hits": 1,
+      "label": "Text8.4.0",
+      "updated": 1790573928.538624
+    },
+    "Text9.0": {
+      "fact_key": "form.text9.0",
+      "hits": 1,
+      "label": "Text9.0",
+      "updated": 1790573928.539778
+    },
+    "Text9.1": {
+      "fact_key": "form.text9.1",
+      "hits": 1,
+      "label": "Text9.1",
+      "updated": 1790573928.541248
+    },
+    "Text9.2.0": {
+      "fact_key": "form.text9.2.0",
+      "hits": 1,
+      "label": "Text9.2.0",
+      "updated": 1790573928.542563
+    },
+    "Text9.2.1": {
+      "fact_key": "form.text9.2.1",
+      "hits": 1,
+      "label": "Text9.2.1",
+      "updated": 1790573928.5440571
+    },
+    "Text9.2.2": {
+      "fact_key": "form.text9.2.2",
+      "hits": 1,
+      "label": "Text9.2.2",
+      "updated": 1790573928.545525
+    },
+    "Treasurer": {
+      "fact_key": "form.treasurer",
+      "hits": 1,
+      "label": "Treasurer",
+      "updated": 1790573928.5314848
+    },
+    "Vice Pres": {
+      "fact_key": "form.vice_pres",
+      "hits": 1,
+      "label": "Vice Pres",
+      "updated": 1790573928.528882
+    },
+    "undefined": {
+      "fact_key": "form.undefined",
+      "hits": 1,
+      "label": "undefined",
+      "updated": 1790573928.532605
+    },
+    "undefined_2": {
+      "fact_key": "form.undefined",
+      "hits": 1,
+      "label": "undefined",
+      "updated": 1790573928.54967
+    },
+    "undefined_3": {
+      "fact_key": "form.undefined",
+      "hits": 1,
+      "label": "undefined",
+      "updated": 1790573928.551096
+    }
+  },
+  "name": "mackenzie-community-grants-filled",
+  "schema": 1,
+  "sources": [
+    "corpus/out/mackenzie-community-grants-filled.pdf"
+  ],
+  "updated": 1790573928.664802
+}

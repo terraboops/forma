@@ -1,0 +1,6 @@
+{
+  "page": "https://www.canada.ca/en/services/benefits/finder.html",
+  "widgets": {
+    "https://canada.demdex.net/dest5.html": "canada-benefits-finder.widget0.html"
+  }
+}

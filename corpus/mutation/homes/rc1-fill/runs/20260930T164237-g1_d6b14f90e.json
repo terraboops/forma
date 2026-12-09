@@ -1,0 +1,330 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_d6b14f90ed627183c86aded0",
+  "source": "corpus/mutation/rc1-fill-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/rc1-fill-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/rc1-fill-scan-150.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "and_certain_program_accounts",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "purposes_or_you_are_already_registered",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "purposes_or_you_are_already_registered_2",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "purposes_go_to",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "and_you_are_registering_for_gst_hst",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "unless_you_are_an_slfi_gst_hst",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "want_to_register_fora_bn_part",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "gst_hst_rt_following_part_b_program",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "payroll_deductions_apply_rp_pan",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "corporation_income_tax_rc_part_d",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "intormation_retum_rz_part",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "charity_rr_pant_f",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "pannership_trust_corporation_other_specity",
+        "read_back": "Nelson",
+        "value": "Nelson"
+      },
+      {
+        "key": "part_at_ownership_type_and_operation_type",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "individual",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "pannership",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "trust",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "corporation",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "other_specity",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "ne",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "copy_of_the_certificate_of_incorporation",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "sole_proprietor",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_2",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_3",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "sole_proprietor_i",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_4",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_5",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_6",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_7",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_8",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_9",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_10",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_11",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_12",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_13",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "hospital_religious_body_i",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "employer_sponsored_financial_institution_plan_tc",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "diplomat_union",
+        "read_back": false,
+        "value": false
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 39,
+      "fingerprint": "g1_d6b14f90ed627183c86aded0",
+      "source": "corpus/mutation/rc1-fill-scan-150.pdf",
+      "title": "rc1-fill-scan-150"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {
+      "and_certain_program_accounts": {
+        "changed": true,
+        "changed_pixels": 5201,
+        "key": "and_certain_program_accounts",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "/Kootenay Riverside Arts Society | |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          461.2,
+          78.6,
+          606.2,
+          93.7
+        ],
+        "similarity": 1.0
+      },
+      "pannership_trust_corporation_other_specity": {
+        "changed": true,
+        "changed_pixels": 1466,
+        "key": "pannership_trust_corporation_other_specity",
+        "legible": true,
+        "ocr_ink_only": "Nelson |",
+        "ocr_raw": "Nelson |",
+        "ocr_text": "Nelson |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          433.0,
+          493.7,
+          479.1,
+          509.7
+        ],
+        "similarity": 1.0
+      },
+      "part_at_ownership_type_and_operation_type": {
+        "changed": true,
+        "changed_pixels": 6214,
+        "key": "part_at_ownership_type_and_operation_type",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          273.0,
+          449.3,
+          430.8,
+          465.3
+        ],
+        "similarity": 1.0
+      }
+    },
+    "skipped": [],
+    "sources": {
+      "and_certain_program_accounts": "interview",
+      "and_you_are_registering_for_gst_hst": "interview",
+      "charity_rr_pant_f": "interview",
+      "copy_of_the_certificate_of_incorporation": "interview",
+      "corporation": "interview",
+      "corporation_income_tax_rc_part_d": "interview",
+      "diplomat_union": "interview",
+      "employer_sponsored_financial_institution_plan_tc": "interview",
+      "gst_hst_rt_following_part_b_program": "interview",
+      "hospital_religious_body_i": "interview",
+      "individual": "interview",
+      "intormation_retum_rz_part": "interview",
+      "ne": "interview",
+      "other_specity": "interview",
+      "p2_slot": "interview",
+      "p2_slot_10": "interview",
+      "p2_slot_11": "interview",
+      "p2_slot_12": "interview",
+      "p2_slot_13": "interview",
+      "p2_slot_2": "interview",
+      "p2_slot_3": "interview",
+      "p2_slot_4": "interview",
+      "p2_slot_5": "interview",
+      "p2_slot_6": "interview",
+      "p2_slot_7": "interview",
+      "p2_slot_8": "interview",
+      "p2_slot_9": "interview",
+      "pannership": "interview",
+      "pannership_trust_corporation_other_specity": "interview",
+      "part_at_ownership_type_and_operation_type": "interview",
+      "payroll_deductions_apply_rp_pan": "interview",
+      "purposes_go_to": "interview",
+      "purposes_or_you_are_already_registered": "interview",
+      "purposes_or_you_are_already_registered_2": "interview",
+      "sole_proprietor": "interview",
+      "sole_proprietor_i": "interview",
+      "trust": "interview",
+      "unless_you_are_an_slfi_gst_hst": "interview",
+      "want_to_register_fora_bn_part": "interview"
+    },
+    "submitted": true,
+    "warnings": [
+      {
+        "key": "and_certain_program_accounts",
+        "warning": "shrank text to 9.1pt to fit a 135pt line"
+      }
+    ]
+  }
+}

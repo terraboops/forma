@@ -1,0 +1,236 @@
+{
+  "channel": "pdf",
+  "fingerprint": "f1_96d38750a7514ad0b0c6dcce",
+  "source": "corpus/pdf/gst44-fill.pdf",
+  "summary": {
+    "commit": {
+      "flattened": false,
+      "output": "corpus/out/coldstart/gst44-fill-coldstart.pdf",
+      "source": "corpus/pdf/gst44-fill.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "form1[0].#pageSet[0].MP1[0].ClearData_EN[0]",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "form1[0].P1[0].PartA[0].PartA_Name[0].Name[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].P1[0].PartA[0].PartATradingName[0].Name[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].P1[0].PartA[0].PartABusinessType[0].Name[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].P1[0].PartB[0].PartB_Name[0].Name[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].P1[0].PartB[0].PartBTradingName[0].Name[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].P1[0].PartB[0].PartBBusinessType[0].Name[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].#pageSet[0].MP1[1].ClearData_EN[0]",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "form1[0].P2[0].PartC[0].PartC_DescriptionGRP[0].PartG_OtherDesc[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].P2[0].PartD[0].Name[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].P2[0].PartD[0].Title[0]",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "form1[0].P2[0].PartD[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "form1[0].P2[0].PartD[0].Phone_Ext[0].Ext[0]",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "form1[0].P2[0].PartE[0].Name[0]",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "form1[0].P2[0].PartE[0].Title[0]",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "form1[0].P2[0].PartE[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "form1[0].P2[0].PartE[0].Phone_Ext[0].Ext[0]",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "form1[0].#pageSet[0].MP1[2].ClearData_EN[0]",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "form1[0].#pageSet[0].MP1[3].ClearData_EN[0]",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      }
+    ],
+    "form": {
+      "channel": "pdf",
+      "fields": 31,
+      "fingerprint": "f1_96d38750a7514ad0b0c6dcce",
+      "source": "corpus/pdf/gst44-fill.pdf",
+      "title": "GST/HST Election Concerning the Acquisition of a Business or Part of a Business"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 1.0,
+    "recognized": true,
+    "render_evidence": {
+      "form1[0].P1[0].PartA[0].PartABusinessType[0].Name[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].P1[0].PartA[0].PartATradingName[0].Name[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].P1[0].PartA[0].PartA_Name[0].Name[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].P1[0].PartB[0].PartBBusinessType[0].Name[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].P1[0].PartB[0].PartBTradingName[0].Name[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].P1[0].PartB[0].PartB_Name[0].Name[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].P2[0].PartC[0].PartC_DescriptionGRP[0].PartG_OtherDesc[0]": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].P2[0].PartD[0].Name[0]": {
+        "ok": true,
+        "page_shows": "Name (print) Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].P2[0].PartD[0].Phone_Ext[0].Ext[0]": {
+        "ok": true,
+        "page_shows": "250-352-4417",
+        "wrote": "250-352-4417"
+      },
+      "form1[0].P2[0].PartD[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]": {
+        "ok": true,
+        "page_shows": "250-352-4417",
+        "wrote": "250-352-4417"
+      },
+      "form1[0].P2[0].PartD[0].Title[0]": {
+        "ok": true,
+        "page_shows": "Title Riverside Winter Concert Series",
+        "wrote": "Riverside Winter Concert Series"
+      },
+      "form1[0].P2[0].PartE[0].Name[0]": {
+        "ok": true,
+        "page_shows": "Name (print) Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "form1[0].P2[0].PartE[0].Phone_Ext[0].Ext[0]": {
+        "ok": true,
+        "page_shows": "250-352-4417",
+        "wrote": "250-352-4417"
+      },
+      "form1[0].P2[0].PartE[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]": {
+        "ok": true,
+        "page_shows": "250-352-4417",
+        "wrote": "250-352-4417"
+      },
+      "form1[0].P2[0].PartE[0].Title[0]": {
+        "ok": true,
+        "page_shows": "Title Riverside Winter Concert Series",
+        "wrote": "Riverside Winter Concert Series"
+      }
+    },
+    "skipped": [
+      "form1[0].P1[0].PartA[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT1[0]",
+      "form1[0].P1[0].PartA[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT[0]",
+      "form1[0].P1[0].PartA[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT2[0]",
+      "form1[0].P1[0].PartB[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT1[0]",
+      "form1[0].P1[0].PartB[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT[0]",
+      "form1[0].P1[0].PartB[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT2[0]",
+      "form1[0].P2[0].PartC[0].ElectionDate_sf[0].Date[0].DateYYYYMMDD_Comb[0]",
+      "form1[0].P2[0].PartC[0].CheckBoxGroup[0].electType_Checkbox[0]",
+      "form1[0].P2[0].PartC[0].Date_From_To[0].FromToDates_Comb_Adv_EN[0].FromDate[0]",
+      "form1[0].P2[0].PartC[0].Date_From_To[0].FromToDates_Comb_Adv_EN[0].ToDate[0]",
+      "form1[0].P2[0].PartD[0].Date[0].DateYYYYMMDD_Comb[0]",
+      "form1[0].P2[0].PartE[0].Date[0].DateYYYYMMDD_Comb[0]"
+    ],
+    "sources": {
+      "form1[0].#pageSet[0].MP1[0].ClearData_EN[0]": "fact:form.clear_data",
+      "form1[0].#pageSet[0].MP1[1].ClearData_EN[0]": "fact:form.clear_data",
+      "form1[0].#pageSet[0].MP1[2].ClearData_EN[0]": "fact:form.clear_data",
+      "form1[0].#pageSet[0].MP1[3].ClearData_EN[0]": "fact:form.clear_data",
+      "form1[0].P1[0].PartA[0].PartABusinessType[0].Name[0]": "fact:form.part_a._identification._recipient._type_of_business",
+      "form1[0].P1[0].PartA[0].PartATradingName[0].Name[0]": "fact:form.part_a._identification._recipient._trading_name_if_different_from_name",
+      "form1[0].P1[0].PartA[0].PartA_Name[0].Name[0]": "fact:form.part_a._identification._recipient._name",
+      "form1[0].P1[0].PartB[0].PartBBusinessType[0].Name[0]": "fact:form.part_b._identification._supplier._type_of_business",
+      "form1[0].P1[0].PartB[0].PartBTradingName[0].Name[0]": "fact:form.part_b._identification._supplier._trading_name_if_different_from_name",
+      "form1[0].P1[0].PartB[0].PartB_Name[0].Name[0]": "fact:form.part_b._identification._supplier._name",
+      "form1[0].P2[0].PartC[0].PartC_DescriptionGRP[0].PartG_OtherDesc[0]": "fact:form.part_c._election._description_of_property_acquired._if_you_need_more_space_attach_a_separate_sheet_of_paper",
+      "form1[0].P2[0].PartD[0].Name[0]": "fact:form.part_d._certification._recipient._name",
+      "form1[0].P2[0].PartD[0].Phone_Ext[0].Ext[0]": "fact:form.part_d._certification._recipient._extension._maximum_8_digits",
+      "form1[0].P2[0].PartD[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]": "fact:form.part_d._certification._recipient._telephone_number._10_digits",
+      "form1[0].P2[0].PartD[0].Title[0]": "fact:form.part_d._certification._recipient._title",
+      "form1[0].P2[0].PartE[0].Name[0]": "fact:form.part_e._certification._supplier._name",
+      "form1[0].P2[0].PartE[0].Phone_Ext[0].Ext[0]": "fact:form.part_e._certification._supplier._extension._maximum_8_digits",
+      "form1[0].P2[0].PartE[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]": "fact:form.part_e._certification._supplier._telephone_number._10_digits",
+      "form1[0].P2[0].PartE[0].Title[0]": "fact:form.part_e._certification._supplier._title"
+    },
+    "submitted": true,
+    "warnings": []
+  }
+}

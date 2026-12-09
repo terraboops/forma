@@ -1,0 +1,2802 @@
+[
+  {
+    "form": "bc-coop-special-resolution",
+    "field": "Incorporation Number",
+    "label": "Incorporation number of cooperative association",
+    "verdict": "WRONG",
+    "caption": "CP"
+  },
+  {
+    "form": "bc-coop-special-resolution",
+    "field": "Legal name of authorized person",
+    "label": "Legal name of authorized person that can submit this resolut",
+    "verdict": "WRONG",
+    "caption": "OFFICER OR LAWYER OF THE ASSOCIATION (PLEASE PRINT)"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Given name",
+    "label": "Given name",
+    "verdict": "WRONG",
+    "caption": "behalf information on this page. Skip this part"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Middle name (optional)",
+    "label": "Middle name (optional)",
+    "verdict": "WRONG",
+    "caption": "if the complaint is not about a specific"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Family name",
+    "label": "Family name",
+    "verdict": "WRONG",
+    "caption": "(including yourself), enter the employee\u2019s specific employee"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Email address",
+    "label": "Email address",
+    "verdict": "WRONG",
+    "caption": "Preferred name(s) (optional)"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Telephone number",
+    "label": "Telephone number",
+    "verdict": "WRONG",
+    "caption": "Preference for being addressed"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Alternate telephone number",
+    "label": "Alternate telephone number",
+    "verdict": "WRONG",
+    "caption": "addressed (optional)"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Street address",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "\uf0a8 Email address No email Telephone"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Apartment, suite, unit, floor etc",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "\uf0a8 Telephone number No telephone Alternate"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - City",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "Alternate telephone number"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Province/Territory/State",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "\uf0a8 Street address No address Apartment,"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Country",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "Apartment, suite, unit, floor etc. City"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Postal Code",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "City"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Do you identify as First Nations, M\u00e9tis or Inuit?",
+    "label": "Do you identify as First Nations, M\u00e9tis or Inuit?",
+    "verdict": "WRONG",
+    "caption": "must tell"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Trouble understanding English",
+    "label": "Trouble understanding English",
+    "verdict": "WRONG",
+    "caption": "\uf0a8 you require"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Visual impairment",
+    "label": "Visual impairment",
+    "verdict": "nothing",
+    "caption": "\uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Hearing impairment",
+    "label": "Hearing impairment",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 1 - Other special accommodations (Please describe below)",
+    "label": "Other special accommodations (Please describe below)",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 2 - Given name",
+    "label": "Given name",
+    "verdict": "WRONG",
+    "caption": "\u2022 If you are an individual employee and"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 2 - Middle name (optional)",
+    "label": "Middle name (optional)",
+    "verdict": "WRONG",
+    "caption": "employee and no one is representing you, skip"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 2 - Family name",
+    "label": "Family name",
+    "verdict": "WRONG",
+    "caption": "skip this part."
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 2 - Email address",
+    "label": "Email address",
+    "verdict": "WRONG",
+    "caption": "Preferred name(s) (optional)"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 2 - Telephone number",
+    "label": "Telephone number",
+    "verdict": "WRONG",
+    "caption": "Preference for being addressed"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 2 - Alternate telephone number",
+    "label": "Alternate telephone number",
+    "verdict": "WRONG",
+    "caption": "addressed (optional)"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 2 - Street address",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "Email address Telephone"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 2 - Apartment, suite, unit, floor etc",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "Telephone number Alternate"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 2 - City",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "Alternate telephone number"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 2 - Province/Territory/State_2",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "Street address Apartment,"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 2 - Country",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "Apartment, suite, unit, floor etc. City"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 2 - Postal Code",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "City"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Business name",
+    "label": "Business name (Legal name printed on T4 statement, Record of",
+    "verdict": "WRONG",
+    "caption": "page and fill it out for each employer."
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Other names used by this employer",
+    "label": "Other names used by this employer",
+    "verdict": "WRONG",
+    "caption": "T4 statement, Record of Employment or wage statement)"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - What does this business do",
+    "label": "What does this business do?",
+    "verdict": "WRONG",
+    "caption": "Other names used by this employer"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - The business is closed",
+    "label": "The business is closed",
+    "verdict": "WRONG",
+    "caption": "of the"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - The business is for sale or sold",
+    "label": "The business is for sale or sold",
+    "verdict": "nothing",
+    "caption": "\uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - The employer has financial difficulties",
+    "label": "The employer has financial difficulties",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - You worked for, or were paid by more than 1 business",
+    "label": "You worked for, or were paid by more than 1 business",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - You were treated like an independent contractor",
+    "label": "You were treated like an independent contractor",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Contact Information - Email address",
+    "label": "Email address",
+    "verdict": "WRONG",
+    "caption": "the employer? \uf0a8 \uf0a8 Yes No CONTACT INFORMATION"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Contact Information - Telephone number",
+    "label": "Telephone number",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Contact Information - Street address",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "CONTACT INFORMATION Email address"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Contact Information - Apartment, suite, unit, floor etc",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "Telephone"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Contact Information - City",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "Telephone number"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Contact Information - Province/Territory/State",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "Street address Apartment,"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Contact Information - Country",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "Apartment, suite, unit, floor etc. City"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Contact Information - Postal Code",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "City"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Work Location - Street address",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "the address of your workplace was different than"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Work Location - Apartment, suite, unit, floor etc",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "different than the business\u2019s mailing address, provide the"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Work Location - City",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "provide the work location address below."
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Work Location - Province/Territory/State",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "your workplace was different than Street address Apartment,"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Work Location - Country",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "provide the Apartment, suite, unit, floor etc. City"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Work Location - Postal Code",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "provide the work location address below. City"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Contact Person - Given name",
+    "label": "Given name",
+    "verdict": "WRONG",
+    "caption": "could be someone like a supervisor, a manager"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Contact Person - Family name",
+    "label": "Family name",
+    "verdict": "WRONG",
+    "caption": "we could contact. manager or the business owner."
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Contact Person - Role",
+    "label": "Role (For example, manager or owner)",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Contact Person - Email address",
+    "label": "Email address",
+    "verdict": "WRONG",
+    "caption": "the business owner. Given name Family name Role"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 3 - Contact Person - Telephone number",
+    "label": "Telephone number",
+    "verdict": "WRONG",
+    "caption": "Role (For example, manager or owner)"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - Start date",
+    "label": "Start date yyyy / mm / dd",
+    "verdict": "WRONG",
+    "caption": "behalf work information on this page. Skip this"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - Last day worked",
+    "label": "Last day worked yyyy / mm / dd",
+    "verdict": "WRONG",
+    "caption": "yourself), enter that person\u2019s about a specific employee."
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - Job title",
+    "label": "Job title",
+    "verdict": "WRONG",
+    "caption": "mm / dd yyyy / mm / dd"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - Which union?",
+    "label": "If you answered \u201cYes\u201d, which union?",
+    "verdict": "WRONG",
+    "caption": "I am unsure"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - Rate of pay",
+    "label": "Rate of pay (for example, \u201c$18 an hour\u201d or \u201c$800 per month\u201d)",
+    "verdict": "WRONG",
+    "caption": "\uf0a8 \uf0a8 \uf0a8 Yes No I am unsure"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - How many hours a week did you work on average?",
+    "label": "How many hours a week did you work on average?",
+    "verdict": "nothing",
+    "caption": "\uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - Describe your work schedule",
+    "label": "Describe your work schedule.",
+    "verdict": "WRONG",
+    "caption": "and 40 hours \uf0a8 More than 40 hours"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - How were you paid? - Cash",
+    "label": "Cash",
+    "verdict": "WRONG",
+    "caption": "were you"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - How were you paid? - Cheque",
+    "label": "Cheque",
+    "verdict": "nothing",
+    "caption": "\uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - How were you paid? - Direct deposit",
+    "label": "Direct deposit",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - How were you paid? - E-transfer",
+    "label": "E-transfer",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - How were you paid? - Other",
+    "label": "Other",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - If you're no longer working for the employer, why did you leave?",
+    "label": "If you're no longer working for the employer, why did you le",
+    "verdict": "nothing",
+    "caption": "\uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - If you're no longer working for the employer, why did you leave?",
+    "label": "If you're no longer working for the employer, why did you le",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - If you're no longer working for the employer, why did you leave?",
+    "label": "If you're no longer working for the employer, why did you le",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 4 - If you're no longer working for the employer, why did you leave?",
+    "label": "If you're no longer working for the employer, why did you le",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 5 - Regular wages",
+    "label": "Regular wages",
+    "verdict": "WRONG",
+    "caption": "is your"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 5 - Commissions",
+    "label": "Commissions",
+    "verdict": "nothing",
+    "caption": "\uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 5 - Overtime wages",
+    "label": "Overtime wages",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 5 - Statutory holiday pay",
+    "label": "Statutory holiday pay",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 5 - Vacation pay",
+    "label": "Vacation pay",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 5 - Business expenses or unauthorized deductions",
+    "label": "Business expenses or unauthorized deductions",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 5 - Other (Please describe below)",
+    "label": "Other (Please describe below)",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 5 - Taking or returning from a leave",
+    "label": "Taking or returning from a leave",
+    "verdict": "WRONG",
+    "caption": "Regular wages (getting paid for work)"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 5 - Employment ending (getting fired, laid off, quitting)",
+    "label": "Employment ending (getting fired, laid off, quitting)",
+    "verdict": "nothing",
+    "caption": "\uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 5 - Bonuses",
+    "label": "Bonuses",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 5 - Passport or other official documents withheld",
+    "label": "Passport or other official documents withheld",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 5 - Fees for employment or work",
+    "label": "Fees for employment or work",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 5 - Threatened with deportation",
+    "label": "Threatened with deportation",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 5 - Fees or expenses for recruitment services",
+    "label": "Fees or expenses for recruitment services",
+    "verdict": "nothing",
+    "caption": "\uf0a8 \uf0a8"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 6 - Regular wages",
+    "label": "Regular wages (getting paid for work) $",
+    "verdict": "nothing",
+    "caption": "$"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 6 - Employment ending (getting fired, laid off, quitting)",
+    "label": "Bonuses $",
+    "verdict": "nothing",
+    "caption": "$"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 6 - Commissions",
+    "label": "Commissions $",
+    "verdict": "nothing",
+    "caption": "$"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 6 - Bonuses",
+    "label": "Bonuses $",
+    "verdict": "nothing",
+    "caption": "$"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 6 - Overtime wages",
+    "label": "Overtime wages $",
+    "verdict": "nothing",
+    "caption": "$"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 6 - Fees for employment or work",
+    "label": "Fees for employment or work $",
+    "verdict": "nothing",
+    "caption": "$"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 6 - Statutory holiday pay",
+    "label": "Statutory holiday pay $",
+    "verdict": "nothing",
+    "caption": "$"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 6 - Fees or expenses for recruitment services",
+    "label": "Fees for employment or work $",
+    "verdict": "nothing",
+    "caption": "$"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 6 - Vacation pay",
+    "label": "Vacation pay $",
+    "verdict": "nothing",
+    "caption": "$"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 6 - Other",
+    "label": "Other $",
+    "verdict": "nothing",
+    "caption": "$"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 6 - Business expenses or unauthorized deductions",
+    "label": "Business expenses or unauthorized deductions $",
+    "verdict": "nothing",
+    "caption": "$"
+  },
+  {
+    "form": "bc-es-complaint",
+    "field": "Part 6 - Total estimated amount owing",
+    "label": "Total estimated amount owing $",
+    "verdict": "nothing",
+    "caption": "$"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "FIRST NAME_2",
+    "label": "FIRST NAME",
+    "verdict": "WRONG",
+    "caption": "A \u2013 EMPLOYER TWO not applicable"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "MIDDLE NAME if applicable_2",
+    "label": "MIDDLE NAME (if applicable)",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "LAST NAME_2",
+    "label": "LAST NAME",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "OTHER KNOWN OR USED NAMES optional_2",
+    "label": "OTHER KNOWN OR USED NAMES (optional)",
+    "verdict": "WRONG",
+    "caption": "FIRST NAME MIDDLE NAME LAST NAME (if applicable)"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "TELEPHONE NUMBER_2",
+    "label": "TELEPHONE NUMBER",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "STREET ADDRESS_2",
+    "label": "STREET ADDRESS",
+    "verdict": "WRONG",
+    "caption": "\u2013 MAILING ADDRESS Same address as employer one"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "ADDRESS LINE 2 APARTMENT SUITE UNIT ETC_2",
+    "label": "ADDRESS LINE 2 (APARTMENT, SUITE, UNIT, ETC.)",
+    "verdict": "WRONG",
+    "caption": "ADDRESS Same address as employer one STREET ADDRESS"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "CITY_2",
+    "label": "CITY",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "COUNTRY_2",
+    "label": "COUNTRY",
+    "verdict": "WRONG",
+    "caption": "CITY"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "n/a",
+    "label": "Not applicable",
+    "verdict": "WRONG",
+    "caption": "A \u2013 EMPLOYER TWO"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "Same",
+    "label": "Same address",
+    "verdict": "WRONG",
+    "caption": "B \u2013 MAILING ADDRESS"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "FIRST NAME_3",
+    "label": "FIRST NAME",
+    "verdict": "WRONG",
+    "caption": "are completing this application on behalf of the"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "LAST NAME_3",
+    "label": "LAST NAME",
+    "verdict": "WRONG",
+    "caption": "WORKER the employer."
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "EMAIL ADDRESS optional_3",
+    "label": "EMAIL ADDRESS (optional)",
+    "verdict": "WRONG",
+    "caption": "behalf of the employer. FIRST NAME LAST NAME"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "TELEPHONE NUMBER_3",
+    "label": "TELEPHONE NUMBER",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "FIRST NAME_4",
+    "label": "FIRST NAME",
+    "verdict": "WRONG",
+    "caption": "a representative help hire or recruit the domestic"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "LAST NAME_4",
+    "label": "LAST NAME",
+    "verdict": "WRONG",
+    "caption": "DOMESTIC WORKER? domestic worker."
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "EMAIL ADDRESS optional_4",
+    "label": "EMAIL ADDRESS (optional)",
+    "verdict": "WRONG",
+    "caption": "recruit the domestic worker. FIRST NAME LAST NAME"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "TELEPHONE NUMBER_4",
+    "label": "TELEPHONE NUMBER",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "FIRST NAME_5",
+    "label": "FIRST NAME",
+    "verdict": "WRONG",
+    "caption": "can be used A \u2013 DOMESTIC WORKER INFORMATION"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "MIDDLE NAME if applicable_3",
+    "label": "MIDDLE NAME (if applicable)",
+    "verdict": "WRONG",
+    "caption": "domestic worker can be contacted."
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "LAST NAME_5",
+    "label": "LAST NAME",
+    "verdict": "WRONG",
+    "caption": "the domestic worker does not have a phone"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "OTHER KNOWN OR USED NAMES optional_3",
+    "label": "OTHER KNOWN OR USED NAMES (optional)",
+    "verdict": "WRONG",
+    "caption": "FIRST NAME MIDDLE NAME LAST NAME (if applicable)"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "TELEPHONE NUMBER_5",
+    "label": "TELEPHONE NUMBER",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "Other accommodation",
+    "label": "Other accommodation provided by the employer",
+    "verdict": "WRONG",
+    "caption": "LIVE?"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "STREET ADDRESS_3",
+    "label": "STREET ADDRESS",
+    "verdict": "WRONG",
+    "caption": "Other accommodation provided by the Somewhere else employer"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "ADDRESS LINE 2 APARTMENT SUITE UNIT ETC_3",
+    "label": "ADDRESS LINE 2 (APARTMENT, SUITE, UNIT, ETC.)",
+    "verdict": "WRONG",
+    "caption": "employer STREET ADDRESS"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "CITY_3",
+    "label": "CITY",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "COUNTRY_3",
+    "label": "COUNTRY",
+    "verdict": "WRONG",
+    "caption": "CITY"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "STREET ADDRESS_4",
+    "label": "STREET ADDRESS",
+    "verdict": "WRONG",
+    "caption": "a document with the same form fields. LOCATION"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "ADDRESS LINE 2 APARTMENT SUITE UNIT ETC_4",
+    "label": "ADDRESS LINE 2 (APARTMENT, SUITE, UNIT, ETC.)",
+    "verdict": "WRONG",
+    "caption": "LOCATION STREET ADDRESS"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "CITY_4",
+    "label": "CITY",
+    "verdict": "WRONG",
+    "caption": "ADDRESS LINE 2 (APARTMENT, SUITE, UNIT, ETC.)"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "STREET ADDRESS_5",
+    "label": "STREET ADDRESS",
+    "verdict": "WRONG",
+    "caption": "LOCATION"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "ADDRESS LINE 2 APARTMENT SUITE UNIT ETC_5",
+    "label": "ADDRESS LINE 2 (APARTMENT, SUITE, UNIT, ETC.)",
+    "verdict": "WRONG",
+    "caption": "LOCATION STREET ADDRESS"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "CITY_5",
+    "label": "CITY",
+    "verdict": "WRONG",
+    "caption": "ADDRESS LINE 2 (APARTMENT, SUITE, UNIT, ETC.)"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "POSTAL CODE_2",
+    "label": "POSTAL CODE",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "STREET ADDRESS_6",
+    "label": "STREET ADDRESS",
+    "verdict": "WRONG",
+    "caption": "LOCATION"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "ADDRESS LINE 2 APARTMENT SUITE UNIT ETC_6",
+    "label": "ADDRESS LINE 2 (APARTMENT, SUITE, UNIT, ETC.)",
+    "verdict": "WRONG",
+    "caption": "LOCATION STREET ADDRESS"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "CITY_6",
+    "label": "CITY",
+    "verdict": "WRONG",
+    "caption": "ADDRESS LINE 2 (APARTMENT, SUITE, UNIT, ETC.)"
+  },
+  {
+    "form": "bc-es-domestic-worker",
+    "field": "POSTAL CODE_3",
+    "label": "POSTAL CODE",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Contact persons first name",
+    "label": "Contact person\u2019s first name:",
+    "verdict": "WRONG",
+    "caption": "For faster processing, we recommend submitting \u2022 https://ser"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Contact persons last name",
+    "label": "Contact person\u2019s last name:",
+    "verdict": "WRONG",
+    "caption": "submitting an online application found at: https://services."
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "ProvinceTerritoryState",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "Street address Apartment,"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Street address_2",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "business are you searching for? \uf0a8Corporation \uf0a8Sole Proprieto"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Apartment suite unit floor etc_2",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "for? \uf0a8Partnership \uf0a8Society/Non-Profit Proprietorship"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "City_2",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "\uf0a8Society/Non-Profit \uf0a8Other"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "ProvinceTerritoryState_2",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "\uf0a8Corporation \uf0a8Sole Proprietorship Street address Apartment,"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Country_2",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "\uf0a8Society/Non-Profit Proprietorship Apartment, suite, unit, f"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Postal Code_2",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "\uf0a8Society/Non-Profit \uf0a8Other City"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Legal Name_2",
+    "label": "Legal Name",
+    "verdict": "WRONG",
+    "caption": "written \u2022 authorization to this request. Search #2"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Operating Name for reference only_2",
+    "label": "Operating Name (for reference only)",
+    "verdict": "WRONG",
+    "caption": "Search #2 Legal Name"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Street address_3",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "business are you searching for? \uf0a8Corporation \uf0a8Sole Proprieto"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Apartment suite unit floor etc_3",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "for? \uf0a8Partnership \uf0a8Society/Non-Profit Proprietorship"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "City_3",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "\uf0a8Society/Non-Profit \uf0a8Other"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "ProvinceTerritoryState_3",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "\uf0a8Corporation \uf0a8Sole Proprietorship Street address Apartment,"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Country_3",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "\uf0a8Society/Non-Profit Proprietorship Apartment, suite, unit, f"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Postal Code_3",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "\uf0a8Society/Non-Profit \uf0a8Other City"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Legal Name_3",
+    "label": "Legal Name",
+    "verdict": "WRONG",
+    "caption": "Province/Territory/State Country Postal Code Search #3"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Operating Name for reference only_3",
+    "label": "Operating Name (for reference only)",
+    "verdict": "WRONG",
+    "caption": "Search #3 Legal Name"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Street address_4",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "you searching for? \uf0a8 \uf0a8 Corporation Sole Proprietorship"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Apartment suite unit floor etc_4",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "for? \uf0a8 \uf0a8 Proprietorship Partnership Society/Non-Profit"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "City_4",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "\uf0a8 \uf0a8 Society/Non-Profit Other"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "ProvinceTerritoryState_4",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "\uf0a8 \uf0a8 Corporation Sole Proprietorship Street address Apartment"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Country_4",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "Partnership Society/Non-Profit Apartment, suite, unit, floor"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Postal Code_4",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "\uf0a8 \uf0a8 Society/Non-Profit Other City"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Legal Name_4",
+    "label": "Legal Name",
+    "verdict": "WRONG",
+    "caption": "Province/Territory/State Country Postal Code Search #4"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Operating Name for reference only_4",
+    "label": "Operating Name (for reference only)",
+    "verdict": "WRONG",
+    "caption": "Search #4 Legal Name"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Street address_5",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "you searching for? \uf0a8 \uf0a8 Corporation Sole Proprietorship"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Apartment suite unit floor etc_5",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "for? \uf0a8 \uf0a8 Proprietorship Partnership Society/Non-Profit"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "City_5",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "\uf0a8 \uf0a8 Society/Non-Profit Other"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "ProvinceTerritoryState_5",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "\uf0a8 \uf0a8 Corporation Sole Proprietorship Street address Apartment"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Country_5",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "Partnership Society/Non-Profit Apartment, suite, unit, floor"
+  },
+  {
+    "form": "bc-es-due-diligence",
+    "field": "Postal Code_5",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "\uf0a8 \uf0a8 Society/Non-Profit Other City"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "BC registry number if applicable",
+    "label": "B.C. registry number (if applicable)",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Provinceterritorystate",
+    "label": "Province/territory/state",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Other names theyre known by",
+    "label": "Other names they\u2019re known by",
+    "verdict": "WRONG",
+    "caption": "Last name"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Email address_2",
+    "label": "Email address",
+    "verdict": "WRONG",
+    "caption": "Preference for being addressed Other names they\u2019re known"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Telephone number_2",
+    "label": "Telephone number",
+    "verdict": "WRONG",
+    "caption": "they\u2019re known by"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Street address_2",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "Email address Telephone"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Apartment suite unit floor etc_2",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "Telephone number"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "City_2",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "Street address"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Provinceterritorystate_2",
+    "label": "Province/territory/state",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Country_2",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "Apartment, suite,"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Postal code_2",
+    "label": "Postal code",
+    "verdict": "WRONG",
+    "caption": "Apartment, suite, unit, floor etc."
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "First name_2",
+    "label": "First name",
+    "verdict": "WRONG",
+    "caption": "about agency. If you need to include more"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Middle name_2",
+    "label": "Middle name",
+    "verdict": "WRONG",
+    "caption": "more people, you can print this page multiple"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Last name_2",
+    "label": "Last name",
+    "verdict": "WRONG",
+    "caption": "business owner of the employment multiple times."
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Preference for being addressed_2",
+    "label": "Preference for being addressed",
+    "verdict": "WRONG",
+    "caption": "people, you can print First name Middle name"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Other names theyre known by_2",
+    "label": "Other names they\u2019re known by",
+    "verdict": "WRONG",
+    "caption": "can print this page multiple times. Last name"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Email address_3",
+    "label": "Email address",
+    "verdict": "WRONG",
+    "caption": "\uf0a8Other (please describe):"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Telephone number_3",
+    "label": "Telephone number",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Street address_3",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "Email address Telephone"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Apartment suite unit floor etc_3",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "Telephone number"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "City_3",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "Street address"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Provinceterritorystate_3",
+    "label": "Province/territory/state",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Country_3",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "Apartment, suite,"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Postal code_3",
+    "label": "Postal code",
+    "verdict": "WRONG",
+    "caption": "Apartment, suite, unit, floor etc."
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "If yes provide the other employment agencys name or names",
+    "label": "If yes, provide the other employment agency\u2019s name (or names",
+    "verdict": "WRONG",
+    "caption": "Apartment, suite, unit, floor etc. Country Postal code"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Street address_4",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "locations, you can print this page multiple times."
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Apartment suite unit floor etc_4",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "or keep records in B.C. If you times."
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "City_4",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "need to include more locations, you Street address"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Postal code_4",
+    "label": "Postal code",
+    "verdict": "WRONG",
+    "caption": "you can print this page multiple times. Apartment,"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Telephone number_4",
+    "label": "Telephone number",
+    "verdict": "WRONG",
+    "caption": "times. Apartment, suite, unit, floor etc."
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Street address_5",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "City Postal code Telephone"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Apartment suite unit floor etc_5",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "Telephone number"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "City_5",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "Street address"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Postal code_5",
+    "label": "Postal code",
+    "verdict": "WRONG",
+    "caption": "Apartment,"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Telephone number_5",
+    "label": "Telephone number",
+    "verdict": "WRONG",
+    "caption": "Apartment, suite, unit, floor etc."
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Job search preparation or marketing an employees profile",
+    "label": "Job search preparation or marketing an employee\u2019s profile",
+    "verdict": "nothing",
+    "caption": "\uf0a8"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Questionnaire - Legal business or organization name",
+    "label": "Legal business or organization name",
+    "verdict": "WRONG",
+    "caption": "be prompted to upload PART 1: CONTACT INFORMATION"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Questionnaire - Operating name if different",
+    "label": "Operating name (if different)",
+    "verdict": "WRONG",
+    "caption": "to upload this questionnaire during the application process."
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Questionnaire - First name",
+    "label": "First name",
+    "verdict": "WRONG",
+    "caption": "1: CONTACT INFORMATION Legal business or organization name"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Questionnaire - Middle name",
+    "label": "Middle name",
+    "verdict": "WRONG",
+    "caption": "INFORMATION Operating name (if different)"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Questionnaire - Last name",
+    "label": "Last name",
+    "verdict": "WRONG",
+    "caption": "different)"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Questionnaire - Email address",
+    "label": "Email address",
+    "verdict": "WRONG",
+    "caption": "First name Middle name"
+  },
+  {
+    "form": "bc-es-employment-agency",
+    "field": "Questionnaire - Telephone number",
+    "label": "Telephone number",
+    "verdict": "WRONG",
+    "caption": "Last name"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Licence number Appears on the licence  for example BC2022012345 or ER012345",
+    "label": "Licence number (Appears on the licence \u2013 for example, \u201cBC-20",
+    "verdict": "WRONG",
+    "caption": "number, expiry date and renewal period below) No"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "ProvinceTerritoryState",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "Website address Street"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Other names theyre known by",
+    "label": "Other names they\u2019re known by",
+    "verdict": "WRONG",
+    "caption": "Last name"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Email address_2",
+    "label": "Email address",
+    "verdict": "WRONG",
+    "caption": "Preference for being addressed Other names they\u2019re"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Telephone number_2",
+    "label": "Telephone number",
+    "verdict": "WRONG",
+    "caption": "names they\u2019re known by"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Street address_2",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "Email address"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "City_2",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "Telephone number"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "ProvinceTerritoryState_2",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "Street address Apartment,"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Country_2",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "Apartment, suite, unit, floor etc. City"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Postal Code_2",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "City"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "First name_2",
+    "label": "First name",
+    "verdict": "WRONG",
+    "caption": "more people, you can print this page multiple"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Middle name_2",
+    "label": "Middle name",
+    "verdict": "WRONG",
+    "caption": "of the farm labour contractor. page multiple times."
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Last name_2",
+    "label": "Last name",
+    "verdict": "WRONG",
+    "caption": "contractor. If you need to include"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Preference for being addressed_2",
+    "label": "Preference for being addressed",
+    "verdict": "WRONG",
+    "caption": "this page multiple times. First name Middle name"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Other names theyre known by_2",
+    "label": "Other names they\u2019re known by",
+    "verdict": "WRONG",
+    "caption": "Last name"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Email address_3",
+    "label": "Email address",
+    "verdict": "WRONG",
+    "caption": "Preference for being addressed Other names they\u2019re"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Telephone number_3",
+    "label": "Telephone number",
+    "verdict": "WRONG",
+    "caption": "names they\u2019re known by"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Street address_3",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "Email address"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Apartment suite unit floor etc_2",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "Telephone"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "City_3",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "Telephone number"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "ProvinceTerritoryState_3",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "Street address Apartment,"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Country_3",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "Apartment, suite, unit, floor etc. City"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Postal Code_3",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "City"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Email address_4",
+    "label": "Email address",
+    "verdict": "WRONG",
+    "caption": "3 clients for which you provided Producer name"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Telephone number_4",
+    "label": "Telephone number",
+    "verdict": "WRONG",
+    "caption": "provided the most labour in the last year."
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "City_4",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "Telephone"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Postal Code_4",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "Telephone number"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Email address_5",
+    "label": "Email address:",
+    "verdict": "WRONG",
+    "caption": "Contact person name:"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Telephone number_5",
+    "label": "Telephone number:",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Exam Legal business or organization name",
+    "label": "Legal business or organization name",
+    "verdict": "WRONG",
+    "caption": "be prompted to upload PART 1: CONTACT INFORMATION"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Exam Operating name if different",
+    "label": "Operating name (if different)",
+    "verdict": "WRONG",
+    "caption": "to upload this examination during the application process."
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Exam First name",
+    "label": "First name",
+    "verdict": "WRONG",
+    "caption": "1: CONTACT INFORMATION Legal business or organization name"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Exam Middle name",
+    "label": "Middle name",
+    "verdict": "WRONG",
+    "caption": "INFORMATION Operating name (if different)"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Exam Last name",
+    "label": "Last name",
+    "verdict": "WRONG",
+    "caption": "different)"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Exam Email address",
+    "label": "Email address",
+    "verdict": "WRONG",
+    "caption": "First name Middle name"
+  },
+  {
+    "form": "bc-es-farm-labour",
+    "field": "Exam Telephone number",
+    "label": "Telephone number",
+    "verdict": "WRONG",
+    "caption": "Last name"
+  },
+  {
+    "form": "bc-es-parent-declaration",
+    "field": "ProvinceTerritoryState",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "Street address Apartment,"
+  },
+  {
+    "form": "bc-es-parent-declaration",
+    "field": "Given name_2",
+    "label": "Given name",
+    "verdict": "WRONG",
+    "caption": "ABOUT THE CHILD"
+  },
+  {
+    "form": "bc-es-parent-declaration",
+    "field": "Middle name_2",
+    "label": "Middle name",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-parent-declaration",
+    "field": "Family name_2",
+    "label": "Family name",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-parent-declaration",
+    "field": "Legal name of the childs employer",
+    "label": "Legal name of the child\u2019s employer",
+    "verdict": "WRONG",
+    "caption": "Middle name Family name"
+  },
+  {
+    "form": "bc-es-parent-declaration",
+    "field": "Street address_2",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "the child\u2019s address the same as the parent/guardian\u2019s"
+  },
+  {
+    "form": "bc-es-parent-declaration",
+    "field": "Apartment suite unit floor etc_2",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "parent/guardian\u2019s address above? Yes No (Fill out"
+  },
+  {
+    "form": "bc-es-parent-declaration",
+    "field": "City_2",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "(Fill out address information below)"
+  },
+  {
+    "form": "bc-es-parent-declaration",
+    "field": "ProvinceTerritoryState_2",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "Street address Apartment,"
+  },
+  {
+    "form": "bc-es-parent-declaration",
+    "field": "Country_2",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "(Fill out Apartment, suite, unit, floor etc. City"
+  },
+  {
+    "form": "bc-es-parent-declaration",
+    "field": "Postal Code_2",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "(Fill out address information below) City"
+  },
+  {
+    "form": "bc-es-parent-declaration",
+    "field": "Parentguardians signature",
+    "label": "Parent/guardian\u2019s signature",
+    "verdict": "WRONG",
+    "caption": "and Regulation regarding the employment Employment Standards"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "BC registry number if applicable",
+    "label": "B.C. registry number (if applicable)",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "ProvinceTerritoryState",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "Street address Apartment,"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Other names theyre known by",
+    "label": "Other names they\u2019re known by",
+    "verdict": "WRONG",
+    "caption": "Last name"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Email address_2",
+    "label": "Email address",
+    "verdict": "WRONG",
+    "caption": "Preference for being addressed Other names they\u2019re"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Telephone number_2",
+    "label": "Telephone number",
+    "verdict": "WRONG",
+    "caption": "names they\u2019re known by"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Street address_2",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "Email address"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Apartment suite unit floor etc_2",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "Telephone"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "City_2",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "Telephone number"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "ProvinceTerritoryState_2",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "Street address Apartment,"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Country_2",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "Apartment, suite, unit, floor etc. City"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Postal Code_2",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "City"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "First name_2",
+    "label": "First name",
+    "verdict": "WRONG",
+    "caption": "(page 6), as well as for each talent"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Middle name_2",
+    "label": "Middle name",
+    "verdict": "WRONG",
+    "caption": "form for each director, talent agent (page 7)."
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Last name_2",
+    "label": "Last name",
+    "verdict": "WRONG",
+    "caption": "times. director, officer, partner or business"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Preference for being addressed_2",
+    "label": "Preference for being addressed",
+    "verdict": "WRONG",
+    "caption": "talent agent (page 7). First name Middle name"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Other names theyre known by_2",
+    "label": "Other names they\u2019re known by",
+    "verdict": "WRONG",
+    "caption": "(page 7). Last name"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Email address_3",
+    "label": "Email address",
+    "verdict": "WRONG",
+    "caption": "\uf0a8Business owner \uf0a8Other (please describe):"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Telephone number_3",
+    "label": "Telephone number",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Street address_3",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "Email address"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Apartment suite unit floor etc_3",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "Telephone"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "City_3",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "Telephone number"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "ProvinceTerritoryState_3",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "Street address Apartment,"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Country_3",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "Apartment, suite, unit, floor etc. City"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Postal Code_3",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "City"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Street address_4",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "work you can print this page multiple times."
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Apartment suite unit floor etc_4",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "will be performed. If you need to times."
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "City_4",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "need to include more work locations,"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "ProvinceTerritoryState_4",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "print this page multiple times. Street address Apartment,"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Country_4",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "times. Apartment, suite, unit, floor etc. City"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Postal Code_4",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "City"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Street address_5",
+    "label": "Street address",
+    "verdict": "WRONG",
+    "caption": "Province/Territory/State Country"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Apartment suite unit floor etc_5",
+    "label": "Apartment, suite, unit, floor etc.",
+    "verdict": "WRONG",
+    "caption": "Country Postal"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "City_5",
+    "label": "City",
+    "verdict": "WRONG",
+    "caption": "Postal Code"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "ProvinceTerritoryState_5",
+    "label": "Province/Territory/State",
+    "verdict": "WRONG",
+    "caption": "Street address Apartment,"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Country_5",
+    "label": "Country",
+    "verdict": "WRONG",
+    "caption": "Apartment, suite, unit, floor etc. City"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Postal Code_5",
+    "label": "Postal Code",
+    "verdict": "WRONG",
+    "caption": "City"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Talent agency name 1",
+    "label": "Talent agency name",
+    "verdict": "WRONG",
+    "caption": ", Province of British Columbia, DO SOLEMNLY DECLARE"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Talent agency name 1",
+    "label": "Talent agency name",
+    "verdict": "WRONG",
+    "caption": "Declaration is a copy of the application of"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Application date 1",
+    "label": "Application date",
+    "verdict": "WRONG",
+    "caption": "the Employment Standards Act and Regulation, dated"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Declaration date 1",
+    "label": "Declaration date",
+    "verdict": "WRONG",
+    "caption": "if made under oath. BEFORE ME AT ,"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Talent agency name 2",
+    "label": "Talent agency name",
+    "verdict": "WRONG",
+    "caption": "Declaration is a copy of the application of"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Application date 2",
+    "label": "Application date",
+    "verdict": "WRONG",
+    "caption": "the Employment Standards Act and Regulation, dated"
+  },
+  {
+    "form": "bc-es-talent-agency",
+    "field": "Declaration date 2",
+    "label": "Declaration date",
+    "verdict": "WRONG",
+    "caption": "if made under oath. BEFORE ME AT ,"
+  },
+  {
+    "form": "bc-es-variance",
+    "field": "Section 171  paydays",
+    "label": "Section 17(1) \u2013 paydays",
+    "verdict": "WRONG",
+    "caption": "request."
+  },
+  {
+    "form": "bc-es-variance",
+    "field": "A summary of the proposed changes on the signup sheets",
+    "label": "A summary of the proposed changes on the signup sheet(s",
+    "verdict": "WRONG",
+    "caption": "Please"
+  },
+  {
+    "form": "bc-es-variance",
+    "field": "Detailed description",
+    "label": "Detailed description of how the Act would be varied and why ",
+    "verdict": "WRONG",
+    "caption": "or wage payment arrangements (if and where applicable)."
+  },
+  {
+    "form": "bc-soc-address-change",
+    "field": "Submitting party - other",
+    "label": "submitting party check box for other",
+    "verdict": "WRONG",
+    "caption": "Lawyer"
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].#pageSet[0].MP1[0].ClearData_EN[0]",
+    "label": "Clear Data",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].P1[0].PartA[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT[0]",
+    "label": "BusinessNumber_RT",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].P1[0].PartA[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT2[0]",
+    "label": "Part A. Identification. Recipient. Last 4 digits of the busi",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].P1[0].PartA[0].PartATradingName[0].Name[0]",
+    "label": "Part A. Identification. Recipient. Trading name if different",
+    "verdict": "WRONG",
+    "caption": "R T"
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].P1[0].PartB[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT[0]",
+    "label": "BusinessNumber_RT",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].P1[0].PartB[0].BusinessNumber[0].BusinessNumber[0].BusinessNumber_RT2[0]",
+    "label": "Part B. Identification. Supplier. Last 4 digits of the busin",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].#pageSet[0].MP1[1].ClearData_EN[0]",
+    "label": "Clear Data",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].P2[0].PartC[0].CheckBoxGroup[0].electType_Checkbox[0]",
+    "label": "Part C. Election. We, the supplier and recipient of a busine",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].P2[0].PartD[0].Title[0]",
+    "label": "Part D. Certification. Recipient. Title.",
+    "verdict": "WRONG",
+    "caption": "am authorized to sign on behalf of the"
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].P2[0].PartD[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]",
+    "label": "Part D. Certification. Recipient. Telephone number. 10 digit",
+    "verdict": "WRONG",
+    "caption": "Name (print)"
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].P2[0].PartD[0].Phone_Ext[0].Ext[0]",
+    "label": "Part D. Certification. Recipient. Extension. Maximum 8 digit",
+    "verdict": "WRONG",
+    "caption": "Name (print)"
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].P2[0].PartD[0].Date[0].DateYYYYMMDD_Comb[0]",
+    "label": "Part D. Certification. Recipient. Signature date. Year 4 dig",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].P2[0].PartE[0].Title[0]",
+    "label": "Part E. Certification. Supplier. Title.",
+    "verdict": "WRONG",
+    "caption": "am authorized to sign on behalf of the"
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].P2[0].PartE[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]",
+    "label": "Part E. Certification. Supplier. Telephone number. 10 digits",
+    "verdict": "WRONG",
+    "caption": "Name (print)"
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].P2[0].PartE[0].Phone_Ext[0].Ext[0]",
+    "label": "Part E. Certification. Supplier. Extension. Maximum 8 digits",
+    "verdict": "WRONG",
+    "caption": "Name (print)"
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].P2[0].PartE[0].Date[0].DateYYYYMMDD_Comb[0]",
+    "label": "Part E. Certification. Supplier. Signature date. Year 4 digi",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].#pageSet[0].MP1[2].ClearData_EN[0]",
+    "label": "Clear Data",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst44-fill",
+    "field": "form1[0].#pageSet[0].MP1[3].ClearData_EN[0]",
+    "label": "Clear Data",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].#pageSet[0].Page1[0].ClearData_EN[0]",
+    "label": "Clear Data",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page1[0].PartA[0].PartA_BusinessNumbersf[0].PartA_BusinessNumber[0].BusinessNumber_RT[0]",
+    "label": "BusinessNumber_RT",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page1[0].PartA[0].PartA_BusinessNumbersf[0].PartA_BusinessNumber[0].BusinessNumber_RT2[0]",
+    "label": "Business number, if applicable. Last 4 digits.",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page1[0].PartA[0].PartA_RegistrationNumbersf[0].PartA_RegistrationNumber[0].BusinessNumber_RT[0]",
+    "label": "BusinessNumber_RT",
+    "verdict": "WRONG",
+    "caption": "R T"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].#pageSet[0].Page1[1].ClearData_EN[0]",
+    "label": "Clear Data",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page2[0].PartA_contd[0].PartA_contd_physical[0].MailingAddress[0]",
+    "label": "Physical location. Unit number, street number, street name, ",
+    "verdict": "WRONG",
+    "caption": "address)"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page2[0].PartA_contd[0].PartA_contd_physical[0].City[0]",
+    "label": "Physical location. City.",
+    "verdict": "WRONG",
+    "caption": "address)"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page2[0].PartC[0].PartC_Line409Buttons[0]",
+    "label": "PartC_Line409Buttons",
+    "verdict": "WRONG",
+    "caption": "included on line 111 of your GST/HST return?"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page2[0].PartC[0].PartC_Line409Buttons[0]",
+    "label": "PartC_Line409Buttons",
+    "verdict": "WRONG",
+    "caption": "Yes"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].#pageSet[0].Page1[2].ClearData_EN[0]",
+    "label": "Clear Data",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0].PartD_Table[0]._301[0].Federal_Amount[0].Amount[0]",
+    "label": "Federal amount. Line 301.",
+    "verdict": "WRONG",
+    "caption": "67% +"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0].PartD_Table[0]._302[0].Federal_Amount[0].Amount[0]",
+    "label": "Federal amount. Line 302.",
+    "verdict": "nothing",
+    "caption": "+"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0].PartD_Table[0]._303[0].Federal_Amount[0].Amount[0]",
+    "label": "Federal amount. Line 303.",
+    "verdict": "nothing",
+    "caption": "+ +"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0].PartD_Table[0]._304[0].Federal_Amount[0].Amount[0]",
+    "label": "Federal amount. Line 304.",
+    "verdict": "nothing",
+    "caption": "+ +"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0].PartD_Table[0]._305[0].Federal_Amount[0].Amount[0]",
+    "label": "Federal amount. Line 305.",
+    "verdict": "WRONG",
+    "caption": "50% +"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0].PartD_Table[0]._306[0].Federal_Amount[0].Amount[0]",
+    "label": "Federal amount. Line 306.",
+    "verdict": "WRONG",
+    "caption": "organizations\" on page 4) 50% +"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0].PartD_Table[0]._307[0].Federal_Amount[0].Amount[0]",
+    "label": "Federal amount. Line 307.",
+    "verdict": "nothing",
+    "caption": "+ +"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0].PartD_Table[0]._308[0].Federal_Amount[0].Amount[0]",
+    "label": "Federal amount. Line 308.",
+    "verdict": "nothing",
+    "caption": "+ +"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0].PartD_Table[0]._309[0].Federal_Amount[0].Amount[0]",
+    "label": "Federal amount. Line 309.",
+    "verdict": "nothing",
+    "caption": "+ +"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0].PartD_Table[0]._310[0].Federal_Amount[0].Amount[0]",
+    "label": "Federal amount. Line 310.",
+    "verdict": "WRONG",
+    "caption": "83% +"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0].PartD_Table[0]._311[0].Federal_Amount[0].Amount[0]",
+    "label": "Federal amount. Line 311.",
+    "verdict": "nothing",
+    "caption": "+ +"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0].PartD_Table[0]._312[0].Federal_Amount[0].Amount[0]",
+    "label": "Federal amount. Line 312.",
+    "verdict": "nothing",
+    "caption": "+ +"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0].A[0].Federal_Amount[0].Amount[0]",
+    "label": "Line A. Total federal amount claimed. Add lines 300 to 312.",
+    "verdict": "nothing",
+    "caption": "+ +"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0].B[0].Federal_Amount[0].Amount[0]",
+    "label": "Line B. Total provincial amount claimed. From Form RC7066-SC",
+    "verdict": "nothing",
+    "caption": "+ ="
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartD[0]._409[0].Federal_Amount[0].Amount[0]",
+    "label": "Line 409. Total amount claimed. Line A plus line B.",
+    "verdict": "nothing",
+    "caption": "= +"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartE[0].Title[0]",
+    "label": "Title.",
+    "verdict": "WRONG",
+    "caption": "any records, and invoices are available for inspection."
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartE[0].Phone_Ext[0].TelephoneNumberSplit[0].PhoneNumber[0]",
+    "label": "Telephone number. 10 digits.",
+    "verdict": "WRONG",
+    "caption": "Name (print)"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartE[0].Phone_Ext[0].Ext[0]",
+    "label": "Extension. Maximum 8 digits.",
+    "verdict": "WRONG",
+    "caption": "Name (print)"
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].Page3[0].PartE[0].SignatureDate[0].DateYYYYMMDD_Comb[0]",
+    "label": "Date. Year 4 digits. Month 2 digits. Day 2 digits.",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "gst66-fill",
+    "field": "form1[0].#pageSet[0].Page1[3].ClearData_EN[0]",
+    "label": "Clear Data",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "halifax-community-grants",
+    "field": "Cooperative registered with the Nova Scotia Registry of Joint Stocks",
+    "label": "Co-operative registered with the Nova Scotia Registry of Joi",
+    "verdict": "nothing",
+    "caption": "\u25a1"
+  },
+  {
+    "form": "halifax-community-grants",
+    "field": "Nonprofit incorporated under the NFP Act with Corporations Canada",
+    "label": "Non-profit incorporated under the NFP Act with Corporations ",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "halifax-community-grants",
+    "field": "Nonprofit incorporated under an act of the Nova Scotia Societies Act",
+    "label": "Non-profit incorporated under an act of the Nova Scotia Soci",
+    "verdict": "nothing",
+    "caption": "\u25a1"
+  },
+  {
+    "form": "halifax-community-grants",
+    "field": "Source of funding #4",
+    "label": "Source of funding_Row_4",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "halifax-community-grants",
+    "field": "Amount ($) #4",
+    "label": "Amount ($)_Row_4",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "halifax-community-grants",
+    "field": "Source of funding #5",
+    "label": "Source of funding_Row_5",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "halifax-community-grants",
+    "field": "Amount ($) #5",
+    "label": "Amount ($)_Row_5",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "halifax-community-grants",
+    "field": "Source of funding #6",
+    "label": "Source of funding_Row_6",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "halifax-community-grants",
+    "field": "Amount ($) #6",
+    "label": "Amount ($)_Row_6",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "halifax-community-grants",
+    "field": "Item descriptionRow4",
+    "label": "Item description_Row_4",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "halifax-community-grants",
+    "field": "Amount Row4_2",
+    "label": "Amount ($)_Row_4",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "halifax-community-grants",
+    "field": "Item descriptionRow5",
+    "label": "Item description_Row_5",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "halifax-community-grants",
+    "field": "Amount Row5_2",
+    "label": "Amount ($)_Row_5",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Amount Row1.2",
+    "label": "Amount ($)_Row_1",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "SECURED FUNDSRow3",
+    "label": "SECURED FUNDS_Row_3",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Secured Amount 3",
+    "label": "Amount ($)_Row_4",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "DescriptionRow4",
+    "label": "Description_Row_4",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Amount Row1.3",
+    "label": "Amount ($)_Row_1",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "SECURED FUNDSRow4",
+    "label": "SECURED FUNDS_Row_4",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Secured Amount 4",
+    "label": "Amount ($)_Row_5",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "DescriptionRow5",
+    "label": "Description_Row_5",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Amount Row1.4",
+    "label": "Amount ($)_Row_1",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "SECURED FUNDSRow5",
+    "label": "SECURED FUNDS_Row_5",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Secured Amount 5",
+    "label": "Amount ($)_Row_6",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "DescriptionRow6",
+    "label": "Description_Row_6",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Amount Row1.5",
+    "label": "Amount ($)_Row_1",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "DescriptionRow7",
+    "label": "Description_Row_7",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Amount Row1.6",
+    "label": "Amount ($)_Row_1",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "DescriptionRow8",
+    "label": "Description_Row_8",
+    "verdict": "WRONG",
+    "caption": "ANTICIPATED FUNDS"
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Amount Row1.7",
+    "label": "Amount ($)_Row_1",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Amount Row9",
+    "label": "Amount ($)_Row_9",
+    "verdict": "WRONG",
+    "caption": "$ 0.00"
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "DescriptionRow9",
+    "label": "Description_Row_9",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Amount Row1.8",
+    "label": "Amount ($)_Row_1",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Amount Row10",
+    "label": "Amount ($)_Row_10",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "DescriptionRow10",
+    "label": "Description_Row_10",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Amount Row1.9",
+    "label": "Amount ($)_Row_1",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "ANTICIPATED FUNDSRow3",
+    "label": "ANTICIPATED FUNDS_Row_3",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Amount Row11",
+    "label": "Amount ($)_Row_11",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "DescriptionRow11",
+    "label": "Description_Row_11",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "Amount Row1.10",
+    "label": "Amount ($)_Row_1",
+    "verdict": "nothing",
+    "caption": ""
+  },
+  {
+    "form": "mackenzie-community-grants",
+    "field": "ANTICIPATED FUNDSRow4",
+    "label": "ANTICIPATED FUNDS_Row_4",
+    "verdict": "nothing",
+    "caption": ""
+  }
+]

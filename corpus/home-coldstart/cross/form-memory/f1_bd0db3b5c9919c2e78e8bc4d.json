@@ -1,0 +1,339 @@
+{
+  "channel": "pdf",
+  "created": 1790573940.373889,
+  "field_keys": [
+    "Applicant organization name",
+    "Mailing address",
+    "Project location",
+    "Point of contact - name",
+    "Society registered with the Nova Scotia Registry of Joint Stock Companies",
+    "Cooperative registered with the Nova Scotia Registry of Joint Stocks",
+    "Nonprofit incorporated under the NFP Act with Corporations Canada",
+    "Canadian charity registered with the Canada Revenue Agency",
+    "Nonprofit incorporated under an act of the Nova Scotia Societies Act",
+    "Phone number",
+    "Email address",
+    "Joint Stock Registry #",
+    "Co-operative #",
+    "Incorporated NFP #",
+    "Charity #",
+    "NS Incorporated NFP #",
+    "Funding category",
+    "Describe the project",
+    "Amount requested",
+    "confirmed",
+    "Source of funding #1",
+    "Amount ($) #1",
+    "Source of funding #2",
+    "Amount ($) #2",
+    "Source of funding #3",
+    "Amount ($) #3",
+    "Source of funding #4",
+    "Amount ($) #4",
+    "Source of funding #5",
+    "Amount ($) #5",
+    "Source of funding #6",
+    "Amount ($) #6",
+    "Amount ($) total",
+    "Check Box 8",
+    "Check Box 9",
+    "Check Box 10",
+    "Check Box 11",
+    "Check Box 12",
+    "Check Box 13",
+    "Check Box 8B",
+    "Check Box 9B",
+    "Check Box 10B",
+    "Check Box 11B",
+    "Check Box12B",
+    "Check Box13B",
+    "Item descriptionRow1",
+    "Amount Row1_2",
+    "Item descriptionRow2",
+    "Amount Row2_2",
+    "Item descriptionRow3",
+    "Amount Row3_2",
+    "Item descriptionRow4",
+    "Amount Row4_2",
+    "Item descriptionRow5",
+    "Amount Row5_2",
+    "fill_11",
+    "Financial statements",
+    "Quotes for capital projects",
+    "Digital Signature",
+    "Digital Signature 2",
+    "Printed name",
+    "Printed name 2",
+    "Signing date_af_date",
+    "Signing date 2_af_date"
+  ],
+  "fills": 0,
+  "fingerprint": "f1_bd0db3b5c9919c2e78e8bc4d",
+  "geometry": [],
+  "mappings": {
+    "Amount ($) #1": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573940.393174
+    },
+    "Amount ($) #2": {
+      "fact_key": "form.amount__row_2",
+      "hits": 1,
+      "label": "Amount ($)_Row_2",
+      "updated": 1790573940.3955772
+    },
+    "Amount ($) #3": {
+      "fact_key": "form.amount__row_3",
+      "hits": 1,
+      "label": "Amount ($)_Row_3",
+      "updated": 1790573940.398365
+    },
+    "Amount ($) #4": {
+      "fact_key": "form.amount__row_4",
+      "hits": 1,
+      "label": "Amount ($)_Row_4",
+      "updated": 1790573940.401132
+    },
+    "Amount ($) #5": {
+      "fact_key": "form.amount__row_5",
+      "hits": 1,
+      "label": "Amount ($)_Row_5",
+      "updated": 1790573940.403966
+    },
+    "Amount ($) #6": {
+      "fact_key": "form.amount__row_6",
+      "hits": 1,
+      "label": "Amount ($)_Row_6",
+      "updated": 1790573940.406956
+    },
+    "Amount ($) total": {
+      "fact_key": "form.amount_total",
+      "hits": 1,
+      "label": "Amount ($) total",
+      "updated": 1790573940.40892
+    },
+    "Amount Row1_2": {
+      "fact_key": "form.amount__row_1",
+      "hits": 1,
+      "label": "Amount ($)_Row_1",
+      "updated": 1790573940.412252
+    },
+    "Amount Row2_2": {
+      "fact_key": "form.amount__row_2",
+      "hits": 1,
+      "label": "Amount ($)_Row_2",
+      "updated": 1790573940.41523
+    },
+    "Amount Row3_2": {
+      "fact_key": "form.amount__row_3",
+      "hits": 1,
+      "label": "Amount ($)_Row_3",
+      "updated": 1790573940.418275
+    },
+    "Amount Row4_2": {
+      "fact_key": "form.amount__row_4",
+      "hits": 1,
+      "label": "Amount ($)_Row_4",
+      "updated": 1790573940.4216251
+    },
+    "Amount Row5_2": {
+      "fact_key": "form.amount__row_5",
+      "hits": 1,
+      "label": "Amount ($)_Row_5",
+      "updated": 1790573940.429504
+    },
+    "Amount requested": {
+      "fact_key": "form.8._amount_requested_from_the_community_grants_program",
+      "hits": 1,
+      "label": "8. Amount requested from the Community Grants Program $:",
+      "updated": 1790573940.389214
+    },
+    "Applicant organization name": {
+      "fact_key": "form.1._registered_name_of_the_applicant_organization",
+      "hits": 1,
+      "label": "1. Registered name of the applicant organization:",
+      "updated": 1790573940.3738902
+    },
+    "Charity #": {
+      "fact_key": "form.charity",
+      "hits": 1,
+      "label": "Charity #",
+      "updated": 1790573940.384865
+    },
+    "Co-operative #": {
+      "fact_key": "form.co-operative",
+      "hits": 1,
+      "label": "Co-operative #",
+      "updated": 1790573940.3827982
+    },
+    "Describe the project": {
+      "fact_key": "form.7._describe_the_project_your_organization_wants_to_do_and_the_people_the_project_aims_to_serve._attach_additional_info_documents_max._three_pages",
+      "hits": 1,
+      "label": "7. Describe the project your organization wants to do and the people the project aims to serve. Attach additional info/documents (max. three pages):",
+      "updated": 1790573940.387927
+    },
+    "Email address": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "4. b) email address",
+      "updated": 1790573940.379311
+    },
+    "Funding category": {
+      "fact_key": "form.funding_category",
+      "hits": 1,
+      "label": "Funding category",
+      "updated": 1790573940.3869061
+    },
+    "Incorporated NFP #": {
+      "fact_key": "form.incorporated_nfp",
+      "hits": 1,
+      "label": "Incorporated NFP #",
+      "updated": 1790573940.383756
+    },
+    "Item descriptionRow1": {
+      "fact_key": "form.item_description_row_1",
+      "hits": 1,
+      "label": "Item description_Row_1",
+      "updated": 1790573940.410502
+    },
+    "Item descriptionRow2": {
+      "fact_key": "form.item_description_row_2",
+      "hits": 1,
+      "label": "Item description_Row_2",
+      "updated": 1790573940.413719
+    },
+    "Item descriptionRow3": {
+      "fact_key": "form.item_description_row_3",
+      "hits": 1,
+      "label": "Item description_Row_3",
+      "updated": 1790573940.416834
+    },
+    "Item descriptionRow4": {
+      "fact_key": "form.item_description_row_4",
+      "hits": 1,
+      "label": "Item description_Row_4",
+      "updated": 1790573940.4198349
+    },
+    "Item descriptionRow5": {
+      "fact_key": "form.item_description_row_5",
+      "hits": 1,
+      "label": "Item description_Row_5",
+      "updated": 1790573940.427841
+    },
+    "Joint Stock Registry #": {
+      "fact_key": "form.joint_stock_registry",
+      "hits": 1,
+      "label": "Joint Stock Registry #",
+      "updated": 1790573940.3817081
+    },
+    "Mailing address": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "2. Organization’s mailing address:",
+      "updated": 1790573940.3748841
+    },
+    "NS Incorporated NFP #": {
+      "fact_key": "form.ns_incorporated_nfp",
+      "hits": 1,
+      "label": "NS Incorporated NFP #",
+      "updated": 1790573940.385895
+    },
+    "Phone number": {
+      "fact_key": "person.phone",
+      "hits": 1,
+      "label": "4. a) Phone number.",
+      "updated": 1790573940.378217
+    },
+    "Point of contact - name": {
+      "fact_key": "form.4._name",
+      "hits": 1,
+      "label": "4. Name",
+      "updated": 1790573940.3771179
+    },
+    "Printed name": {
+      "fact_key": "form.printed_name",
+      "hits": 1,
+      "label": "Printed name",
+      "updated": 1790573940.43303
+    },
+    "Printed name 2": {
+      "fact_key": "form.printed_name_2",
+      "hits": 1,
+      "label": "Printed name 2",
+      "updated": 1790573940.434714
+    },
+    "Project location": {
+      "fact_key": "form.3._project_location",
+      "hits": 1,
+      "label": "3. Project location:",
+      "updated": 1790573940.3759549
+    },
+    "Signing date 2_af_date": {
+      "fact_key": "form.signing_date_2_af_date",
+      "hits": 1,
+      "label": "Signing date 2_af_date",
+      "updated": 1790573940.4383318
+    },
+    "Signing date_af_date": {
+      "fact_key": "form.signing_date_af_date",
+      "hits": 1,
+      "label": "Signing date_af_date",
+      "updated": 1790573940.436424
+    },
+    "Source of funding #1": {
+      "fact_key": "form.source_of_funding_row_1",
+      "hits": 1,
+      "label": "Source of funding_Row_1",
+      "updated": 1790573940.392042
+    },
+    "Source of funding #2": {
+      "fact_key": "form.source_of_funding_row_2",
+      "hits": 1,
+      "label": "Source of funding_Row_2",
+      "updated": 1790573940.3943522
+    },
+    "Source of funding #3": {
+      "fact_key": "form.source_of_funding_row_3",
+      "hits": 1,
+      "label": "Source of funding_Row_3",
+      "updated": 1790573940.396818
+    },
+    "Source of funding #4": {
+      "fact_key": "form.source_of_funding_row_4",
+      "hits": 1,
+      "label": "Source of funding_Row_4",
+      "updated": 1790573940.399789
+    },
+    "Source of funding #5": {
+      "fact_key": "form.source_of_funding_row_5",
+      "hits": 1,
+      "label": "Source of funding_Row_5",
+      "updated": 1790573940.402465
+    },
+    "Source of funding #6": {
+      "fact_key": "form.source_of_funding_row_6",
+      "hits": 1,
+      "label": "Source of funding_Row_6",
+      "updated": 1790573940.405368
+    },
+    "confirmed": {
+      "fact_key": "form.confirmed",
+      "hits": 1,
+      "label": "confirmed",
+      "updated": 1790573940.390741
+    },
+    "fill_11": {
+      "fact_key": "form.undefined",
+      "hits": 1,
+      "label": "undefined",
+      "updated": 1790573940.431146
+    }
+  },
+  "name": "CC_FAM_CommunityGrantsProgram_TitlePage",
+  "schema": 1,
+  "sources": [
+    "corpus/out/halifax-community-grants-filled.pdf"
+  ],
+  "updated": 1790573940.439046
+}

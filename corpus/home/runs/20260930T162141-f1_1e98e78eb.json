@@ -1,0 +1,378 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_1e98e78eb6db8334a2981dfe",
+  "source": "file://corpus/web/bc-crns-impact-grant.html",
+  "summary": {
+    "commit": {
+      "captcha": "reCAPTCHA",
+      "submitted": false,
+      "url": "file://corpus/web/bc-crns-impact-grant.html"
+    },
+    "failed": [
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "nf-field-1982"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "files-2042[]"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "g-recaptcha-response"
+      }
+    ],
+    "filled": [
+      {
+        "key": "s",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "fname",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "nf-field-1986-textbox",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "fname#3",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "email",
+        "read_back": "avery@kootenayriversidearts.ca",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "key": "Date of Event (or Start Date of Event Series) *",
+        "read_back": "11/01/2026",
+        "value": "11/01/2026"
+      },
+      {
+        "key": "nf-field-2220",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "nf-field-2220#8",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "nf-field-2220#9",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "nf-field-2220#10",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "nf-field-2220#11",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "nf-field-2002",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "nf-field-2003",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "nf-field-2004",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "nf-field-2006",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2007",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2008",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2010-textbox",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "nf-field-2011",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2012",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2014-textbox",
+        "read_back": "Nelson",
+        "value": "Nelson"
+      },
+      {
+        "key": "nf-field-2015",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2016",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2018-textbox",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "nf-field-2019",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2020",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2022-textbox",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "nf-field-2023",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2024",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2026-textbox",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "nf-field-2027",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2028",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2030-textbox",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "nf-field-2031",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2032",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2034-textbox",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "nf-field-2035",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-2036",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-1981",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "nf-field-1980",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Date of Application *",
+        "read_back": "09/26/2026",
+        "value": "09/26/2026"
+      },
+      {
+        "key": "nf-field-2199",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "nf-field-1979",
+        "read_back": "Anjali Marshall",
+        "value": "Anjali Marshall"
+      },
+      {
+        "key": "nf-field-hp",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "email#47",
+        "read_back": "avery@kootenayriversidearts.ca",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "key": "fname#48",
+        "read_back": "Avery",
+        "value": "Avery"
+      },
+      {
+        "key": "nf-field-hp#49",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "Month",
+        "read_back": "January",
+        "value": "January"
+      },
+      {
+        "key": "Year",
+        "read_back": "2026",
+        "value": "2026"
+      },
+      {
+        "key": "Month#52",
+        "read_back": "January",
+        "value": "January"
+      },
+      {
+        "key": "Year#53",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Month#54",
+        "read_back": "January",
+        "value": "January"
+      },
+      {
+        "key": "Year#55",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Month#56",
+        "read_back": "January",
+        "value": "January"
+      },
+      {
+        "key": "Year#57",
+        "read_back": "1500",
+        "value": "1500"
+      }
+    ],
+    "form": {
+      "channel": "web",
+      "fields": 58,
+      "fingerprint": "f1_1e98e78eb6db8334a2981dfe",
+      "source": "file://corpus/web/bc-crns-impact-grant.html",
+      "title": "Community Impact Grant - Application Form - BC Association of Community Response Networks"
+    },
+    "needs_signature": [],
+    "ok": false,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "Date of Application *": "interview",
+      "Date of Event (or Start Date of Event Series) *": "interview",
+      "Month": "interview",
+      "Month#52": "interview",
+      "Month#54": "interview",
+      "Month#56": "interview",
+      "Year": "interview",
+      "Year#53": "interview",
+      "Year#55": "interview",
+      "Year#57": "interview",
+      "email": "interview",
+      "email#47": "interview",
+      "files-2042[]": "attachment",
+      "fname": "interview",
+      "fname#3": "interview",
+      "fname#48": "interview",
+      "g-recaptcha-response": "interview",
+      "nf-field-1979": "interview",
+      "nf-field-1980": "interview",
+      "nf-field-1981": "interview",
+      "nf-field-1982": "interview",
+      "nf-field-1986-textbox": "interview",
+      "nf-field-2002": "interview",
+      "nf-field-2003": "interview",
+      "nf-field-2004": "interview",
+      "nf-field-2006": "interview",
+      "nf-field-2007": "interview",
+      "nf-field-2008": "interview",
+      "nf-field-2010-textbox": "interview",
+      "nf-field-2011": "interview",
+      "nf-field-2012": "interview",
+      "nf-field-2014-textbox": "interview",
+      "nf-field-2015": "interview",
+      "nf-field-2016": "interview",
+      "nf-field-2018-textbox": "interview",
+      "nf-field-2019": "interview",
+      "nf-field-2020": "interview",
+      "nf-field-2022-textbox": "interview",
+      "nf-field-2023": "interview",
+      "nf-field-2024": "interview",
+      "nf-field-2026-textbox": "interview",
+      "nf-field-2027": "interview",
+      "nf-field-2028": "interview",
+      "nf-field-2030-textbox": "interview",
+      "nf-field-2031": "interview",
+      "nf-field-2032": "interview",
+      "nf-field-2034-textbox": "interview",
+      "nf-field-2035": "interview",
+      "nf-field-2036": "interview",
+      "nf-field-2199": "interview",
+      "nf-field-2220": "interview",
+      "nf-field-2220#10": "interview",
+      "nf-field-2220#11": "interview",
+      "nf-field-2220#8": "interview",
+      "nf-field-2220#9": "interview",
+      "nf-field-hp": "interview",
+      "nf-field-hp#49": "interview",
+      "s": "interview"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

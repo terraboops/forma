@@ -1,0 +1,14 @@
+{
+  "page": "https://rdck.jotform.com/261466744599272",
+  "widgets": {
+    "https://app-widgets.jotform.io/spreadsheettoform/": "rdck-redi-reporting.widget0.html"
+  },
+  "assets": {
+    "https://cdn.jotfor.ms/fonts/": "rdck-redi-reporting.assets/6e124481dec2974c.css",
+    "https://cdn.jotfor.ms/s/umd/latest/for-custom-widgets.js": "rdck-redi-reporting.assets/cc299d681d35813a.js",
+    "https://app-widgets.jotform.io/spreadsheettoform/min/styles.min.css": "rdck-redi-reporting.assets/1fd8dce17eaf6e2f.css",
+    "https://app-widgets.jotform.io/spreadsheettoform/min/global.min.js": "rdck-redi-reporting.assets/064aa455a7450c0c.js",
+    "https://app-widgets.jotform.io/spreadsheettoform/min/scripts.min.js": "rdck-redi-reporting.assets/8de29ed49e5b2b7c.js",
+    "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.15.3/xlsx.full.min.js": "rdck-redi-reporting.assets/0f1b9c8ed7fcbdf8.js"
+  }
+}

@@ -1,0 +1,375 @@
+[
+  {
+    "body": "Columbia Basin Trust",
+    "form": "cbt-cultural-fire-worksheet",
+    "grant": true,
+    "printed": false,
+    "fields": 43,
+    "attempted": 43,
+    "written": 43,
+    "verified": 43,
+    "refused": [],
+    "declined": [],
+    "out": "corpus/out/realforms/cbt-cultural-fire-worksheet-filled.pdf",
+    "seconds": 0.7
+  },
+  {
+    "body": "Government of Canada",
+    "form": "sshrc-institutional-grant",
+    "grant": true,
+    "printed": true,
+    "fields": 202,
+    "attempted": 202,
+    "written": 202,
+    "verified": 202,
+    "refused": [],
+    "declined": [],
+    "out": "corpus/out/realforms/sshrc-institutional-grant-filled.pdf",
+    "seconds": 3.1,
+    "placement": {
+      "written": 198,
+      "inside_author_box": 162,
+      "stray": [
+        {
+          "key": "page_1",
+          "label": "Page 1",
+          "page": 9,
+          "x0": 494.0,
+          "x1": 556.0,
+          "y": 767.8,
+          "value": "KRAS"
+        },
+        {
+          "key": "institutional_representative_vice_president_or_e",
+          "label": "Institutional Representative (Vice-president or equivalent)",
+          "page": 9,
+          "x0": 496.2,
+          "x1": 557.5,
+          "y": 206.5,
+          "value": "KRAS"
+        },
+        {
+          "key": "person_authorized_to_oversee_any_follow_up_for_t",
+          "label": "person authorized to oversee any follow-up for this application/grant.",
+          "page": 9,
+          "x0": 496.2,
+          "x1": 557.5,
+          "y": 375.5,
+          "value": "KRAS"
+        },
+        {
+          "key": "3_independently",
+          "label": "3 independently",
+          "page": 9,
+          "x0": 54.5,
+          "x1": 132.5,
+          "y": 641.6,
+          "value": "KRAS"
+        },
+        {
+          "key": "for_sshrc_use_only",
+          "label": "for SSHRC use only",
+          "page": 9,
+          "x0": 425.4,
+          "x1": 557.5,
+          "y": 102.079833984375,
+          "value": "KRAS"
+        },
+        {
+          "key": "institutional_representative_vice_president",
+          "label": "Institutional Representative (Vice-president",
+          "page": 9,
+          "x0": 54.5,
+          "x1": 247.8,
+          "y": 201.4534912109375,
+          "value": "KRAS"
+        },
+        {
+          "key": "delegate",
+          "label": "delegate",
+          "page": 9,
+          "x0": 53.5,
+          "x1": 274.8,
+          "y": 736.2,
+          "value": "Kootenay Riverside Arts Societ"
+        },
+        {
+          "key": "file_sshrc_institutional_grant_633_2017",
+          "label": "File SSHRC Institutional Grant 633-2017-",
+          "page": 9,
+          "x0": 54.5,
+          "x1": 424.4,
+          "y": 106.8,
+          "value": "Kootenay Riverside Arts Societ"
+        },
+        {
+          "key": "institution_indicate_the_name_and_code_of_your_i",
+          "label": "Institution Indicate the name and code of your institution.",
+          "page": 9,
+          "x0": 138.5,
+          "x1": 557.5,
+          "y": 139.80377197265625,
+          "value": "Kootenay Riverside Arts Societ"
+        },
+        {
+          "key": "independently_grant_university_degrees_in_the_so",
+          "label": "independently grant university degrees in the social sciences and",
+          "page": 9,
+          "x0": 132.5,
+          "x1": 557.5,
+          "y": 641.6,
+          "value": "Kootenay Riverside Arts Societ"
+        },
+        {
+          "key": "identification",
+          "label": "Identification",
+          "page": 9,
+          "x0": 54.5,
+          "x1": 557.5,
+          "y": 122.29200744628906,
+          "value": "Kootenay Riverside Arts Societ"
+        },
+        {
+          "key": "initials_title_table_12",
+          "label": "Initials Title (Table 12)",
+          "page": 9,
+          "x0": 54.5,
+          "x1": 557.5,
+          "y": 390.9812316894531,
+          "value": "Riverside Winter Concert Serie"
+        },
+        {
+          "key": "p11_slot",
+          "label": "p11_slot",
+          "page": 10,
+          "x0": 52.0,
+          "x1": 114.0,
+          "y": 64.3,
+          "value": "KRAS"
+        },
+        {
+          "key": "sciences_as_of_september_2017",
+          "label": "sciences as of September 2017.",
+          "page": 10,
+          "x0": 474.0,
+          "x1": 558.0,
+          "y": 153.5,
+          "value": "KRAS"
+        },
+        {
+          "key": "sshrc_institutional_grant",
+          "label": "SSHRC Institutional Grant",
+          "page": 10,
+          "x0": 54.0,
+          "x1": 391.6,
+          "y": 94.58277893066406,
+          "value": "Kootenay Riverside Arts Societ"
+        },
+        {
+          "key": "total_number_of_full_time_teaching_staff_2",
+          "label": "Total number of full-time teaching staff",
+          "page": 10,
+          "x0": 292.5,
+          "x1": 472.0,
+          "y": 689.6941528320312,
+          "value": "S0071882"
+        },
+        {
+          "key": "p12_slot",
+          "label": "p12_slot",
+          "page": 11,
+          "x0": 52.0,
+          "x1": 114.0,
+          "y": 64.3,
+          "value": "KRAS"
+        },
+        {
+          "key": "page_2_1",
+          "label": "Page 2.1",
+          "page": 11,
+          "x0": 54.0,
+          "x1": 149.60059356689453,
+          "y": 768.481201171875,
+          "value": "KRAS"
+        },
+        {
+          "key": "sciences_as_of_september_2017_2",
+          "label": "sciences as of September 2017.",
+          "page": 11,
+          "x0": 474.0,
+          "x1": 558.0,
+          "y": 153.5,
+          "value": "KRAS"
+        },
+        {
+          "key": "sshrc_institutional_grant_2",
+          "label": "SSHRC Institutional Grant",
+          "page": 11,
+          "x0": 54.0,
+          "x1": 391.6,
+          "y": 94.58277893066406,
+          "value": "Kootenay Riverside Arts Societ"
+        },
+        {
+          "key": "total_number_of_full_time_teaching_staff_4",
+          "label": "Total number of full-time teaching staff",
+          "page": 11,
+          "x0": 292.5,
+          "x1": 472.0,
+          "y": 689.6941528320312,
+          "value": "S0071882"
+        },
+        {
+          "key": "p13_slot",
+          "label": "p13_slot",
+          "page": 12,
+          "x0": 52.0,
+          "x1": 114.0,
+          "y": 64.3,
+          "value": "KRAS"
+        },
+        {
+          "key": "name_of_department",
+          "label": "Name of department",
+          "page": 12,
+          "x0": 474.0,
+          "x1": 558.0,
+          "y": 232.4,
+          "value": "KRAS"
+        },
+        {
+          "key": "name_of_parent_institution_2",
+          "label": "Name of parent institution",
+          "page": 12,
+          "x0": 54.0,
+          "x1": 201.0,
+          "y": 195.2624053955078,
+          "value": "KRAS"
+        },
+        {
+          "key": "sshrc_institutional_grant_3",
+          "label": "SSHRC Institutional Grant",
+          "page": 12,
+          "x0": 54.0,
+          "x1": 391.6,
+          "y": 94.58277893066406,
+          "value": "Kootenay Riverside Arts Societ"
+        },
+        {
+          "key": "total_number_of_full_time_teaching_staff_6",
+          "label": "Total number of full-time teaching staff",
+          "page": 12,
+          "x0": 292.5,
+          "x1": 472.0,
+          "y": 689.6941528320312,
+          "value": "S0071882"
+        },
+        {
+          "key": "p13_slot_18",
+          "label": "p13_slot_18",
+          "page": 12,
+          "x0": 201.0,
+          "x1": 474.0,
+          "y": 204.6,
+          "value": "Kootenay Riverside Arts Societ"
+        },
+        {
+          "key": "name_of_department_2",
+          "label": "Name of department",
+          "page": 12,
+          "x0": 54.0,
+          "x1": 474.0,
+          "y": 223.01222229003906,
+          "value": "Kootenay Riverside Arts Societ"
+        },
+        {
+          "key": "p14_slot",
+          "label": "p14_slot",
+          "page": 13,
+          "x0": 52.0,
+          "x1": 114.0,
+          "y": 64.3,
+          "value": "KRAS"
+        },
+        {
+          "key": "page_3_1",
+          "label": "Page 3.1",
+          "page": 13,
+          "x0": 54.0,
+          "x1": 149.60059356689453,
+          "y": 768.481201171875,
+          "value": "KRAS"
+        },
+        {
+          "key": "name_of_department_3",
+          "label": "Name of department",
+          "page": 13,
+          "x0": 474.0,
+          "x1": 558.0,
+          "y": 232.4,
+          "value": "KRAS"
+        },
+        {
+          "key": "name_of_parent_institution_4",
+          "label": "Name of parent institution",
+          "page": 13,
+          "x0": 54.0,
+          "x1": 201.0,
+          "y": 195.2624053955078,
+          "value": "KRAS"
+        },
+        {
+          "key": "sshrc_institutional_grant_4",
+          "label": "SSHRC Institutional Grant",
+          "page": 13,
+          "x0": 54.0,
+          "x1": 391.6,
+          "y": 94.58277893066406,
+          "value": "Kootenay Riverside Arts Societ"
+        },
+        {
+          "key": "total_number_of_full_time_teaching_staff_8",
+          "label": "Total number of full-time teaching staff",
+          "page": 13,
+          "x0": 292.5,
+          "x1": 472.0,
+          "y": 689.6941528320312,
+          "value": "S0071882"
+        },
+        {
+          "key": "p14_slot_18",
+          "label": "p14_slot_18",
+          "page": 13,
+          "x0": 201.0,
+          "x1": 474.0,
+          "y": 204.6,
+          "value": "Kootenay Riverside Arts Societ"
+        },
+        {
+          "key": "name_of_department_4",
+          "label": "Name of department",
+          "page": 13,
+          "x0": 54.0,
+          "x1": 474.0,
+          "y": 223.01222229003906,
+          "value": "Kootenay Riverside Arts Societ"
+        }
+      ]
+    },
+    "author_boxes": 164
+  },
+  {
+    "body": "BC Government",
+    "form": "bc-coop-director-change",
+    "grant": false,
+    "printed": false,
+    "fields": 24,
+    "attempted": 24,
+    "written": 24,
+    "verified": 24,
+    "refused": [],
+    "declined": [],
+    "out": "corpus/out/realforms/bc-coop-director-change-filled.pdf",
+    "seconds": 0.6
+  }
+]

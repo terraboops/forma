@@ -1,0 +1,973 @@
+[
+  {
+    "author_silence": 8,
+    "form": "bc-com-amalgamation",
+    "boxes": 113,
+    "declared": 113,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 141,
+    "matched": 97,
+    "recall": 0.858,
+    "precision": 0.688,
+    "causes": {
+      "printed reference table": 1,
+      "prose or instruction block": 2,
+      "row the author boxed elsewhere": 31,
+      "near boxes but not on their line": 2,
+      "author's silence: a column boxed on another row": 8
+    },
+    "precision_fair": 0.729
+  },
+  {
+    "author_silence": 1,
+    "form": "bc-com-annual-report",
+    "boxes": 33,
+    "declared": 33,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 30,
+    "matched": 28,
+    "recall": 0.848,
+    "precision": 0.933,
+    "causes": {
+      "author's silence: a column boxed on another row": 1,
+      "prose or instruction block": 1
+    },
+    "precision_fair": 0.966
+  },
+  {
+    "author_silence": 1,
+    "form": "bc-com-director-change",
+    "boxes": 101,
+    "declared": 101,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 106,
+    "matched": 101,
+    "recall": 1.0,
+    "precision": 0.953,
+    "causes": {
+      "prose or instruction block": 2,
+      "a rule with nothing to caption it": 2,
+      "author's silence: a column boxed on another row": 1
+    },
+    "precision_fair": 0.962
+  },
+  {
+    "author_silence": 0,
+    "form": "bc-com-dissolution",
+    "boxes": 21,
+    "declared": 21,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 19,
+    "matched": 17,
+    "recall": 0.81,
+    "precision": 0.895,
+    "causes": {
+      "no author box within 30pt": 2
+    },
+    "precision_fair": 0.895
+  },
+  {
+    "author_silence": 9,
+    "form": "bc-com-incorporation",
+    "boxes": 126,
+    "declared": 126,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 143,
+    "matched": 108,
+    "recall": 0.857,
+    "precision": 0.755,
+    "causes": {
+      "author's silence: a column boxed on another row": 9,
+      "a rule with nothing to caption it": 1,
+      "row the author boxed elsewhere": 24,
+      "prose or instruction block": 1
+    },
+    "precision_fair": 0.806
+  },
+  {
+    "author_silence": 2,
+    "form": "bc-conversion-to-society",
+    "boxes": 71,
+    "declared": 71,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 80,
+    "matched": 69,
+    "recall": 0.972,
+    "precision": 0.863,
+    "causes": {
+      "row the author boxed elsewhere": 1,
+      "prose or instruction block": 1,
+      "a rule with nothing to caption it": 4,
+      "no author box within 30pt": 1,
+      "near boxes but not on their line": 2,
+      "author's silence: a column boxed on another row": 2
+    },
+    "precision_fair": 0.885
+  },
+  {
+    "author_silence": 0,
+    "form": "bc-coop-dissolution",
+    "boxes": 16,
+    "declared": 16,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 11,
+    "matched": 10,
+    "recall": 0.625,
+    "precision": 0.909,
+    "causes": {
+      "prose or instruction block": 1
+    },
+    "precision_fair": 0.909
+  },
+  {
+    "author_silence": 4,
+    "form": "bc-coop-incorporation",
+    "boxes": 68,
+    "declared": 68,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 79,
+    "matched": 65,
+    "recall": 0.956,
+    "precision": 0.823,
+    "causes": {
+      "author's silence: a column boxed on another row": 4,
+      "no author box within 30pt": 4,
+      "prose or instruction block": 1,
+      "text sits on it": 2,
+      "a rule with nothing to caption it": 2,
+      "near boxes but not on their line": 1
+    },
+    "precision_fair": 0.867
+  },
+  {
+    "author_silence": 4,
+    "form": "bc-coop-inspect-request",
+    "boxes": 34,
+    "declared": 34,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 47,
+    "matched": 30,
+    "recall": 0.882,
+    "precision": 0.638,
+    "causes": {
+      "author's silence: a column boxed on another row": 4,
+      "text sits on it": 1,
+      "prose or instruction block": 3,
+      "row the author boxed elsewhere": 6,
+      "near boxes but not on their line": 3
+    },
+    "precision_fair": 0.698
+  },
+  {
+    "author_silence": 0,
+    "form": "bc-coop-special-resolution",
+    "boxes": 7,
+    "declared": 7,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 8,
+    "matched": 5,
+    "recall": 0.714,
+    "precision": 0.625,
+    "causes": {
+      "prose or instruction block": 3
+    },
+    "precision_fair": 0.625
+  },
+  {
+    "author_silence": 17,
+    "form": "bc-es-complaint",
+    "boxes": 75,
+    "declared": 75,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 110,
+    "matched": 73,
+    "recall": 0.973,
+    "precision": 0.664,
+    "causes": {
+      "author's silence: a column boxed on another row": 17,
+      "near boxes but not on their line": 1,
+      "prose or instruction block": 9,
+      "text sits on it": 6,
+      "a row answered by ticking, not writing": 2,
+      "row the author boxed elsewhere": 2
+    },
+    "precision_fair": 0.785
+  },
+  {
+    "author_silence": 20,
+    "form": "bc-es-domestic-worker",
+    "boxes": 60,
+    "declared": 60,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 98,
+    "matched": 60,
+    "recall": 1.0,
+    "precision": 0.612,
+    "causes": {
+      "section heading band": 2,
+      "a row answered by ticking, not writing": 1,
+      "author's silence: a column boxed on another row": 20,
+      "prose or instruction block": 8,
+      "no author box within 30pt": 1,
+      "near boxes but not on their line": 5,
+      "text sits on it": 1
+    },
+    "precision_fair": 0.769
+  },
+  {
+    "author_silence": 2,
+    "form": "bc-es-due-diligence",
+    "boxes": 43,
+    "declared": 43,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 59,
+    "matched": 43,
+    "recall": 1.0,
+    "precision": 0.729,
+    "causes": {
+      "prose or instruction block": 8,
+      "author's silence: a column boxed on another row": 2,
+      "text sits on it": 4,
+      "near boxes but not on their line": 2
+    },
+    "precision_fair": 0.754
+  },
+  {
+    "author_silence": 17,
+    "form": "bc-es-employment-agency",
+    "boxes": 72,
+    "declared": 72,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 97,
+    "matched": 69,
+    "recall": 0.958,
+    "precision": 0.711,
+    "causes": {
+      "author's silence: a column boxed on another row": 17,
+      "section heading band": 1,
+      "prose or instruction block": 2,
+      "text sits on it": 4,
+      "row the author boxed elsewhere": 2,
+      "printed reference table": 1,
+      "a row answered by ticking, not writing": 1
+    },
+    "precision_fair": 0.863
+  },
+  {
+    "author_silence": 19,
+    "form": "bc-es-farm-labour",
+    "boxes": 82,
+    "declared": 82,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 119,
+    "matched": 80,
+    "recall": 0.976,
+    "precision": 0.672,
+    "causes": {
+      "author's silence: a column boxed on another row": 17,
+      "section heading band": 1,
+      "prose or instruction block": 3,
+      "a row answered by ticking, not writing": 3,
+      "row the author boxed elsewhere": 3,
+      "near boxes but not on their line": 1,
+      "a rule with nothing to caption it": 3,
+      "printed reference table": 2,
+      "text sits on it": 4,
+      "author's silence: signature block": 2
+    },
+    "precision_fair": 0.8
+  },
+  {
+    "author_silence": 3,
+    "form": "bc-es-parent-declaration",
+    "boxes": 27,
+    "declared": 27,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 32,
+    "matched": 26,
+    "recall": 0.963,
+    "precision": 0.812,
+    "causes": {
+      "prose or instruction block": 2,
+      "author's silence: a column boxed on another row": 3,
+      "text sits on it": 1
+    },
+    "precision_fair": 0.897
+  },
+  {
+    "author_silence": 8,
+    "form": "bc-es-talent-agency",
+    "boxes": 73,
+    "declared": 73,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 87,
+    "matched": 70,
+    "recall": 0.959,
+    "precision": 0.805,
+    "causes": {
+      "author's silence: a column boxed on another row": 8,
+      "section heading band": 1,
+      "near boxes but not on their line": 4,
+      "prose or instruction block": 2,
+      "no author box within 30pt": 2
+    },
+    "precision_fair": 0.886
+  },
+  {
+    "author_silence": 3,
+    "form": "bc-es-variance",
+    "boxes": 26,
+    "declared": 26,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 29,
+    "matched": 22,
+    "recall": 0.846,
+    "precision": 0.759,
+    "causes": {
+      "author's silence: a column boxed on another row": 3,
+      "near boxes but not on their line": 1,
+      "printed reference table": 2,
+      "a rule with nothing to caption it": 1
+    },
+    "precision_fair": 0.846
+  },
+  {
+    "author_silence": 4,
+    "form": "bc-name-request",
+    "boxes": 19,
+    "declared": 19,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 17,
+    "matched": 11,
+    "recall": 0.579,
+    "precision": 0.647,
+    "causes": {
+      "author's silence: a column boxed on another row": 4,
+      "prose or instruction block": 2
+    },
+    "precision_fair": 0.846
+  },
+  {
+    "author_silence": 1,
+    "form": "bc-soc-address-change",
+    "boxes": 21,
+    "declared": 21,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 27,
+    "matched": 21,
+    "recall": 1.0,
+    "precision": 0.778,
+    "causes": {
+      "author's silence: a column boxed on another row": 1,
+      "prose or instruction block": 1,
+      "near boxes but not on their line": 2,
+      "text sits on it": 1,
+      "a rule with nothing to caption it": 1
+    },
+    "precision_fair": 0.808
+  },
+  {
+    "author_silence": 4,
+    "form": "bc-soc-amalgamation",
+    "boxes": 99,
+    "declared": 99,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 108,
+    "matched": 92,
+    "recall": 0.929,
+    "precision": 0.852,
+    "causes": {
+      "row the author boxed elsewhere": 1,
+      "no author box within 30pt": 4,
+      "a rule with nothing to caption it": 1,
+      "near boxes but not on their line": 4,
+      "prose or instruction block": 2,
+      "author's silence: a column boxed on another row": 4
+    },
+    "precision_fair": 0.885
+  },
+  {
+    "author_silence": 2,
+    "form": "bc-soc-annual-report",
+    "boxes": 82,
+    "declared": 82,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 89,
+    "matched": 81,
+    "recall": 0.988,
+    "precision": 0.91,
+    "causes": {
+      "prose or instruction block": 1,
+      "near boxes but not on their line": 3,
+      "author's silence: a column boxed on another row": 2,
+      "a rule with nothing to caption it": 2
+    },
+    "precision_fair": 0.931
+  },
+  {
+    "author_silence": 2,
+    "form": "bc-soc-constitution-alteration",
+    "boxes": 18,
+    "declared": 18,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 27,
+    "matched": 18,
+    "recall": 1.0,
+    "precision": 0.667,
+    "causes": {
+      "prose or instruction block": 2,
+      "no author box within 30pt": 1,
+      "near boxes but not on their line": 2,
+      "author's silence: a column boxed on another row": 2,
+      "printed reference table": 1,
+      "a rule with nothing to caption it": 1
+    },
+    "precision_fair": 0.72
+  },
+  {
+    "author_silence": 2,
+    "form": "bc-soc-continuation",
+    "boxes": 75,
+    "declared": 75,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 85,
+    "matched": 73,
+    "recall": 0.973,
+    "precision": 0.859,
+    "causes": {
+      "row the author boxed elsewhere": 1,
+      "near boxes but not on their line": 4,
+      "prose or instruction block": 1,
+      "printed reference table": 1,
+      "no author box within 30pt": 2,
+      "author's silence: a column boxed on another row": 2,
+      "a rule with nothing to caption it": 1
+    },
+    "precision_fair": 0.88
+  },
+  {
+    "author_silence": 3,
+    "form": "bc-soc-director-change",
+    "boxes": 90,
+    "declared": 90,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 97,
+    "matched": 90,
+    "recall": 1.0,
+    "precision": 0.928,
+    "causes": {
+      "prose or instruction block": 1,
+      "author's silence: a column boxed on another row": 3,
+      "near boxes but not on their line": 1,
+      "a rule with nothing to caption it": 2
+    },
+    "precision_fair": 0.957
+  },
+  {
+    "author_silence": 7,
+    "form": "bc-soc-full-restoration",
+    "boxes": 29,
+    "declared": 29,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 41,
+    "matched": 27,
+    "recall": 0.931,
+    "precision": 0.659,
+    "causes": {
+      "author's silence: a column boxed on another row": 7,
+      "prose or instruction block": 4,
+      "near boxes but not on their line": 2,
+      "a rule with nothing to caption it": 1
+    },
+    "precision_fair": 0.794
+  },
+  {
+    "author_silence": 3,
+    "form": "bc-soc-incorp-form",
+    "boxes": 72,
+    "declared": 72,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 78,
+    "matched": 71,
+    "recall": 0.986,
+    "precision": 0.91,
+    "causes": {
+      "prose or instruction block": 2,
+      "author's silence: a column boxed on another row": 3,
+      "near boxes but not on their line": 1,
+      "no author box within 30pt": 1
+    },
+    "precision_fair": 0.947
+  },
+  {
+    "author_silence": 2,
+    "form": "bc-soc-limited-restoration",
+    "boxes": 30,
+    "declared": 30,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 35,
+    "matched": 27,
+    "recall": 0.9,
+    "precision": 0.771,
+    "causes": {
+      "prose or instruction block": 2,
+      "near boxes but not on their line": 2,
+      "a rule with nothing to caption it": 2,
+      "author's silence: a column boxed on another row": 2
+    },
+    "precision_fair": 0.818
+  },
+  {
+    "author_silence": 2,
+    "form": "bc-soc-record-keeper",
+    "boxes": 21,
+    "declared": 21,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 30,
+    "matched": 21,
+    "recall": 1.0,
+    "precision": 0.7,
+    "causes": {
+      "author's silence: a column boxed on another row": 2,
+      "a rule with nothing to caption it": 2,
+      "no author box within 30pt": 1,
+      "prose or instruction block": 3,
+      "near boxes but not on their line": 1
+    },
+    "precision_fair": 0.75
+  },
+  {
+    "author_silence": 3,
+    "form": "bc-soc-register-correction",
+    "boxes": 9,
+    "declared": 9,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 17,
+    "matched": 9,
+    "recall": 1.0,
+    "precision": 0.529,
+    "causes": {
+      "author's silence: a column boxed on another row": 3,
+      "no author box within 30pt": 1,
+      "prose or instruction block": 1,
+      "near boxes but not on their line": 2,
+      "text sits on it": 1
+    },
+    "precision_fair": 0.643
+  },
+  {
+    "author_silence": 1,
+    "form": "bc-soc-remove-director",
+    "boxes": 15,
+    "declared": 15,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 22,
+    "matched": 15,
+    "recall": 1.0,
+    "precision": 0.682,
+    "causes": {
+      "author's silence: signature block": 1,
+      "prose or instruction block": 3,
+      "a rule with nothing to caption it": 1,
+      "no author box within 30pt": 2
+    },
+    "precision_fair": 0.714
+  },
+  {
+    "author_silence": 7,
+    "form": "bc-society-incorporation",
+    "boxes": 74,
+    "declared": 74,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 82,
+    "matched": 73,
+    "recall": 0.986,
+    "precision": 0.89,
+    "causes": {
+      "author's silence: a column boxed on another row": 7,
+      "near boxes but not on their line": 1,
+      "a rule with nothing to caption it": 1
+    },
+    "precision_fair": 0.973
+  },
+  {
+    "author_silence": 0,
+    "form": "bc-xca-annual-report",
+    "boxes": 39,
+    "declared": 39,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 29,
+    "matched": 28,
+    "recall": 0.718,
+    "precision": 0.966,
+    "causes": {
+      "prose or instruction block": 1
+    },
+    "precision_fair": 0.966
+  },
+  {
+    "author_silence": 13,
+    "form": "bc-xca-registration",
+    "boxes": 85,
+    "declared": 85,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 90,
+    "matched": 73,
+    "recall": 0.859,
+    "precision": 0.811,
+    "causes": {
+      "printed reference table": 1,
+      "prose or instruction block": 1,
+      "near boxes but not on their line": 1,
+      "author's silence: a column boxed on another row": 13,
+      "a rule with nothing to caption it": 1
+    },
+    "precision_fair": 0.948
+  },
+  {
+    "author_silence": 8,
+    "form": "castlegar-grants-in-aid",
+    "boxes": 27,
+    "declared": 27,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 46,
+    "matched": 27,
+    "recall": 1.0,
+    "precision": 0.587,
+    "causes": {
+      "row the author boxed elsewhere": 2,
+      "section heading band": 1,
+      "author's silence: a column boxed on another row": 8,
+      "no author box within 30pt": 2,
+      "near boxes but not on their line": 5,
+      "printed reference table": 1
+    },
+    "precision_fair": 0.711
+  },
+  {
+    "author_silence": 0,
+    "form": "cvrd-sport-scholarship-2026",
+    "boxes": 26,
+    "declared": 26,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 26,
+    "matched": 26,
+    "recall": 1.0,
+    "precision": 1.0,
+    "causes": {},
+    "precision_fair": 1.0
+  },
+  {
+    "author_silence": 23,
+    "form": "gst44-fill",
+    "boxes": 26,
+    "declared": 26,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 52,
+    "matched": 24,
+    "recall": 0.923,
+    "precision": 0.462,
+    "causes": {
+      "author's silence: a column boxed on another row": 11,
+      "author's silence: signature block": 12,
+      "near boxes but not on their line": 3,
+      "prose or instruction block": 1,
+      "text sits on it": 1
+    },
+    "precision_fair": 0.828
+  },
+  {
+    "author_silence": 21,
+    "form": "gst66-fill",
+    "boxes": 45,
+    "declared": 45,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 74,
+    "matched": 29,
+    "recall": 0.644,
+    "precision": 0.392,
+    "causes": {
+      "author's silence: a column boxed on another row": 16,
+      "prose or instruction block": 5,
+      "no author box within 30pt": 1,
+      "text sits on it": 2,
+      "row the author boxed elsewhere": 13,
+      "author's silence: signature block": 5,
+      "near boxes but not on their line": 3
+    },
+    "precision_fair": 0.547
+  },
+  {
+    "author_silence": 2,
+    "form": "halifax-community-grants",
+    "boxes": 37,
+    "declared": 41,
+    "dupes": 0,
+    "lost": 4,
+    "blanks": 39,
+    "matched": 30,
+    "recall": 0.811,
+    "precision": 0.769,
+    "causes": {
+      "no author box within 30pt": 1,
+      "author's silence: a column boxed on another row": 2,
+      "row the author boxed elsewhere": 1,
+      "near boxes but not on their line": 4,
+      "a rule with nothing to caption it": 1
+    },
+    "precision_fair": 0.811
+  },
+  {
+    "author_silence": 4,
+    "form": "mackenzie-community-grants",
+    "boxes": 70,
+    "declared": 82,
+    "dupes": 0,
+    "lost": 12,
+    "blanks": 71,
+    "matched": 60,
+    "recall": 0.857,
+    "precision": 0.845,
+    "causes": {
+      "text sits on it": 5,
+      "no author box within 30pt": 2,
+      "author's silence: a column boxed on another row": 4
+    },
+    "precision_fair": 0.896
+  },
+  {
+    "author_silence": 2,
+    "form": "nanaimo-culture-project-grant",
+    "boxes": 80,
+    "declared": 82,
+    "dupes": 0,
+    "lost": 2,
+    "blanks": 81,
+    "matched": 74,
+    "recall": 0.925,
+    "precision": 0.914,
+    "causes": {
+      "near boxes but not on their line": 5,
+      "author's silence: a column boxed on another row": 2
+    },
+    "precision_fair": 0.937
+  },
+  {
+    "author_silence": 29,
+    "form": "nanaimo-event-revitalization",
+    "boxes": 79,
+    "declared": 81,
+    "dupes": 0,
+    "lost": 2,
+    "blanks": 90,
+    "matched": 59,
+    "recall": 0.747,
+    "precision": 0.656,
+    "causes": {
+      "prose or instruction block": 1,
+      "near boxes but not on their line": 1,
+      "author's silence: a column boxed on another row": 29
+    },
+    "precision_fair": 0.967
+  },
+  {
+    "author_silence": 29,
+    "form": "rc1-fill",
+    "boxes": 161,
+    "declared": 163,
+    "dupes": 0,
+    "lost": 2,
+    "blanks": 221,
+    "matched": 155,
+    "recall": 0.963,
+    "precision": 0.701,
+    "causes": {
+      "author's silence: a column boxed on another row": 29,
+      "section heading band": 7,
+      "prose or instruction block": 12,
+      "a rule with nothing to caption it": 1,
+      "near boxes but not on their line": 1,
+      "a row answered by ticking, not writing": 3,
+      "row the author boxed elsewhere": 3,
+      "printed reference table": 7,
+      "text sits on it": 3
+    },
+    "precision_fair": 0.807
+  },
+  {
+    "author_silence": 27,
+    "form": "rc4288-fill",
+    "boxes": 35,
+    "declared": 35,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 79,
+    "matched": 30,
+    "recall": 0.857,
+    "precision": 0.38,
+    "causes": {
+      "author's silence: a column boxed on another row": 27,
+      "prose or instruction block": 2,
+      "text sits on it": 2,
+      "no author box within 30pt": 1,
+      "a rule with nothing to caption it": 15,
+      "near boxes but not on their line": 2
+    },
+    "precision_fair": 0.577
+  },
+  {
+    "author_silence": 23,
+    "form": "rc66-fill",
+    "boxes": 40,
+    "declared": 40,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 69,
+    "matched": 40,
+    "recall": 1.0,
+    "precision": 0.58,
+    "causes": {
+      "author's silence: a column boxed on another row": 21,
+      "prose or instruction block": 4,
+      "near boxes but not on their line": 2,
+      "author's silence: signature block": 2
+    },
+    "precision_fair": 0.87
+  },
+  {
+    "author_silence": 12,
+    "form": "sshrc-institutional-grant",
+    "boxes": 164,
+    "declared": 164,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 199,
+    "matched": 162,
+    "recall": 0.988,
+    "precision": 0.814,
+    "causes": {
+      "prose or instruction block": 12,
+      "near boxes but not on their line": 9,
+      "text sits on it": 2,
+      "row the author boxed elsewhere": 1,
+      "no author box within 30pt": 1,
+      "author's silence: a column boxed on another row": 12
+    },
+    "precision_fair": 0.866
+  },
+  {
+    "author_silence": 4,
+    "form": "t1044-fill",
+    "boxes": 56,
+    "declared": 56,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 65,
+    "matched": 55,
+    "recall": 0.982,
+    "precision": 0.846,
+    "causes": {
+      "prose or instruction block": 1,
+      "author's silence: a column boxed on another row": 4,
+      "near boxes but not on their line": 1,
+      "a rule with nothing to caption it": 2,
+      "a row answered by ticking, not writing": 1,
+      "section heading band": 1
+    },
+    "precision_fair": 0.902
+  },
+  {
+    "author_silence": 6,
+    "form": "t1261-fill",
+    "boxes": 20,
+    "declared": 20,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 28,
+    "matched": 20,
+    "recall": 1.0,
+    "precision": 0.714,
+    "causes": {
+      "author's silence: a column boxed on another row": 6,
+      "no author box within 30pt": 1,
+      "text sits on it": 1
+    },
+    "precision_fair": 0.909
+  },
+  {
+    "author_silence": 5,
+    "form": "t2-fill",
+    "boxes": 231,
+    "declared": 231,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 256,
+    "matched": 228,
+    "recall": 0.987,
+    "precision": 0.891,
+    "causes": {
+      "near boxes but not on their line": 14,
+      "section heading band": 4,
+      "author's silence: a column boxed on another row": 5,
+      "prose or instruction block": 5
+    },
+    "precision_fair": 0.908
+  },
+  {
+    "author_silence": 6,
+    "form": "t2200-fill",
+    "boxes": 46,
+    "declared": 46,
+    "dupes": 0,
+    "lost": 0,
+    "blanks": 62,
+    "matched": 42,
+    "recall": 0.913,
+    "precision": 0.677,
+    "causes": {
+      "author's silence: a column boxed on another row": 4,
+      "near boxes but not on their line": 3,
+      "prose or instruction block": 11,
+      "author's silence: signature block": 2
+    },
+    "precision_fair": 0.75
+  }
+]

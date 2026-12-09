@@ -1,0 +1,16 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Form whose validator falls over</title>
+<label for="name">Organisation</label><input id="name" name="name">
+<button type="button" class="next">Next</button>
+<div id="step2" style="display:none">
+  <label for="budget">Budget</label><input id="budget" name="budget">
+</div>
+<script>
+  // The shape of a real stall: the page's own Next handler throws before it
+  // can validate or advance, so the button neither moves nor complains.
+  document.querySelector('.next').addEventListener('click', () => {
+    document.getElementById('name').validateNumberInputs();   // not a function
+    document.getElementById('step2').style.display = 'block';
+  });
+</script>

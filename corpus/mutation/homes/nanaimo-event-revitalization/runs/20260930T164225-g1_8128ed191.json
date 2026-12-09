@@ -1,0 +1,39 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_8128ed1914a213abee3746f8",
+  "source": "corpus/mutation/nanaimo-event-revitalization-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/nanaimo-event-revitalization-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/nanaimo-event-revitalization-scan-150.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "19_2021",
+        "read_back": false,
+        "value": false
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 1,
+      "fingerprint": "g1_8128ed1914a213abee3746f8",
+      "source": "corpus/mutation/nanaimo-event-revitalization-scan-150.pdf",
+      "title": "nanaimo-event-revitalization-scan-150"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "19_2021": "interview"
+    },
+    "submitted": true,
+    "warnings": []
+  }
+}

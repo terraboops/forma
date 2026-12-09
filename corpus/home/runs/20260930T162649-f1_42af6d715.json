@@ -1,0 +1,107 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_42af6d7151259918c46e0007",
+  "source": "https://www.vancouverfoundation.ca/grant-seekers/",
+  "summary": {
+    "commit": {
+      "captcha": "reCAPTCHA",
+      "submitted": false,
+      "url": "https://www.vancouverfoundation.ca/grant-seekers/"
+    },
+    "failed": [
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q#1"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q#2"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q#3"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "g-recaptcha-response"
+      }
+    ],
+    "filled": [
+      {
+        "key": "q",
+        "read_back": "https://kootenayriversidearts.ca",
+        "value": "https://kootenayriversidearts.ca"
+      },
+      {
+        "key": "input_8",
+        "read_back": "https://kootenayriversidearts.ca",
+        "value": "https://kootenayriversidearts.ca"
+      },
+      {
+        "key": "input_1.1",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "input_1.2",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "input_1.3",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "input_1.4",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "input_4",
+        "read_back": "Avery",
+        "value": "Avery"
+      },
+      {
+        "key": "input_3",
+        "read_back": "Lindqvist",
+        "value": "Lindqvist"
+      },
+      {
+        "key": "input_5",
+        "read_back": "avery@kootenayriversidearts.ca",
+        "value": "avery@kootenayriversidearts.ca"
+      }
+    ],
+    "form": {
+      "channel": "web",
+      "fields": 13,
+      "fingerprint": "f1_42af6d7151259918c46e0007",
+      "source": "https://www.vancouverfoundation.ca/grant-seekers/",
+      "title": "Grant Seekers | Vancouver Foundation"
+    },
+    "needs_signature": [],
+    "ok": false,
+    "recognition_score": 0.2,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "g-recaptcha-response": "interview",
+      "input_1.1": "interview",
+      "input_1.2": "interview",
+      "input_1.3": "interview",
+      "input_1.4": "interview",
+      "input_3": "interview",
+      "input_4": "interview",
+      "input_5": "interview",
+      "input_8": "interview",
+      "q": "interview",
+      "q#1": "interview",
+      "q#2": "interview",
+      "q#3": "interview"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "form": "bc-coop-annual-report",
+    "vector": 18,
+    "scan": 8,
+    "matched": 3,
+    "missed": 15,
+    "phantom": 5,
+    "boxes_vector": 7,
+    "boxes_scan": 0,
+    "recall": 0.167,
+    "precision": 0.375,
+    "seconds": 1.5
+  },
+  {
+    "form": "t1235-e",
+    "vector": 45,
+    "scan": 19,
+    "matched": 19,
+    "missed": 26,
+    "phantom": 0,
+    "boxes_vector": 18,
+    "boxes_scan": 18,
+    "recall": 0.422,
+    "precision": 1.0,
+    "seconds": 3.9
+  },
+  {
+    "form": "t1236-e",
+    "vector": 81,
+    "scan": 39,
+    "matched": 32,
+    "missed": 49,
+    "phantom": 7,
+    "boxes_vector": 12,
+    "boxes_scan": 12,
+    "recall": 0.395,
+    "precision": 0.821,
+    "seconds": 2.6
+  }
+]

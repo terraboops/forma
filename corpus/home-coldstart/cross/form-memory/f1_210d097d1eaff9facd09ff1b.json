@@ -1,0 +1,181 @@
+{
+  "channel": "pdf",
+  "created": 1790573940.962231,
+  "field_keys": [
+    "form1[0].#pageSet[0].Page1[0].ClearData_EN[0]",
+    "form1[0].Page1[0].sfReason[0].chk11[0]",
+    "form1[0].Page1[0].sfReason[0].chk11[1]",
+    "form1[0].Page1[0].sfReason[0].chk11[2]",
+    "form1[0].Page1[0].sfReason[0].chk11[3]",
+    "form1[0].Page1[0].sfReason[0].chk11[4]",
+    "form1[0].Page1[0].sfReason[0].chk11[5]",
+    "form1[0].Page1[0].sfReason[0].chk11[6]",
+    "form1[0].Page1[0].sfDocuments[0].chk1[0]",
+    "form1[0].Page1[0].sfDocuments[0].chk2[0]",
+    "form1[0].Page1[0].sfDocuments[0].chk3[0]",
+    "form1[0].Page1[0].sfDocuments[0].Other[0]",
+    "form1[0].Page1[0].sfBlock1[0].LastName[0]",
+    "form1[0].Page1[0].sfBlock1[0].FirstName[0]",
+    "form1[0].Page1[0].sfBlock1[0].MName[0]",
+    "form1[0].Page1[0].sfBlock2[0].Address[0]",
+    "form1[0].Page1[0].sfBlock2[0].City[0]",
+    "form1[0].Page1[0].sfBlock2[0].Province[0]",
+    "form1[0].Page1[0].sfBlock2[0].Country[0]",
+    "form1[0].Page1[0].sfBlock2[0].PostalCode_ZIP[0]",
+    "form1[0].Page1[0].sfBlock3[0].Care_of_co[0]",
+    "form1[0].Page1[0].sfBlock3[0].Address[0]",
+    "form1[0].Page1[0].sfBlock3[0].City[0]",
+    "form1[0].Page1[0].sfBlock3[0].Province[0]",
+    "form1[0].Page1[0].sfBlock3[0].Country[0]",
+    "form1[0].Page1[0].sfBlock3[0].PostalCode_ZIP[0]",
+    "form1[0].Page1[0].sfBlock4[0].Birthday[0]",
+    "form1[0].Page1[0].sfBlock4[0].PhoneNumber_Underlined[0]",
+    "form1[0].Page1[0].sfBlock4[0].Country[0]",
+    "form1[0].Page1[0].Certificationofapplicant[0].PrintName[0]",
+    "form1[0].Page1[0].Certificationofapplicant[0].Date[0]",
+    "form1[0].#pageSet[0].Page1[1].ClearData_EN[0]"
+  ],
+  "fills": 0,
+  "fingerprint": "f1_210d097d1eaff9facd09ff1b",
+  "geometry": [],
+  "mappings": {
+    "form1[0].#pageSet[0].Page1[0].ClearData_EN[0]": {
+      "fact_key": "form.clear_data",
+      "hits": 1,
+      "label": "Clear Data",
+      "updated": 1790573940.962232
+    },
+    "form1[0].#pageSet[0].Page1[1].ClearData_EN[0]": {
+      "fact_key": "form.clear_data",
+      "hits": 1,
+      "label": "Clear Data",
+      "updated": 1790573941.039892
+    },
+    "form1[0].Page1[0].Certificationofapplicant[0].Date[0]": {
+      "fact_key": "form.certification_of_applicant._date._year_4_digits._month_2_digits._day_2_digits",
+      "hits": 1,
+      "label": "Certification of applicant. Date. Year 4 digits. Month 2 digits. Day 2 digits.",
+      "updated": 1790573941.03618
+    },
+    "form1[0].Page1[0].Certificationofapplicant[0].PrintName[0]": {
+      "fact_key": "form.certification_of_applicant._applicant_name",
+      "hits": 1,
+      "label": "Certification of applicant. Applicant name.",
+      "updated": 1790573941.031895
+    },
+    "form1[0].Page1[0].sfBlock1[0].FirstName[0]": {
+      "fact_key": "form.1._name._first_name",
+      "hits": 1,
+      "label": "1. Name. First name.",
+      "updated": 1790573940.972306
+    },
+    "form1[0].Page1[0].sfBlock1[0].LastName[0]": {
+      "fact_key": "form.1._name._last_name",
+      "hits": 1,
+      "label": "1. Name. Last name.",
+      "updated": 1790573940.969077
+    },
+    "form1[0].Page1[0].sfBlock1[0].MName[0]": {
+      "fact_key": "form.1._name._middle_name_s",
+      "hits": 1,
+      "label": "1. Name. Middle name(s).",
+      "updated": 1790573940.975869
+    },
+    "form1[0].Page1[0].sfBlock2[0].Address[0]": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "2. Foreign address. Apartment number, street address, street name",
+      "updated": 1790573940.97934
+    },
+    "form1[0].Page1[0].sfBlock2[0].City[0]": {
+      "fact_key": "form.2._foreign_address._city",
+      "hits": 1,
+      "label": "2. Foreign address. City.",
+      "updated": 1790573940.98281
+    },
+    "form1[0].Page1[0].sfBlock2[0].Country[0]": {
+      "fact_key": "form.2._foreign_address._country",
+      "hits": 1,
+      "label": "2. Foreign address. Country.",
+      "updated": 1790573940.990464
+    },
+    "form1[0].Page1[0].sfBlock2[0].PostalCode_ZIP[0]": {
+      "fact_key": "form.2._foreign_address._postal_code_6_characters_or_zip_code_5_digits",
+      "hits": 1,
+      "label": "2. Foreign address. Postal code, 6 characters or ZIP code, 5 digits.",
+      "updated": 1790573940.9944608
+    },
+    "form1[0].Page1[0].sfBlock2[0].Province[0]": {
+      "fact_key": "form.2._foreign_address._province_or_state",
+      "hits": 1,
+      "label": "2. Foreign address. Province or State.",
+      "updated": 1790573940.9864929
+    },
+    "form1[0].Page1[0].sfBlock3[0].Address[0]": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "3. Mailing address. Apartment number, street address, street name.",
+      "updated": 1790573941.001608
+    },
+    "form1[0].Page1[0].sfBlock3[0].Care_of_co[0]": {
+      "fact_key": "form.3._mailing_address._care_of_c_o_enter_the_name_of_the_individual_representing_the_applicant_in_canada_if_any",
+      "hits": 1,
+      "label": "3. Mailing address. Care of (c/o) – Enter the name of the individual representing the applicant in Canada (if any).",
+      "updated": 1790573940.998005
+    },
+    "form1[0].Page1[0].sfBlock3[0].City[0]": {
+      "fact_key": "form.3._mailing_address._city",
+      "hits": 1,
+      "label": "3. Mailing address. City.",
+      "updated": 1790573941.005076
+    },
+    "form1[0].Page1[0].sfBlock3[0].Country[0]": {
+      "fact_key": "form.3._mailing_address._country",
+      "hits": 1,
+      "label": "3. Mailing address. Country.",
+      "updated": 1790573941.012641
+    },
+    "form1[0].Page1[0].sfBlock3[0].PostalCode_ZIP[0]": {
+      "fact_key": "form.2._mailing_address._postal_code_6_characters_or_zip_code_5_digits",
+      "hits": 1,
+      "label": "2. Mailing address. Postal code, 6 characters or ZIP code, 5 digits.",
+      "updated": 1790573941.016383
+    },
+    "form1[0].Page1[0].sfBlock3[0].Province[0]": {
+      "fact_key": "form.3._mailing_address._province_or_state",
+      "hits": 1,
+      "label": "3. Mailing address. Province or State.",
+      "updated": 1790573941.008797
+    },
+    "form1[0].Page1[0].sfBlock4[0].Birthday[0]": {
+      "fact_key": "form.4._other_information._date_of_birth._year_4_digits._month_2_digits._day_2_digits",
+      "hits": 1,
+      "label": "4. Other information. Date of birth. Year 4 digits. Month 2 digits. Day 2 digits.",
+      "updated": 1790573941.019941
+    },
+    "form1[0].Page1[0].sfBlock4[0].Country[0]": {
+      "fact_key": "form.4._other_information._country_of_birth",
+      "hits": 1,
+      "label": "4. Other information. Country of birth.",
+      "updated": 1790573941.027505
+    },
+    "form1[0].Page1[0].sfBlock4[0].PhoneNumber_Underlined[0]": {
+      "fact_key": "form.4._other_information._telephone_number._10_digits",
+      "hits": 1,
+      "label": "4. Other information. Telephone number. 10 digits.",
+      "updated": 1790573941.02353
+    },
+    "form1[0].Page1[0].sfDocuments[0].Other[0]": {
+      "fact_key": "form.supporting_documents._other._please_identify",
+      "hits": 1,
+      "label": "Supporting documents. Other. Please identify.",
+      "updated": 1790573940.9657311
+    }
+  },
+  "name": "Application for a Canada Revenue Agency Individual Tax Number (ITN) for Non-Residents",
+  "schema": 1,
+  "sources": [
+    "corpus/out/t1261-fill-filled.pdf"
+  ],
+  "updated": 1790573941.040589
+}

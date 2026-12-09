@@ -1,0 +1,1013 @@
+{
+  "channel": "web",
+  "created": 1790785523.245363,
+  "field_keys": [
+    "q29_organizationFull",
+    "q30_organizationCommon",
+    "q18_typeA",
+    "q23_input23[streetaddress-4]",
+    "q23_input23[addressline2-4]",
+    "q23_input23[city-4]",
+    "q23_input23[state-4]",
+    "q23_input23[zip-4]",
+    "q20_phoneNumber[full]",
+    "q21_email",
+    "q27_howDid",
+    "q31_isYour",
+    "q49_aglcalberta[0]",
+    "q49_aglcalberta[1]",
+    "q50_isYour50",
+    "q55_aWhat",
+    "q56_bPlease",
+    "q57_cWhat",
+    "q65_typeA65",
+    "q67_number",
+    "q69_ifUnited",
+    "q70_ifYes",
+    "q71_isThis",
+    "q72_hasThis",
+    "q73_anticipatedStart[month]",
+    "q73_anticipatedStart[day]",
+    "q73_anticipatedStart[year]",
+    "lite_mode_73",
+    "q75_1Our",
+    "file",
+    "q77_3How",
+    "q78_4How",
+    "file#32",
+    "q79_5How",
+    "q108_6How",
+    "q80_7What[0][0]",
+    "q80_7What[0][1]",
+    "q80_7What[0][2]",
+    "q80_7What[0][3]",
+    "q80_7What[1][0]",
+    "q80_7What[1][1]",
+    "q80_7What[1][2]",
+    "q80_7What[1][3]",
+    "q80_7What[2][0]",
+    "q80_7What[2][1]",
+    "q80_7What[2][2]",
+    "q80_7What[2][3]",
+    "q80_7What[3][0]",
+    "q80_7What[3][1]",
+    "q80_7What[3][2]",
+    "q80_7What[3][3]",
+    "q80_7What[4][0]",
+    "q80_7What[4][1]",
+    "q80_7What[4][2]",
+    "q80_7What[4][3]",
+    "q80_7What[5][0]",
+    "q80_7What[5][1]",
+    "q80_7What[5][2]",
+    "q80_7What[5][3]",
+    "q80_7What[6][0]",
+    "q80_7What[6][1]",
+    "q80_7What[6][2]",
+    "q80_7What[6][3]",
+    "q80_7What[7][0]",
+    "q80_7What[7][1]",
+    "q80_7What[7][2]",
+    "q80_7What[7][3]",
+    "q80_7What[8][0]",
+    "q80_7What[8][1]",
+    "q80_7What[8][2]",
+    "q80_7What[8][3]",
+    "q80_7What[9][0]",
+    "q80_7What[9][1]",
+    "q80_7What[9][2]",
+    "q80_7What[9][3]",
+    "q80_7What[10][0]",
+    "q80_7What[10][1]",
+    "q80_7What[10][2]",
+    "q80_7What[10][3]",
+    "q80_7What[11][0]",
+    "q80_7What[11][1]",
+    "q80_7What[11][2]",
+    "q80_7What[11][3]",
+    "q80_7What[12][0]",
+    "q80_7What[12][1]",
+    "q80_7What[12][2]",
+    "q80_7What[12][3]",
+    "q80_7What[13][0]",
+    "q80_7What[13][1]",
+    "q80_7What[13][2]",
+    "q80_7What[13][3]",
+    "q80_7What[14][0]",
+    "q80_7What[14][1]",
+    "q80_7What[14][2]",
+    "q80_7What[14][3]",
+    "q80_7What[15][0]",
+    "q80_7What[15][1]",
+    "q80_7What[15][2]",
+    "q80_7What[15][3]",
+    "q80_7What[16][0]",
+    "q80_7What[16][1]",
+    "q80_7What[16][2]",
+    "q80_7What[16][3]",
+    "q80_7What[17][0]",
+    "q80_7What[17][1]",
+    "q80_7What[17][2]",
+    "q80_7What[17][3]",
+    "q80_7What[18][0]",
+    "q80_7What[18][1]",
+    "q80_7What[18][2]",
+    "q80_7What[18][3]",
+    "q80_7What[19][0]",
+    "q80_7What[19][1]",
+    "q80_7What[19][2]",
+    "q80_7What[19][3]",
+    "q80_7What[20][0]",
+    "q80_7What[20][1]",
+    "q80_7What[20][2]",
+    "q80_7What[20][3]",
+    "q81_8Describe",
+    "q83_9Tell",
+    "q84_10How",
+    "q93_13Please",
+    "q94_14Are",
+    "q95_15What",
+    "q100_16Please",
+    "q107_totalIncome",
+    "file#127",
+    "file#128",
+    "website",
+    "frame1.input0",
+    "frame1.input1",
+    "frame1.input2",
+    "frame1.input3",
+    "frame1.input4",
+    "frame1.input5",
+    "frame2.input0",
+    "frame2.input1",
+    "frame2.input2",
+    "frame2.input3",
+    "frame3.input0",
+    "frame3.input1",
+    "frame3.input2",
+    "frame3.input3",
+    "frame4.input0",
+    "frame4.input1",
+    "frame4.input2",
+    "frame4.input3",
+    "frame5.input",
+    "frame5.input#149"
+  ],
+  "fills": 1,
+  "fingerprint": "f1_4d5e6c97145bf902392e5c95",
+  "geometry": [],
+  "mappings": {
+    "frame1.input0": {
+      "fact_key": "org.website",
+      "hits": 1,
+      "label": "Website",
+      "updated": 1790785524.031449
+    },
+    "frame1.input1": {
+      "fact_key": "form.facebook",
+      "hits": 1,
+      "label": "Facebook",
+      "updated": 1790785524.0391161
+    },
+    "frame1.input2": {
+      "fact_key": "form.instagram",
+      "hits": 1,
+      "label": "Instagram",
+      "updated": 1790785524.047022
+    },
+    "frame1.input3": {
+      "fact_key": "form.x_twitter",
+      "hits": 1,
+      "label": "X (twitter)",
+      "updated": 1790785524.055003
+    },
+    "frame1.input4": {
+      "fact_key": "form.linkedin",
+      "hits": 1,
+      "label": "LinkedIn",
+      "updated": 1790785524.0630898
+    },
+    "frame1.input5": {
+      "fact_key": "form.other",
+      "hits": 1,
+      "label": "other",
+      "updated": 1790785524.071083
+    },
+    "frame2.input0": {
+      "fact_key": "form.name",
+      "hits": 1,
+      "label": "Name",
+      "updated": 1790785524.0791838
+    },
+    "frame2.input1": {
+      "fact_key": "form.position_title",
+      "hits": 1,
+      "label": "Position/Title",
+      "updated": 1790785524.086771
+    },
+    "frame2.input2": {
+      "fact_key": "person.phone",
+      "hits": 1,
+      "label": "Phone",
+      "updated": 1790785524.094789
+    },
+    "frame2.input3": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "email",
+      "updated": 1790785524.1031291
+    },
+    "frame3.input0": {
+      "fact_key": "form.name",
+      "hits": 1,
+      "label": "Name",
+      "updated": 1790785524.111247
+    },
+    "frame3.input1": {
+      "fact_key": "form.position_title",
+      "hits": 1,
+      "label": "Position/Title",
+      "updated": 1790785524.119265
+    },
+    "frame3.input2": {
+      "fact_key": "person.phone",
+      "hits": 1,
+      "label": "Phone",
+      "updated": 1790785524.1273
+    },
+    "frame3.input3": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "email",
+      "updated": 1790785524.135629
+    },
+    "frame4.input0": {
+      "fact_key": "form.full_time_staff",
+      "hits": 1,
+      "label": "Full time staff",
+      "updated": 1790785524.144045
+    },
+    "frame4.input1": {
+      "fact_key": "form.part-time_staff",
+      "hits": 1,
+      "label": "part-time staff",
+      "updated": 1790785524.151894
+    },
+    "frame4.input2": {
+      "fact_key": "form.board_volunteers",
+      "hits": 1,
+      "label": "Board Volunteers",
+      "updated": 1790785524.1601331
+    },
+    "frame4.input3": {
+      "fact_key": "form.other_volunteers",
+      "hits": 1,
+      "label": "Other Volunteers",
+      "updated": 1790785524.1682591
+    },
+    "frame5.input": {
+      "fact_key": "form.name_of_the_community",
+      "hits": 1,
+      "label": "Name of the Community",
+      "updated": 1790785524.176107
+    },
+    "frame5.input#149": {
+      "fact_key": "form.number_of_clients_served",
+      "hits": 1,
+      "label": "Number of Clients Served",
+      "updated": 1790785524.184138
+    },
+    "lite_mode_73": {
+      "fact_key": "form.anticipated_start_date_for_this_program_project_date",
+      "hits": 1,
+      "label": "Anticipated start date for this program/project:* Date",
+      "updated": 1790785523.380397
+    },
+    "q100_16Please": {
+      "fact_key": "form.16._please_feel_free_to_include_any_other_information_we_should_take_into_account_when_reviewing_your_application_for_this_program_max._500_words",
+      "hits": 1,
+      "label": "16. Please feel free to include any other information we should take into account when reviewing your application for this program (max. 500 words).*",
+      "updated": 1790785524.023318
+    },
+    "q108_6How": {
+      "fact_key": "form.6._how_many_people_does_this_program_indirectly_affect_please_explain",
+      "hits": 1,
+      "label": "6. How many people does this program indirectly affect? Please explain.*",
+      "updated": 1790785523.408183
+    },
+    "q18_typeA": {
+      "fact_key": "form.registered_canadian_charity_number",
+      "hits": 1,
+      "label": "Registered Canadian Charity Number*",
+      "updated": 1790785523.26275
+    },
+    "q20_phoneNumber[full]": {
+      "fact_key": "person.phone",
+      "hits": 1,
+      "label": "Phone Number-office",
+      "updated": 1790785523.2953541
+    },
+    "q21_email": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "Email - Local Office* example@example.com",
+      "updated": 1790785523.301096
+    },
+    "q23_input23[addressline2-4]": {
+      "fact_key": "form.address_line_2",
+      "hits": 1,
+      "label": "Address Line 2",
+      "updated": 1790785523.272862
+    },
+    "q23_input23[city-4]": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "City",
+      "updated": 1790785523.2782788
+    },
+    "q23_input23[state-4]": {
+      "fact_key": "form.province",
+      "hits": 1,
+      "label": "Province",
+      "updated": 1790785523.284502
+    },
+    "q23_input23[streetaddress-4]": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "Please provide your local office address. If you’re a branch of a larger nonprofit (national&#x2F;provincial), include your local branch address, Street Address",
+      "updated": 1790785523.268011
+    },
+    "q23_input23[zip-4]": {
+      "fact_key": "address.postal_code",
+      "hits": 1,
+      "label": "Postal Code",
+      "updated": 1790785523.2899258
+    },
+    "q27_howDid": {
+      "fact_key": "form.how_did_you_hear_about_the_community_impact_fund_application",
+      "hits": 1,
+      "label": "How did you hear about the Community Impact Fund Application?",
+      "updated": 1790785523.306488
+    },
+    "q29_organizationFull": {
+      "fact_key": "form.organization_full_legal_name",
+      "hits": 1,
+      "label": "Organization Full Legal Name*",
+      "updated": 1790785523.251602
+    },
+    "q30_organizationCommon": {
+      "fact_key": "form.organization_common_name",
+      "hits": 1,
+      "label": "Organization Common Name*",
+      "updated": 1790785523.257348
+    },
+    "q31_isYour": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785523.311473
+    },
+    "q49_aglcalberta[0]": {
+      "fact_key": "form.is_your_organization_registered_with_aglc",
+      "hits": 1,
+      "label": "Is your organization registered with AGLC?",
+      "updated": 1790785523.316492
+    },
+    "q49_aglcalberta[1]": {
+      "fact_key": "form.if_your_organization_is_registered_with_aglc_areyou_willing_able_to_accept_gaming_funds_to_supportthe_program_s_described_in_this_application",
+      "hits": 1,
+      "label": "If your organization IS registered with AGLC, areyou willing/able to accept gaming funds to supportthe program(s) described in this application?",
+      "updated": 1790785523.3216739
+    },
+    "q50_isYour50": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785523.326793
+    },
+    "q55_aWhat": {
+      "fact_key": "form.a._what_is_your_organization_s_mission_statement",
+      "hits": 1,
+      "label": "A. What is your organization’s Mission Statement?*",
+      "updated": 1790785523.3319712
+    },
+    "q56_bPlease": {
+      "fact_key": "form.b._please_briefly_describe_how_the_funding_you_are_applying_for_would_help_you_accomplish_your_mission",
+      "hits": 1,
+      "label": "B. Please briefly describe how the funding you are applying for would help you accomplish your mission.*",
+      "updated": 1790785523.337097
+    },
+    "q57_cWhat": {
+      "fact_key": "form.c._what_steps_are_taken_to_ensure_your_board_of_directors_understands_the_needs_of_your_organization_s_users_clients",
+      "hits": 1,
+      "label": "C. What steps are taken to ensure your Board of Directors understands the needs of your organization’s users/clients?*",
+      "updated": 1790785523.34235
+    },
+    "q65_typeA65": {
+      "fact_key": "form.name_of_the_program",
+      "hits": 1,
+      "label": "Name of the Program*",
+      "updated": 1790785523.347497
+    },
+    "q67_number": {
+      "fact_key": "form.amount_of_funding_requested_up_to_15_000",
+      "hits": 1,
+      "label": "Amount of Funding Requested (Up to $15,000)*",
+      "updated": 1790785523.3526778
+    },
+    "q69_ifUnited": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785523.357884
+    },
+    "q70_ifYes": {
+      "fact_key": "form.if_yes_what_is_the_minimum_amount_of_funding_required",
+      "hits": 1,
+      "label": "If yes, what is the minimum amount of funding required?",
+      "updated": 1790785523.362925
+    },
+    "q71_isThis": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785523.3680909
+    },
+    "q72_hasThis": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785523.373373
+    },
+    "q75_1Our": {
+      "fact_key": "form.poverty_to_possibility_food_security_housing_stability_employment_financial_literacy_and_individual_support",
+      "hits": 1,
+      "label": "Poverty to Possibility (Food security, housing stability, employment, financial literacy and individual support)",
+      "updated": 1790785523.386705
+    },
+    "q77_3How": {
+      "fact_key": "form.3._how_does_your_program_align_with_the_one_key_area_you_selected_in_q1_what_social_issue_s_does_this_program_address_include_any_evidence_that_demonstrates_why_your_approach_is_effective_in_addr",
+      "hits": 1,
+      "label": "3. How does your program align with the one key area you selected (in Q1)? What social issue(s) does this program address? Include any evidence that demonstrates why your approach is effective in addr",
+      "updated": 1790785523.39211
+    },
+    "q78_4How": {
+      "fact_key": "form.4._how_did_you_identify_this_as_a_need_in_the_community_describe_any_relevant_research_that_has_been_done_and_include_statistics_or_findings_that_show_this_issue_is_important_locally._attach_a_separ",
+      "hits": 1,
+      "label": "4. How did you identify this as a need in the community? Describe any relevant research that has been done, and include statistics or findings that show this issue is important locally. Attach a separ",
+      "updated": 1790785523.397275
+    },
+    "q79_5How": {
+      "fact_key": "form.5._how_many_people_does_this_program_directly_affect_if_this_program_was_in_operation_last_year_please_use_historical_numbers._if_it_is_a_new_program_please_provide_an_intended_estimate_of_the_numbe",
+      "hits": 1,
+      "label": "5. How many people does this program directly affect? If this program was in operation last year, please use historical numbers. If it is a new program please provide an intended estimate of the numbe",
+      "updated": 1790785523.402719
+    },
+    "q80_7What[0][0]": {
+      "fact_key": "form.indigenous_people_primary_population",
+      "hits": 1,
+      "label": "Indigenous People Primary population",
+      "updated": 1790785523.413694
+    },
+    "q80_7What[0][1]": {
+      "fact_key": "form.indigenous_people_secondary_population",
+      "hits": 1,
+      "label": "Indigenous People Secondary population",
+      "updated": 1790785523.419551
+    },
+    "q80_7What[0][2]": {
+      "fact_key": "form.indigenous_people_other_populations",
+      "hits": 1,
+      "label": "Indigenous People Other populations",
+      "updated": 1790785523.42519
+    },
+    "q80_7What[0][3]": {
+      "fact_key": "form.indigenous_people_n_a",
+      "hits": 1,
+      "label": "Indigenous People N/A",
+      "updated": 1790785523.430849
+    },
+    "q80_7What[10][0]": {
+      "fact_key": "form.veterans_primary_population",
+      "hits": 1,
+      "label": "Veterans Primary population",
+      "updated": 1790785523.6577652
+    },
+    "q80_7What[10][1]": {
+      "fact_key": "form.veterans_secondary_population",
+      "hits": 1,
+      "label": "Veterans Secondary population",
+      "updated": 1790785523.6641212
+    },
+    "q80_7What[10][2]": {
+      "fact_key": "form.veterans_other_populations",
+      "hits": 1,
+      "label": "Veterans Other populations",
+      "updated": 1790785523.670797
+    },
+    "q80_7What[10][3]": {
+      "fact_key": "form.veterans_n_a",
+      "hits": 1,
+      "label": "Veterans N/A",
+      "updated": 1790785523.677175
+    },
+    "q80_7What[11][0]": {
+      "fact_key": "form.people_experiencing_homelessness_or_housing_insecurities_primary_population",
+      "hits": 1,
+      "label": "People Experiencing Homelessness or Housing Insecurities Primary population",
+      "updated": 1790785523.6839008
+    },
+    "q80_7What[11][1]": {
+      "fact_key": "form.people_experiencing_homelessness_or_housing_insecurities_secondary_population",
+      "hits": 1,
+      "label": "People Experiencing Homelessness or Housing Insecurities Secondary population",
+      "updated": 1790785523.690729
+    },
+    "q80_7What[11][2]": {
+      "fact_key": "form.people_experiencing_homelessness_or_housing_insecurities_other_populations",
+      "hits": 1,
+      "label": "People Experiencing Homelessness or Housing Insecurities Other populations",
+      "updated": 1790785523.697212
+    },
+    "q80_7What[11][3]": {
+      "fact_key": "form.people_experiencing_homelessness_or_housing_insecurities_n_a",
+      "hits": 1,
+      "label": "People Experiencing Homelessness or Housing Insecurities N/A",
+      "updated": 1790785523.703806
+    },
+    "q80_7What[12][0]": {
+      "fact_key": "form.people_living_with_physical_sensory_or_pain_related_disability_primary_population",
+      "hits": 1,
+      "label": "People Living With Physical, Sensory, or Pain Related Disability Primary population",
+      "updated": 1790785523.7104719
+    },
+    "q80_7What[12][1]": {
+      "fact_key": "form.people_living_with_physical_sensory_or_pain_related_disability_secondary_population",
+      "hits": 1,
+      "label": "People Living With Physical, Sensory, or Pain Related Disability Secondary population",
+      "updated": 1790785523.7175748
+    },
+    "q80_7What[12][2]": {
+      "fact_key": "form.people_living_with_physical_sensory_or_pain_related_disability_other_populations",
+      "hits": 1,
+      "label": "People Living With Physical, Sensory, or Pain Related Disability Other populations",
+      "updated": 1790785523.72409
+    },
+    "q80_7What[12][3]": {
+      "fact_key": "form.people_living_with_physical_sensory_or_pain_related_disability_n_a",
+      "hits": 1,
+      "label": "People Living With Physical, Sensory, or Pain Related Disability N/A",
+      "updated": 1790785523.730603
+    },
+    "q80_7What[13][0]": {
+      "fact_key": "form.people_living_on_low_income_primary_population",
+      "hits": 1,
+      "label": "People Living on Low Income Primary population",
+      "updated": 1790785523.737781
+    },
+    "q80_7What[13][1]": {
+      "fact_key": "form.people_living_on_low_income_secondary_population",
+      "hits": 1,
+      "label": "People Living on Low Income Secondary population",
+      "updated": 1790785523.745017
+    },
+    "q80_7What[13][2]": {
+      "fact_key": "form.people_living_on_low_income_other_populations",
+      "hits": 1,
+      "label": "People Living on Low Income Other populations",
+      "updated": 1790785523.752425
+    },
+    "q80_7What[13][3]": {
+      "fact_key": "form.people_living_on_low_income_n_a",
+      "hits": 1,
+      "label": "People Living on Low Income N/A",
+      "updated": 1790785523.75925
+    },
+    "q80_7What[14][0]": {
+      "fact_key": "form.people_living_with_cognitive_or_mental_health_related_issues_primary_population",
+      "hits": 1,
+      "label": "People Living with Cognitive or Mental Health Related Issues Primary population",
+      "updated": 1790785523.766142
+    },
+    "q80_7What[14][1]": {
+      "fact_key": "form.people_living_with_cognitive_or_mental_health_related_issues_secondary_population",
+      "hits": 1,
+      "label": "People Living with Cognitive or Mental Health Related Issues Secondary population",
+      "updated": 1790785523.773142
+    },
+    "q80_7What[14][2]": {
+      "fact_key": "form.people_living_with_cognitive_or_mental_health_related_issues_other_populations",
+      "hits": 1,
+      "label": "People Living with Cognitive or Mental Health Related Issues Other populations",
+      "updated": 1790785523.780311
+    },
+    "q80_7What[14][3]": {
+      "fact_key": "form.people_living_with_cognitive_or_mental_health_related_issues_n_a",
+      "hits": 1,
+      "label": "People Living with Cognitive or Mental Health Related Issues N/A",
+      "updated": 1790785523.787389
+    },
+    "q80_7What[15][0]": {
+      "fact_key": "form.people_of_advanced_age_65_primary_population",
+      "hits": 1,
+      "label": "People of Advanced Age 65 + Primary population",
+      "updated": 1790785523.794486
+    },
+    "q80_7What[15][1]": {
+      "fact_key": "form.people_of_advanced_age_65_secondary_population",
+      "hits": 1,
+      "label": "People of Advanced Age 65 + Secondary population",
+      "updated": 1790785523.801623
+    },
+    "q80_7What[15][2]": {
+      "fact_key": "form.people_of_advanced_age_65_other_populations",
+      "hits": 1,
+      "label": "People of Advanced Age 65 + Other populations",
+      "updated": 1790785523.808835
+    },
+    "q80_7What[15][3]": {
+      "fact_key": "form.people_of_advanced_age_65_n_a",
+      "hits": 1,
+      "label": "People of Advanced Age 65 + N/A",
+      "updated": 1790785523.815873
+    },
+    "q80_7What[16][0]": {
+      "fact_key": "form.people_suffering_from_terminal_or_chronic_illness_disease_primary_population",
+      "hits": 1,
+      "label": "People Suffering From Terminal or Chronic Illness/Disease Primary population",
+      "updated": 1790785523.823071
+    },
+    "q80_7What[16][1]": {
+      "fact_key": "form.people_suffering_from_terminal_or_chronic_illness_disease_secondary_population",
+      "hits": 1,
+      "label": "People Suffering From Terminal or Chronic Illness/Disease Secondary population",
+      "updated": 1790785523.829995
+    },
+    "q80_7What[16][2]": {
+      "fact_key": "form.people_suffering_from_terminal_or_chronic_illness_disease_other_populations",
+      "hits": 1,
+      "label": "People Suffering From Terminal or Chronic Illness/Disease Other populations",
+      "updated": 1790785523.8370612
+    },
+    "q80_7What[16][3]": {
+      "fact_key": "form.people_suffering_from_terminal_or_chronic_illness_disease_n_a",
+      "hits": 1,
+      "label": "People Suffering From Terminal or Chronic Illness/Disease N/A",
+      "updated": 1790785523.844257
+    },
+    "q80_7What[17][0]": {
+      "fact_key": "form.care_givers_persons_living_with_people_with_disabilities_primary_population",
+      "hits": 1,
+      "label": "Care Givers, Persons Living with People with Disabilities Primary population",
+      "updated": 1790785523.85132
+    },
+    "q80_7What[17][1]": {
+      "fact_key": "form.care_givers_persons_living_with_people_with_disabilities_secondary_population",
+      "hits": 1,
+      "label": "Care Givers, Persons Living with People with Disabilities Secondary population",
+      "updated": 1790785523.858623
+    },
+    "q80_7What[17][2]": {
+      "fact_key": "form.care_givers_persons_living_with_people_with_disabilities_other_populations",
+      "hits": 1,
+      "label": "Care Givers, Persons Living with People with Disabilities Other populations",
+      "updated": 1790785523.865847
+    },
+    "q80_7What[17][3]": {
+      "fact_key": "form.care_givers_persons_living_with_people_with_disabilities_n_a",
+      "hits": 1,
+      "label": "Care Givers, Persons Living with People with Disabilities N/A",
+      "updated": 1790785523.87287
+    },
+    "q80_7What[18][0]": {
+      "fact_key": "form.survivors_of_domestic_violence_sexual_abuse_stalking_primary_population",
+      "hits": 1,
+      "label": "Survivors of Domestic Violence, Sexual Abuse, Stalking Primary population",
+      "updated": 1790785523.880084
+    },
+    "q80_7What[18][1]": {
+      "fact_key": "form.survivors_of_domestic_violence_sexual_abuse_stalking_secondary_population",
+      "hits": 1,
+      "label": "Survivors of Domestic Violence, Sexual Abuse, Stalking Secondary population",
+      "updated": 1790785523.8873112
+    },
+    "q80_7What[18][2]": {
+      "fact_key": "form.survivors_of_domestic_violence_sexual_abuse_stalking_other_populations",
+      "hits": 1,
+      "label": "Survivors of Domestic Violence, Sexual Abuse, Stalking Other populations",
+      "updated": 1790785523.8948412
+    },
+    "q80_7What[18][3]": {
+      "fact_key": "form.survivors_of_domestic_violence_sexual_abuse_stalking_n_a",
+      "hits": 1,
+      "label": "Survivors of Domestic Violence, Sexual Abuse, Stalking N/A",
+      "updated": 1790785523.902092
+    },
+    "q80_7What[19][0]": {
+      "fact_key": "form.new_immigrants_refugees_primary_population",
+      "hits": 1,
+      "label": "New Immigrants/Refugees Primary population",
+      "updated": 1790785523.9095192
+    },
+    "q80_7What[19][1]": {
+      "fact_key": "form.new_immigrants_refugees_secondary_population",
+      "hits": 1,
+      "label": "New Immigrants/Refugees Secondary population",
+      "updated": 1790785523.91695
+    },
+    "q80_7What[19][2]": {
+      "fact_key": "form.new_immigrants_refugees_other_populations",
+      "hits": 1,
+      "label": "New Immigrants/Refugees Other populations",
+      "updated": 1790785523.925278
+    },
+    "q80_7What[19][3]": {
+      "fact_key": "form.new_immigrants_refugees_n_a",
+      "hits": 1,
+      "label": "New Immigrants/Refugees N/A",
+      "updated": 1790785523.9323368
+    },
+    "q80_7What[1][0]": {
+      "fact_key": "form.rural_albertans_primary_population",
+      "hits": 1,
+      "label": "Rural Albertans Primary population",
+      "updated": 1790785523.4364018
+    },
+    "q80_7What[1][1]": {
+      "fact_key": "form.rural_albertans_secondary_population",
+      "hits": 1,
+      "label": "Rural Albertans Secondary population",
+      "updated": 1790785523.44199
+    },
+    "q80_7What[1][2]": {
+      "fact_key": "form.rural_albertans_other_populations",
+      "hits": 1,
+      "label": "Rural Albertans Other populations",
+      "updated": 1790785523.447614
+    },
+    "q80_7What[1][3]": {
+      "fact_key": "form.rural_albertans_n_a",
+      "hits": 1,
+      "label": "Rural Albertans N/A",
+      "updated": 1790785523.453226
+    },
+    "q80_7What[20][0]": {
+      "fact_key": "form.other_primary_population",
+      "hits": 1,
+      "label": "Other Primary population",
+      "updated": 1790785523.939615
+    },
+    "q80_7What[20][1]": {
+      "fact_key": "form.other_secondary_population",
+      "hits": 1,
+      "label": "Other Secondary population",
+      "updated": 1790785523.947264
+    },
+    "q80_7What[20][2]": {
+      "fact_key": "form.other_other_populations",
+      "hits": 1,
+      "label": "Other Other populations",
+      "updated": 1790785523.954678
+    },
+    "q80_7What[20][3]": {
+      "fact_key": "form.other_n_a",
+      "hits": 1,
+      "label": "Other N/A",
+      "updated": 1790785523.962174
+    },
+    "q80_7What[2][0]": {
+      "fact_key": "form.women_girls_primary_population",
+      "hits": 1,
+      "label": "Women & Girls Primary population",
+      "updated": 1790785523.458913
+    },
+    "q80_7What[2][1]": {
+      "fact_key": "form.women_girls_secondary_population",
+      "hits": 1,
+      "label": "Women & Girls Secondary population",
+      "updated": 1790785523.46471
+    },
+    "q80_7What[2][2]": {
+      "fact_key": "form.women_girls_other_populations",
+      "hits": 1,
+      "label": "Women & Girls Other populations",
+      "updated": 1790785523.470649
+    },
+    "q80_7What[2][3]": {
+      "fact_key": "form.women_girls_n_a",
+      "hits": 1,
+      "label": "Women & Girls N/A",
+      "updated": 1790785523.476407
+    },
+    "q80_7What[3][0]": {
+      "fact_key": "form.2slgbtqia_primary_population",
+      "hits": 1,
+      "label": "2SLGBTQIA+ Primary population",
+      "updated": 1790785523.4821708
+    },
+    "q80_7What[3][1]": {
+      "fact_key": "form.2slgbtqia_secondary_population",
+      "hits": 1,
+      "label": "2SLGBTQIA+ Secondary population",
+      "updated": 1790785523.487914
+    },
+    "q80_7What[3][2]": {
+      "fact_key": "form.2slgbtqia_other_populations",
+      "hits": 1,
+      "label": "2SLGBTQIA+ Other populations",
+      "updated": 1790785523.494095
+    },
+    "q80_7What[3][3]": {
+      "fact_key": "form.2slgbtqia_n_a",
+      "hits": 1,
+      "label": "2SLGBTQIA+ N/A",
+      "updated": 1790785523.5005
+    },
+    "q80_7What[4][0]": {
+      "fact_key": "form.lone_parent_families_primary_population",
+      "hits": 1,
+      "label": "Lone Parent Families Primary population",
+      "updated": 1790785523.5065112
+    },
+    "q80_7What[4][1]": {
+      "fact_key": "form.lone_parent_families_secondary_population",
+      "hits": 1,
+      "label": "Lone Parent Families Secondary population",
+      "updated": 1790785523.512553
+    },
+    "q80_7What[4][2]": {
+      "fact_key": "form.lone_parent_families_other_populations",
+      "hits": 1,
+      "label": "Lone Parent Families Other populations",
+      "updated": 1790785523.518812
+    },
+    "q80_7What[4][3]": {
+      "fact_key": "form.lone_parent_families_n_a",
+      "hits": 1,
+      "label": "Lone Parent Families N/A",
+      "updated": 1790785523.524618
+    },
+    "q80_7What[5][0]": {
+      "fact_key": "form.people_with_disabilities_primary_population",
+      "hits": 1,
+      "label": "People With Disabilities Primary population",
+      "updated": 1790785523.530505
+    },
+    "q80_7What[5][1]": {
+      "fact_key": "form.people_with_disabilities_secondary_population",
+      "hits": 1,
+      "label": "People With Disabilities Secondary population",
+      "updated": 1790785523.536392
+    },
+    "q80_7What[5][2]": {
+      "fact_key": "form.people_with_disabilities_other_populations",
+      "hits": 1,
+      "label": "People With Disabilities Other populations",
+      "updated": 1790785523.542319
+    },
+    "q80_7What[5][3]": {
+      "fact_key": "form.people_with_disabilities_n_a",
+      "hits": 1,
+      "label": "People With Disabilities N/A",
+      "updated": 1790785523.5484018
+    },
+    "q80_7What[6][0]": {
+      "fact_key": "form.black_canadians_primary_population",
+      "hits": 1,
+      "label": "Black Canadians Primary population",
+      "updated": 1790785523.554744
+    },
+    "q80_7What[6][1]": {
+      "fact_key": "form.black_canadians_secondary_population",
+      "hits": 1,
+      "label": "Black Canadians Secondary population",
+      "updated": 1790785523.560808
+    },
+    "q80_7What[6][2]": {
+      "fact_key": "form.black_canadians_other_populations",
+      "hits": 1,
+      "label": "Black Canadians Other populations",
+      "updated": 1790785523.5669088
+    },
+    "q80_7What[6][3]": {
+      "fact_key": "form.black_canadians_n_a",
+      "hits": 1,
+      "label": "Black Canadians N/A",
+      "updated": 1790785523.572934
+    },
+    "q80_7What[7][0]": {
+      "fact_key": "form.other_racialized_communities_primary_population",
+      "hits": 1,
+      "label": "Other Racialized Communities Primary population",
+      "updated": 1790785523.5792909
+    },
+    "q80_7What[7][1]": {
+      "fact_key": "form.other_racialized_communities_secondary_population",
+      "hits": 1,
+      "label": "Other Racialized Communities Secondary population",
+      "updated": 1790785523.58594
+    },
+    "q80_7What[7][2]": {
+      "fact_key": "form.other_racialized_communities_other_populations",
+      "hits": 1,
+      "label": "Other Racialized Communities Other populations",
+      "updated": 1790785523.592992
+    },
+    "q80_7What[7][3]": {
+      "fact_key": "form.other_racialized_communities_n_a",
+      "hits": 1,
+      "label": "Other Racialized Communities N/A",
+      "updated": 1790785523.5992372
+    },
+    "q80_7What[8][0]": {
+      "fact_key": "form.children_0-15_primary_population",
+      "hits": 1,
+      "label": "Children (0-15) Primary population",
+      "updated": 1790785523.605473
+    },
+    "q80_7What[8][1]": {
+      "fact_key": "form.children_0-15_secondary_population",
+      "hits": 1,
+      "label": "Children (0-15) Secondary population",
+      "updated": 1790785523.612181
+    },
+    "q80_7What[8][2]": {
+      "fact_key": "form.children_0-15_other_populations",
+      "hits": 1,
+      "label": "Children (0-15) Other populations",
+      "updated": 1790785523.6184971
+    },
+    "q80_7What[8][3]": {
+      "fact_key": "form.children_0-15_n_a",
+      "hits": 1,
+      "label": "Children (0-15) N/A",
+      "updated": 1790785523.625083
+    },
+    "q80_7What[9][0]": {
+      "fact_key": "form.youth_15-24_primary_population",
+      "hits": 1,
+      "label": "Youth (15-24) Primary population",
+      "updated": 1790785523.631547
+    },
+    "q80_7What[9][1]": {
+      "fact_key": "form.youth_15-24_secondary_population",
+      "hits": 1,
+      "label": "Youth (15-24) Secondary population",
+      "updated": 1790785523.6378748
+    },
+    "q80_7What[9][2]": {
+      "fact_key": "form.youth_15-24_other_populations",
+      "hits": 1,
+      "label": "Youth (15-24) Other populations",
+      "updated": 1790785523.644118
+    },
+    "q80_7What[9][3]": {
+      "fact_key": "form.youth_15-24_n_a",
+      "hits": 1,
+      "label": "Youth (15-24) N/A",
+      "updated": 1790785523.650868
+    },
+    "q81_8Describe": {
+      "fact_key": "form.8._describe_the_ideal_duration_a_user_will_remain_involved_with_your_program._describe_the_process_and_how_this_program_supports_outcomes_for_the_individual_user_addressing_your_identified_social_iss",
+      "hits": 1,
+      "label": "8. Describe the ideal duration a user will remain involved with your program. Describe the process and how this program supports outcomes for the individual user, addressing your identified social iss",
+      "updated": 1790785523.9695601
+    },
+    "q83_9Tell": {
+      "fact_key": "form.9._tell_us_about_the_skills_and_qualifications_of_the_team_that_will_oversee_and_operate_this_program",
+      "hits": 1,
+      "label": "9. Tell us about the skills and qualifications of the team that will oversee and operate this program.*",
+      "updated": 1790785523.97764
+    },
+    "q84_10How": {
+      "fact_key": "form.10._how_many_volunteers_are_directly_involved_in_assisting_you_with_the_program_how_many_volunteer_hours_are_expected_to_assist_with_the_delivery_of_this_program",
+      "hits": 1,
+      "label": "10. How many volunteers are directly involved in assisting you with the program? How many volunteer hours are expected to assist with the delivery of this program?*",
+      "updated": 1790785523.985367
+    },
+    "q93_13Please": {
+      "fact_key": "form.13._please_describe_any_fund_development_initiatives_you_have_taken_or_are_planning_to_implement_to_further_support_the_specific_program_included_in_this_grant_request_ex_sponsorships_partnerships",
+      "hits": 1,
+      "label": "13. Please describe any fund development initiatives you have taken or are planning to implement to further support the specific program included in this grant request (ex: sponsorships, partnerships,",
+      "updated": 1790785523.9932768
+    },
+    "q94_14Are": {
+      "fact_key": "form.14._are_you_aware_of_other_programs_or_services_in_the_community_that_aim_to_meet_the_same_or_a_similar_need_your_program_addresses_if_so_please_identify_these_programs_and_give_a_brief_description",
+      "hits": 1,
+      "label": "14. Are you aware of other programs or services in the community that aim to meet the same, or a similar need your program addresses? If so, please identify these programs and give a brief description",
+      "updated": 1790785524.007842
+    },
+    "q95_15What": {
+      "fact_key": "form.15._what_impact_would_reduced_or_partial_funding_from_united_way_have_on_the_delivery_of_this_program",
+      "hits": 1,
+      "label": "15. What impact would reduced, or partial funding, from United Way have on the delivery of this program?*",
+      "updated": 1790785524.015703
+    }
+  },
+  "name": "United Way Community Fund Application Form",
+  "schema": 1,
+  "sources": [
+    "https://form.jotform.com/243160696485061"
+  ],
+  "updated": 1790785524.184138
+}

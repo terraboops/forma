@@ -1,0 +1,761 @@
+{
+  "channel": "pdf",
+  "fingerprint": "f1_0322eaec1e3302e97190cff0",
+  "harvest": {
+    "counts": {
+      "conflict": 0,
+      "new": 82,
+      "same": 0
+    },
+    "empty_fields": 14,
+    "form": {
+      "channel": "pdf",
+      "fingerprint": "f1_0322eaec1e3302e97190cff0",
+      "source": "corpus/out/mackenzie-community-grants-filled.pdf",
+      "title": "mackenzie-community-grants-filled"
+    },
+    "learned": [
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.contact_information_1",
+        "field_key": "CONTACT INFORMATION 1",
+        "label": "CONTACT INFORMATION [1]",
+        "status": "new",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.contact_information_2",
+        "field_key": "CONTACT INFORMATION 2",
+        "label": "CONTACT INFORMATION [2]",
+        "status": "new",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.1",
+        "field_key": "1",
+        "label": "[1]",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.2",
+        "field_key": "2",
+        "label": "[2]",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.3",
+        "field_key": "3",
+        "label": "[3]",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.1",
+        "field_key": "1_2",
+        "label": "[1]",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.2",
+        "field_key": "2_2",
+        "label": "[2]",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text1",
+        "field_key": "Text1",
+        "label": "Text1",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.how_long_has_the_organization_operated_in_the_community",
+        "field_key": "How long has the organization operated in the community",
+        "label": "How long has the organization operated in the community",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.pres",
+        "field_key": "Pres",
+        "label": "Pres",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.vice_pres",
+        "field_key": "Vice Pres",
+        "label": "Vice Pres",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.secretary",
+        "field_key": "Secretary",
+        "label": "Secretary",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.treasurer",
+        "field_key": "Treasurer",
+        "label": "Treasurer",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.undefined",
+        "field_key": "undefined",
+        "label": "undefined",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text8.0",
+        "field_key": "Text8.0",
+        "label": "Text8.0",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text8.1",
+        "field_key": "Text8.1",
+        "label": "Text8.1",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text8.2",
+        "field_key": "Text8.2",
+        "label": "Text8.2",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text8.3",
+        "field_key": "Text8.3",
+        "label": "Text8.3",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text8.4.0",
+        "field_key": "Text8.4.0",
+        "label": "Text8.4.0",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text9.0",
+        "field_key": "Text9.0",
+        "label": "Text9.0",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text9.1",
+        "field_key": "Text9.1",
+        "label": "Text9.1",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text9.2.0",
+        "field_key": "Text9.2.0",
+        "label": "Text9.2.0",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text9.2.1",
+        "field_key": "Text9.2.1",
+        "label": "Text9.2.1",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text9.2.2",
+        "field_key": "Text9.2.2",
+        "label": "Text9.2.2",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text10.0",
+        "field_key": "Text10.0",
+        "label": "Text10.0",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text10.1",
+        "field_key": "Text10.1",
+        "label": "Text10.1",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.undefined",
+        "field_key": "undefined_2",
+        "label": "undefined",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.undefined",
+        "field_key": "undefined_3",
+        "label": "undefined",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.text13",
+        "field_key": "Text13",
+        "label": "Text13",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.description_row_1",
+        "field_key": "DescriptionRow1",
+        "label": "Description_Row_1",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1.0",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.secured_funds_row_1",
+        "field_key": "SECURED FUNDSRow1",
+        "label": "SECURED FUNDS_Row_1",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_2",
+        "field_key": "Secured Amount 1",
+        "label": "Amount ($)_Row_2",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.description_row_2",
+        "field_key": "DescriptionRow2",
+        "label": "Description_Row_2",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1.1",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.secured_funds_row_2",
+        "field_key": "SECURED FUNDSRow2",
+        "label": "SECURED FUNDS_Row_2",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_3",
+        "field_key": "Secured Amount 2",
+        "label": "Amount ($)_Row_3",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.description_row_3",
+        "field_key": "DescriptionRow3",
+        "label": "Description_Row_3",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1.2",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.secured_funds_row_3",
+        "field_key": "SECURED FUNDSRow3",
+        "label": "SECURED FUNDS_Row_3",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_4",
+        "field_key": "Secured Amount 3",
+        "label": "Amount ($)_Row_4",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.description_row_4",
+        "field_key": "DescriptionRow4",
+        "label": "Description_Row_4",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1.3",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.secured_funds_row_4",
+        "field_key": "SECURED FUNDSRow4",
+        "label": "SECURED FUNDS_Row_4",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_5",
+        "field_key": "Secured Amount 4",
+        "label": "Amount ($)_Row_5",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.description_row_5",
+        "field_key": "DescriptionRow5",
+        "label": "Description_Row_5",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1.4",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.secured_funds_row_5",
+        "field_key": "SECURED FUNDSRow5",
+        "label": "SECURED FUNDS_Row_5",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_6",
+        "field_key": "Secured Amount 5",
+        "label": "Amount ($)_Row_6",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.description_row_6",
+        "field_key": "DescriptionRow6",
+        "label": "Description_Row_6",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1.5",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__secured_funds_subtotal",
+        "field_key": "Secured TOTAL",
+        "label": "Amount ($)_SECURED FUNDS SUBTOTAL",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.description_row_7",
+        "field_key": "DescriptionRow7",
+        "label": "Description_Row_7",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1.6",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.description_row_8",
+        "field_key": "DescriptionRow8",
+        "label": "Description_Row_8",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1.7",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.anticipated_funds_row_1",
+        "field_key": "ANTICIPATED FUNDSRow1",
+        "label": "ANTICIPATED FUNDS_Row_1",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_9",
+        "field_key": "Amount Row9",
+        "label": "Amount ($)_Row_9",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.description_row_9",
+        "field_key": "DescriptionRow9",
+        "label": "Description_Row_9",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1.8",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.anticipated_funds_row_2",
+        "field_key": "ANTICIPATED FUNDSRow2",
+        "label": "ANTICIPATED FUNDS_Row_2",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_10",
+        "field_key": "Amount Row10",
+        "label": "Amount ($)_Row_10",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.description_row_10",
+        "field_key": "DescriptionRow10",
+        "label": "Description_Row_10",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1.9",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.anticipated_funds_row_3",
+        "field_key": "ANTICIPATED FUNDSRow3",
+        "label": "ANTICIPATED FUNDS_Row_3",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_11",
+        "field_key": "Amount Row11",
+        "label": "Amount ($)_Row_11",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.description_row_11",
+        "field_key": "DescriptionRow11",
+        "label": "Description_Row_11",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1.10",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.anticipated_funds_row_4",
+        "field_key": "ANTICIPATED FUNDSRow4",
+        "label": "ANTICIPATED FUNDS_Row_4",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_12",
+        "field_key": "Amount Row12",
+        "label": "Amount ($)_Row_12",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.description_row_12",
+        "field_key": "DescriptionRow12",
+        "label": "Description_Row_12",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1.11",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.anticipated_funds_row_5",
+        "field_key": "ANTICIPATED FUNDSRow5",
+        "label": "ANTICIPATED FUNDS_Row_5",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_13",
+        "field_key": "Amount Row13",
+        "label": "Amount ($)_Row_13",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.description_row_13",
+        "field_key": "DescriptionRow13",
+        "label": "Description_Row_13",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1.12",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__anticipated_funds_subtotal",
+        "field_key": "Anticipated TOTAL",
+        "label": "Amount ($)_ANTICIPATED FUNDS SUBTOTAL",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.description_row_14",
+        "field_key": "DescriptionRow14",
+        "label": "Description_Row_14",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1.13",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__total_funding",
+        "field_key": "Amount TOTAL FUNDING",
+        "label": "Amount ($)_TOTAL FUNDING",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__total_expenditures",
+        "field_key": "Amount TOTAL EXPENDITURES",
+        "label": "Amount ($)_TOTAL EXPENDITURES",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.date",
+        "field_key": "Date",
+        "label": "Date",
+        "status": "new",
+        "value": "2026-09-26"
+      }
+    ],
+    "rejected": [],
+    "reviewed": true
+  },
+  "source": "corpus/out/mackenzie-community-grants-filled.pdf"
+}

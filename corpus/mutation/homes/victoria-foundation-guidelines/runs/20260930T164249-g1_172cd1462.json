@@ -1,0 +1,196 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_172cd146289c6a54ed7732a6",
+  "source": "corpus/mutation/victoria-foundation-guidelines-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/victoria-foundation-guidelines-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/victoria-foundation-guidelines-scan-150.pdf",
+      "submitted": true,
+      "withdrawn": [
+        "p1_slot",
+        "p1_slot_3",
+        "p1_slot_4"
+      ]
+    },
+    "failed": [
+      {
+        "error": "verify mismatch: wrote 'KRAS', form reads '(printed over existing text on the form)'",
+        "key": "p1_slot"
+      },
+      {
+        "error": "verify mismatch: wrote 'Kootenay Riverside Arts Society', form reads '(nothing legible in the slot)'",
+        "key": "p1_slot_3"
+      },
+      {
+        "error": "verify mismatch: wrote 'Kootenay Riverside Arts Society', form reads 'hed chadNelliaaiticlod ich hte'",
+        "key": "p1_slot_4"
+      }
+    ],
+    "filled": [
+      {
+        "key": "ssa",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "p1_slot_2",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "ssa_2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 6,
+      "fingerprint": "g1_172cd146289c6a54ed7732a6",
+      "source": "corpus/mutation/victoria-foundation-guidelines-scan-150.pdf",
+      "title": "victoria-foundation-guidelines-scan-150"
+    },
+    "needs_signature": [],
+    "ok": false,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {
+      "p1_slot": {
+        "changed": true,
+        "changed_pixels": 732,
+        "key": "p1_slot",
+        "legible": false,
+        "ocr_ink_only": "kIrRAS",
+        "ocr_raw": "Act",
+        "ocr_text": "kIrRAS",
+        "ok": false,
+        "overprint": 0.192,
+        "overprinted": true,
+        "rect": [
+          448.2,
+          583.2,
+          490.4,
+          599.2
+        ],
+        "similarity": 0.8
+      },
+      "p1_slot_2": {
+        "changed": true,
+        "changed_pixels": 1348,
+        "key": "p1_slot_2",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "KRAS",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          4.1,
+          141.0,
+          46.3,
+          157.0
+        ],
+        "similarity": 1.0
+      },
+      "p1_slot_3": {
+        "changed": true,
+        "changed_pixels": 556,
+        "key": "p1_slot_3",
+        "legible": false,
+        "ocr_ink_only": "faet ms Phar sida. taOS sia |",
+        "ocr_raw": "",
+        "ocr_text": "faet ms Phar sida. taOS sia |",
+        "ok": false,
+        "overprint": 0.109,
+        "overprinted": false,
+        "rect": [
+          194.8,
+          539.5,
+          296.9,
+          551.6
+        ],
+        "similarity": 0.449
+      },
+      "p1_slot_4": {
+        "changed": true,
+        "changed_pixels": 2219,
+        "key": "p1_slot_4",
+        "legible": false,
+        "ocr_ink_only": "708° av’ Pineaee 'AR Arte Qian aty |",
+        "ocr_raw": "hed chadNelliaaiticlod ich hte",
+        "ocr_text": "708° av’ Pineaee 'AR Arte Qian aty |",
+        "ok": false,
+        "overprint": 0.114,
+        "overprinted": false,
+        "rect": [
+          151.6,
+          617.7,
+          309.4,
+          633.7
+        ],
+        "similarity": 0.377
+      },
+      "ssa": {
+        "changed": true,
+        "changed_pixels": 1037,
+        "key": "ssa",
+        "legible": true,
+        "ocr_ink_only": "KRAS",
+        "ocr_raw": "‘KRAS *",
+        "ocr_text": "KRAS",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          90.2,
+          72.6,
+          132.4,
+          88.6
+        ],
+        "similarity": 1.0
+      },
+      "ssa_2": {
+        "changed": true,
+        "changed_pixels": 2627,
+        "key": "ssa_2",
+        "legible": true,
+        "ocr_ink_only": "‘antenay . .verside A’.. oociety |",
+        "ocr_raw": "",
+        "ocr_text": "‘antenay . .verside A’.. oociety |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          45.2,
+          67.7,
+          175.9,
+          81.8
+        ],
+        "similarity": 0.76
+      }
+    },
+    "skipped": [],
+    "sources": {
+      "p1_slot": "interview",
+      "p1_slot_2": "interview",
+      "p1_slot_3": "interview",
+      "p1_slot_4": "interview",
+      "ssa": "interview",
+      "ssa_2": "interview"
+    },
+    "submitted": true,
+    "warnings": [
+      {
+        "key": "p1_slot_3",
+        "warning": "shrank text to 6.1pt to fit a 92pt line"
+      },
+      {
+        "key": "ssa_2",
+        "warning": "shrank text to 8.1pt to fit a 120pt line"
+      }
+    ]
+  }
+}

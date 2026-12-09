@@ -1,0 +1,49 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Form whose init stops half way</title>
+<label for="name">Organisation</label><input id="name" name="name">
+<label for="amount">Amount requested</label>
+<input id="amount" name="amount" class="number-input" type="number">
+<button type="button" class="next">Next</button>
+<div id="step2" style="display:none">
+  <label for="budget">Budget notes</label><input id="budget" name="budget">
+</div>
+<script>
+  // A builder's init: it does its layout work first, then attaches the
+  // validators. Here the layout step throws - as JotForm's handlePages does
+  // on a replayed page - so everything after it is skipped and the form
+  // looks finished while its Next button calls a method that is not there.
+  window.App = {
+    layout: function () {
+      document.getElementById('no-such-node').textContent = 'Page 1 of 2';
+    },
+    attachValidators: function () {
+      document.querySelectorAll('.number-input').forEach(function (el) {
+        el.validateNumber = function () { return !isNaN(parseFloat(el.value)); };
+      });
+    },
+    init: function () {
+      App.layout();               // throws
+      App.attachValidators();     // never runs
+    },
+  };
+  try { App.init(); } catch (e) { /* the builder logs and carries on */ }
+
+  document.querySelector('.next').addEventListener('click', function () {
+    var amount = document.getElementById('amount');
+    if (!amount.validateNumber()) return;          // throws when unattached
+    document.getElementById('step2').style.display = 'block';
+  });
+</script>
+<script>
+  // Some of a builder's init is not in a callable routine at all: it assigns
+  // to a prototype in the tail of init, which a second call never reaches.
+  // The only honest way to finish it is to take the definition out of the
+  // page's own source.
+  window.__tailSource = "Element.prototype.triggerEvent=function(name){" +
+    "this.dispatchEvent(new Event(name, {bubbles: true}));}";
+  document.querySelector('.next').addEventListener('click', function () {
+    var el = document.getElementById('name');
+    if (typeof el.triggerEvent !== 'function') { el.triggerEvent('change'); }
+  });
+</script>

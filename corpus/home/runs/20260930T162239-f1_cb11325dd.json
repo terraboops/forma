@@ -1,0 +1,97 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_cb11325dd59deac55834de8f",
+  "source": "https://ourtrust.org/contact-us/",
+  "summary": {
+    "commit": {
+      "submitted": false,
+      "url": "https://ourtrust.org/contact-us/"
+    },
+    "failed": [
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "g-recaptcha-response"
+      }
+    ],
+    "filled": [
+      {
+        "key": "s",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "s#1",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "input_10",
+        "read_back": "avery@kootenayriversidearts.ca",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "key": "input_1.3",
+        "read_back": "Avery",
+        "value": "Avery"
+      },
+      {
+        "key": "input_1.6",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "input_2",
+        "read_back": "avery@kootenayriversidearts.ca",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "key": "input_6",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "input_5",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "input_9",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "input_3",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      }
+    ],
+    "form": {
+      "channel": "web",
+      "fields": 11,
+      "fingerprint": "f1_cb11325dd59deac55834de8f",
+      "source": "https://ourtrust.org/contact-us/",
+      "title": "Contact Us - Columbia Basin Trust"
+    },
+    "needs_signature": [],
+    "ok": false,
+    "recognition_score": 0.057,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "g-recaptcha-response": "interview",
+      "input_1.3": "interview",
+      "input_1.6": "interview",
+      "input_10": "interview",
+      "input_2": "interview",
+      "input_3": "interview",
+      "input_5": "interview",
+      "input_6": "interview",
+      "input_9": "interview",
+      "s": "interview",
+      "s#1": "interview"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

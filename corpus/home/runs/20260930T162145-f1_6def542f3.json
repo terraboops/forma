@@ -1,0 +1,55 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_6def542f32557e16c0a11573",
+  "source": "https://forms2.gov.bc.ca/forms/content?id=C71E47EABDAE4182922F89065301C2C0",
+  "summary": {
+    "commit": {
+      "submitted": false,
+      "url": "https://forms2.gov.bc.ca/forms/content?id=C71E47EABDAE4182922F89065301C2C0"
+    },
+    "failed": [
+      {
+        "error": "could not reach this field: it is on a later step and the form would not advance - the page's own script threw: $ is not defined",
+        "key": "xf-518≡xf-2793"
+      }
+    ],
+    "filled": [
+      {
+        "key": "message",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "clientEmail",
+        "read_back": "grants@kootenayriversidearts.ca",
+        "value": "grants@kootenayriversidearts.ca"
+      },
+      {
+        "key": "consent",
+        "read_back": false,
+        "value": false
+      }
+    ],
+    "form": {
+      "channel": "web",
+      "fields": 4,
+      "fingerprint": "f1_6def542f32557e16c0a11573",
+      "source": "https://forms2.gov.bc.ca/forms/content?id=C71E47EABDAE4182922F89065301C2C0",
+      "title": "Vehicle Disposal Application - Province of British Columbia"
+    },
+    "needs_signature": [],
+    "ok": false,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "clientEmail": "interview",
+      "consent": "interview",
+      "message": "interview",
+      "xf-518≡xf-2793": "interview"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

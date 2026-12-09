@@ -1,0 +1,221 @@
+{
+  "channel": "pdf",
+  "fingerprint": "f1_210d097d1eaff9facd09ff1b",
+  "harvest": {
+    "counts": {
+      "conflict": 0,
+      "new": 18,
+      "same": 4
+    },
+    "empty_fields": 10,
+    "form": {
+      "channel": "pdf",
+      "fingerprint": "f1_210d097d1eaff9facd09ff1b",
+      "source": "corpus/out/t1261-fill-filled.pdf",
+      "title": "Application for a Canada Revenue Agency Individual Tax Number (ITN) for Non-Residents"
+    },
+    "learned": [
+      {
+        "accepted": true,
+        "existing_value": "S0071882",
+        "fact_key": "form.clear_data",
+        "field_key": "form1[0].#pageSet[0].Page1[0].ClearData_EN[0]",
+        "label": "Clear Data",
+        "status": "same",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.supporting_documents._other._please_identify",
+        "field_key": "form1[0].Page1[0].sfDocuments[0].Other[0]",
+        "label": "Supporting documents. Other. Please identify.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.1._name._last_name",
+        "field_key": "form1[0].Page1[0].sfBlock1[0].LastName[0]",
+        "label": "1. Name. Last name.",
+        "status": "new",
+        "value": "Lindqvist"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.1._name._first_name",
+        "field_key": "form1[0].Page1[0].sfBlock1[0].FirstName[0]",
+        "label": "1. Name. First name.",
+        "status": "new",
+        "value": "Avery"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.1._name._middle_name_s",
+        "field_key": "form1[0].Page1[0].sfBlock1[0].MName[0]",
+        "label": "1. Name. Middle name(s).",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": "412 Victoria Street",
+        "fact_key": "address.street",
+        "field_key": "form1[0].Page1[0].sfBlock2[0].Address[0]",
+        "label": "2. Foreign address. Apartment number, street address, street name",
+        "status": "same",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.2._foreign_address._city",
+        "field_key": "form1[0].Page1[0].sfBlock2[0].City[0]",
+        "label": "2. Foreign address. City.",
+        "status": "new",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.2._foreign_address._province_or_state",
+        "field_key": "form1[0].Page1[0].sfBlock2[0].Province[0]",
+        "label": "2. Foreign address. Province or State.",
+        "status": "new",
+        "value": "V1L 4K5"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.2._foreign_address._country",
+        "field_key": "form1[0].Page1[0].sfBlock2[0].Country[0]",
+        "label": "2. Foreign address. Country.",
+        "status": "new",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.2._foreign_address._postal_code_6_characters_or_zip_code_5_digits",
+        "field_key": "form1[0].Page1[0].sfBlock2[0].PostalCode_ZIP[0]",
+        "label": "2. Foreign address. Postal code, 6 characters or ZIP code, 5 digits.",
+        "status": "new",
+        "value": "V4"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.3._mailing_address._care_of_c_o_enter_the_name_of_the_individual_representing_the_applicant_in_canada_if_any",
+        "field_key": "form1[0].Page1[0].sfBlock3[0].Care_of_co[0]",
+        "label": "3. Mailing address. Care of (c/o) – Enter the name of the individual representing the applicant in Canada (if any).",
+        "status": "new",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": "412 Victoria Street",
+        "fact_key": "address.street",
+        "field_key": "form1[0].Page1[0].sfBlock3[0].Address[0]",
+        "label": "3. Mailing address. Apartment number, street address, street name.",
+        "status": "same",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.3._mailing_address._city",
+        "field_key": "form1[0].Page1[0].sfBlock3[0].City[0]",
+        "label": "3. Mailing address. City.",
+        "status": "new",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.3._mailing_address._province_or_state",
+        "field_key": "form1[0].Page1[0].sfBlock3[0].Province[0]",
+        "label": "3. Mailing address. Province or State.",
+        "status": "new",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.3._mailing_address._country",
+        "field_key": "form1[0].Page1[0].sfBlock3[0].Country[0]",
+        "label": "3. Mailing address. Country.",
+        "status": "new",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.2._mailing_address._postal_code_6_characters_or_zip_code_5_digits",
+        "field_key": "form1[0].Page1[0].sfBlock3[0].PostalCode_ZIP[0]",
+        "label": "2. Mailing address. Postal code, 6 characters or ZIP code, 5 digits.",
+        "status": "new",
+        "value": "V4"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.4._other_information._date_of_birth._year_4_digits._month_2_digits._day_2_digits",
+        "field_key": "form1[0].Page1[0].sfBlock4[0].Birthday[0]",
+        "label": "4. Other information. Date of birth. Year 4 digits. Month 2 digits. Day 2 digits.",
+        "status": "new",
+        "value": "2026-09-26"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.4._other_information._telephone_number._10_digits",
+        "field_key": "form1[0].Page1[0].sfBlock4[0].PhoneNumber_Underlined[0]",
+        "label": "4. Other information. Telephone number. 10 digits.",
+        "status": "new",
+        "value": "250-352-4417"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.4._other_information._country_of_birth",
+        "field_key": "form1[0].Page1[0].sfBlock4[0].Country[0]",
+        "label": "4. Other information. Country of birth.",
+        "status": "new",
+        "value": "Canada"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.certification_of_applicant._applicant_name",
+        "field_key": "form1[0].Page1[0].Certificationofapplicant[0].PrintName[0]",
+        "label": "Certification of applicant. Applicant name.",
+        "status": "new",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.certification_of_applicant._date._year_4_digits._month_2_digits._day_2_digits",
+        "field_key": "form1[0].Page1[0].Certificationofapplicant[0].Date[0]",
+        "label": "Certification of applicant. Date. Year 4 digits. Month 2 digits. Day 2 digits.",
+        "status": "new",
+        "value": "2026-09-26"
+      },
+      {
+        "accepted": true,
+        "existing_value": "S0071882",
+        "fact_key": "form.clear_data",
+        "field_key": "form1[0].#pageSet[0].Page1[1].ClearData_EN[0]",
+        "label": "Clear Data",
+        "status": "same",
+        "value": "S0071882"
+      }
+    ],
+    "rejected": [],
+    "reviewed": true
+  },
+  "source": "corpus/out/t1261-fill-filled.pdf"
+}

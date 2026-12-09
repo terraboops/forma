@@ -1,0 +1,8 @@
+{
+  "page": "https://www.vancouverfoundation.ca/grant-seekers/",
+  "widgets": {
+    "https://www.google.com/recaptcha/api2/anchor": "vanfdn-grant-seekers.widget0.html",
+    "https://www.google.com/recaptcha/api2/bframe": "vanfdn-grant-seekers.widget1.html"
+  },
+  "assets": {}
+}

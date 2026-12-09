@@ -1,0 +1,25 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Wizard that advances with a submit button</title>
+<form id="wiz" onsubmit="return false">
+  <section class="step" data-step="1">
+    <label for="topic">Topic</label><input id="topic" name="topic">
+    <!-- the Government of Canada benefits finder moves on with exactly this:
+         a submit-typed control whose label is not a submission -->
+    <button type="submit" class="btn-call-to-action next">Find benefits</button>
+  </section>
+  <section class="step" id="step2" style="display:none">
+    <label for="age">Your age</label><input id="age" name="age" type="number">
+    <button type="submit" class="submit">Submit application</button>
+  </section>
+</form>
+<script>
+  document.querySelector('.btn-call-to-action').addEventListener('click', ev => {
+    ev.preventDefault();
+    document.getElementById('step2').style.display = 'block';
+  });
+  document.querySelector('.submit').addEventListener('click', ev => {
+    ev.preventDefault();
+    document.title = 'SUBMITTED';        // tripwire
+  });
+</script>

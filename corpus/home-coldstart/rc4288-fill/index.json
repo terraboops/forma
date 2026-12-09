@@ -1,0 +1,14 @@
+{
+  "forms": {
+    "f1_d12ee208ea4cece20bd66887": {
+      "channel": "pdf",
+      "fills": 0,
+      "name": "Request for Taxpayer Relief – Cancel or Waive Penalties or Interest",
+      "sources": [
+        "corpus/out/rc4288-fill-filled.pdf"
+      ],
+      "updated": 1790573934.853963
+    }
+  },
+  "schema": 1
+}

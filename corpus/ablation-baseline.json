@@ -1,0 +1,428 @@
+{
+  "base": {
+    "blanks": 1186,
+    "boxes": 450,
+    "matched": 442,
+    "offered": 573,
+    "phantoms": 82,
+    "raw_phantoms": 131,
+    "silent": 49
+  },
+  "corpus": {
+    "bc-coop-annual-report.pdf": "c781cbb9d297dc17",
+    "bc-coop-director-change.pdf": "a34960a509cfb2b5",
+    "bc-gaming-grants-info.pdf": "815920cf98b51d9d",
+    "cbt-cultural-fire-worksheet.pdf": "b13e910fd36b5ae1",
+    "cbt-program-coordinator.pdf": "43e304fef9513292",
+    "cbt-redi-worksheet.pdf": "a2d87324817d0c6d",
+    "golden-redi-projects.pdf": "3c7e2461f19b8e1d",
+    "rc1-e.pdf": "55eeb9997e8171b8",
+    "rc1-fill.pdf": "5da75137902b1f4c",
+    "rdck-redi-2026-guide.pdf": "df9148a177f457cf",
+    "rdck-redi-guide.pdf": "df9148a177f457cf",
+    "rdn-d69-recreation-grant.pdf": "fa0551a56555c72d",
+    "t1044-e.pdf": "0f686ce0db8dd57a",
+    "t1044-fill.pdf": "7321597ecddcd18d",
+    "t1235-e.pdf": "fb0264cb70e0128d",
+    "t1235-fill.pdf": "d3a274c200b56274",
+    "t1236-e.pdf": "894d292d41e22da6",
+    "t1236-fill.pdf": "aea096a5fd9e788e",
+    "t2-e.pdf": "e0faac9d054dbad4",
+    "t2-fill.pdf": "37e5e4e2169cba47",
+    "t3010-24e.pdf": "dfde98f2a8d2921f",
+    "t3010-fill.pdf": "f0d6b759172d2e4c",
+    "victoria-foundation-guidelines.pdf": "ab7be83c67f5449f"
+  },
+  "rules": {
+    "banner": {
+      "boxes": 0,
+      "effect": "drop",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "post",
+      "verdict": "SILENT"
+    },
+    "banner-needs-stacking": {
+      "boxes": 4,
+      "effect": "order",
+      "footprint": 39,
+      "net": 4,
+      "phantoms": 0,
+      "raw_phantoms": 9,
+      "stage": "post",
+      "verdict": "PAYS"
+    },
+    "baseline-above-floor": {
+      "boxes": 0,
+      "effect": "order",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "placement",
+      "verdict": "SILENT"
+    },
+    "caption-fills-cell": {
+      "boxes": 0,
+      "effect": "drop",
+      "footprint": -22,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "filter",
+      "verdict": "SILENT"
+    },
+    "caption-split": {
+      "boxes": 0,
+      "effect": "split",
+      "footprint": 15,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "candidate",
+      "verdict": "SILENT"
+    },
+    "caption-stops-stretch": {
+      "boxes": 10,
+      "effect": "order",
+      "footprint": 12,
+      "net": 10,
+      "phantoms": 0,
+      "raw_phantoms": 2,
+      "stage": "filter",
+      "verdict": "PAYS"
+    },
+    "cell-divider-cut": {
+      "boxes": 10,
+      "effect": "split",
+      "footprint": 65,
+      "net": 1,
+      "phantoms": 9,
+      "raw_phantoms": 46,
+      "stage": "candidate",
+      "verdict": "TRADE"
+    },
+    "cell-top": {
+      "boxes": 0,
+      "effect": "drop",
+      "footprint": -22,
+      "net": 6,
+      "phantoms": -6,
+      "raw_phantoms": -7,
+      "stage": "filter",
+      "verdict": "PAYS"
+    },
+    "covered-fragment": {
+      "boxes": 0,
+      "effect": "merge",
+      "footprint": -6,
+      "net": 1,
+      "phantoms": -1,
+      "raw_phantoms": -1,
+      "stage": "candidate",
+      "verdict": "PAYS"
+    },
+    "double-rule-not-text": {
+      "boxes": 0,
+      "effect": "add",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "candidate",
+      "verdict": "SILENT"
+    },
+    "edge-to-edge-bar": {
+      "boxes": 0,
+      "effect": "drop",
+      "footprint": -1,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "candidate",
+      "verdict": "SILENT"
+    },
+    "faint-dividers": {
+      "boxes": 0,
+      "effect": "split",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "candidate",
+      "verdict": "SILENT"
+    },
+    "faint-rules-along": {
+      "boxes": 0,
+      "effect": "add",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "candidate",
+      "verdict": "SILENT"
+    },
+    "grid-column-cut": {
+      "boxes": 0,
+      "effect": "split",
+      "footprint": 6,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "candidate",
+      "verdict": "SILENT"
+    },
+    "heavy-band": {
+      "boxes": 0,
+      "effect": "drop",
+      "footprint": -38,
+      "net": 8,
+      "phantoms": -8,
+      "raw_phantoms": -10,
+      "stage": "candidate",
+      "verdict": "PAYS"
+    },
+    "inline-caption-split": {
+      "boxes": 0,
+      "effect": "split",
+      "footprint": 4,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "candidate",
+      "verdict": "SILENT"
+    },
+    "instruction-page": {
+      "boxes": -2,
+      "effect": "drop",
+      "footprint": -12,
+      "net": -2,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "post",
+      "verdict": "COSTS"
+    },
+    "leader-not-divider": {
+      "boxes": 0,
+      "effect": "order",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "filter",
+      "verdict": "SILENT"
+    },
+    "margin": {
+      "boxes": 0,
+      "effect": "drop",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "placement",
+      "verdict": "SILENT"
+    },
+    "narrowest-first": {
+      "boxes": 0,
+      "effect": "order",
+      "footprint": -1,
+      "net": 2,
+      "phantoms": -2,
+      "raw_phantoms": -2,
+      "stage": "filter",
+      "verdict": "PAYS"
+    },
+    "nearest-caption-line": {
+      "boxes": 0,
+      "effect": "split",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "candidate",
+      "verdict": "SILENT"
+    },
+    "occupied": {
+      "boxes": 0,
+      "effect": "drop",
+      "footprint": -114,
+      "net": 9,
+      "phantoms": -9,
+      "raw_phantoms": -11,
+      "stage": "filter",
+      "verdict": "PAYS"
+    },
+    "paragraph-rule": {
+      "boxes": -3,
+      "effect": "drop",
+      "footprint": -26,
+      "net": 6,
+      "phantoms": -9,
+      "raw_phantoms": -10,
+      "stage": "filter",
+      "verdict": "TRADE"
+    },
+    "rule-ink-token": {
+      "boxes": 0,
+      "effect": "drop",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "candidate",
+      "verdict": "SILENT"
+    },
+    "same-position": {
+      "boxes": 0,
+      "effect": "drop",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "placement",
+      "verdict": "SILENT"
+    },
+    "section-divider": {
+      "boxes": 0,
+      "effect": "drop",
+      "footprint": -15,
+      "net": 10,
+      "phantoms": -10,
+      "raw_phantoms": -10,
+      "stage": "filter",
+      "verdict": "PAYS"
+    },
+    "shaded-cell": {
+      "boxes": 5,
+      "effect": "add",
+      "footprint": 143,
+      "net": 5,
+      "phantoms": 0,
+      "raw_phantoms": -1,
+      "stage": "candidate",
+      "verdict": "PAYS"
+    },
+    "shared-paper": {
+      "boxes": 0,
+      "effect": "drop",
+      "footprint": 2,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "placement",
+      "verdict": "SILENT"
+    },
+    "split-caption-not-heading": {
+      "boxes": 0,
+      "effect": "order",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "filter",
+      "verdict": "SILENT"
+    },
+    "stacked-not-banner": {
+      "boxes": 0,
+      "effect": "order",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "post",
+      "verdict": "SILENT"
+    },
+    "stacked-row-cuts": {
+      "boxes": 0,
+      "effect": "split",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "candidate",
+      "verdict": "SILENT"
+    },
+    "stacked-row-scan-tolerance": {
+      "boxes": 0,
+      "effect": "split",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "candidate",
+      "verdict": "SILENT"
+    },
+    "stop-at-next-cell": {
+      "boxes": 47,
+      "effect": "order",
+      "footprint": 111,
+      "net": 35,
+      "phantoms": 12,
+      "raw_phantoms": 47,
+      "stage": "filter",
+      "verdict": "TRADE"
+    },
+    "stroked-cell-floor": {
+      "boxes": 59,
+      "effect": "add",
+      "footprint": 129,
+      "net": 39,
+      "phantoms": 20,
+      "raw_phantoms": 32,
+      "stage": "candidate",
+      "verdict": "TRADE"
+    },
+    "tall-caption-band": {
+      "boxes": 0,
+      "effect": "split",
+      "footprint": 2,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "candidate",
+      "verdict": "SILENT"
+    },
+    "tick-at-left-edge": {
+      "boxes": 0,
+      "effect": "drop",
+      "footprint": 0,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "filter",
+      "verdict": "SILENT"
+    },
+    "tick-inside-cell": {
+      "boxes": 0,
+      "effect": "drop",
+      "footprint": -23,
+      "net": 8,
+      "phantoms": -8,
+      "raw_phantoms": -8,
+      "stage": "filter",
+      "verdict": "PAYS"
+    },
+    "twin-line": {
+      "boxes": -1,
+      "effect": "merge",
+      "footprint": -8,
+      "net": -1,
+      "phantoms": 0,
+      "raw_phantoms": -2,
+      "stage": "candidate",
+      "verdict": "COSTS"
+    },
+    "underscore-blanks": {
+      "boxes": 0,
+      "effect": "add",
+      "footprint": 3,
+      "net": 0,
+      "phantoms": 0,
+      "raw_phantoms": 0,
+      "stage": "candidate",
+      "verdict": "SILENT"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Form with a control out of reach</title>
+<label for="name">Organisation</label><input id="name" name="name">
+<div style="height:200px;overflow:hidden;position:relative">
+  <!-- attached, "visible" by the DOM's reckoning, and nowhere a person can
+       reach: exactly the shape found on a real Gravity form -->
+  <label for="agree" style="position:absolute;top:-9000px">I agree</label>
+  <input type="checkbox" id="agree" name="agree" checked
+         style="position:absolute;top:-9000px">
+</div>

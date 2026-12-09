@@ -1,0 +1,235 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_f3d12479d4f9f6933cb53776",
+  "source": "https://rdck.jotform.com/211227423470850",
+  "summary": {
+    "commit": {
+      "submitted": false,
+      "url": "https://rdck.jotform.com/211227423470850"
+    },
+    "failed": [
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q7_dateOf[month]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q7_dateOf[day]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q7_dateOf[year]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "lite_mode_7"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q8_organizationsocietyName"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q72_contactName72[first]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q72_contactName72[last]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q79_address[addr_line1]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q79_address[addr_line2]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q79_address[city]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q79_address[state]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q79_address[postal]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q18_phone[full]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q19_contactEmail"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q61_projectTitle"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q24_totalGrant"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q92_rdckElectoral92"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q93_municipality93"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q10_rdckElectoral"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q76_municipality"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q102_haveYou"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q94_howWould"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q14_paymentType[]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q14_paymentType[]#23"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q25_whichFunding[]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q25_whichFunding[]#25"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q25_whichFunding[]#26"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q46_projectserviceDescription46"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q80_otherFunding"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q27_previousCommunity"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "file"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "file#31"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q90_name"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q32_totalGrant32"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q33_boardApproved[month]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q33_boardApproved[day]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q33_boardApproved[year]"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "lite_mode_33"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "q34_resolutionoffical"
+      },
+      {
+        "error": "the page never rendered this form: not one of its fields is visible, so there was nothing to fill",
+        "key": "website"
+      }
+    ],
+    "filled": [],
+    "form": {
+      "channel": "web",
+      "fields": 41,
+      "fingerprint": "f1_f3d12479d4f9f6933cb53776",
+      "source": "https://rdck.jotform.com/211227423470850",
+      "title": "Community Development Grant Application"
+    },
+    "needs_signature": [
+      "q31_signatureOf"
+    ],
+    "ok": false,
+    "recognition_score": 0.021,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [
+      "q31_signatureOf"
+    ],
+    "sources": {
+      "file": "attachment",
+      "file#31": "attachment",
+      "lite_mode_33": "interview",
+      "lite_mode_7": "interview",
+      "q102_haveYou": "interview",
+      "q10_rdckElectoral": "interview",
+      "q14_paymentType[]": "interview",
+      "q14_paymentType[]#23": "interview",
+      "q18_phone[full]": "interview",
+      "q19_contactEmail": "interview",
+      "q24_totalGrant": "interview",
+      "q25_whichFunding[]": "interview",
+      "q25_whichFunding[]#25": "interview",
+      "q25_whichFunding[]#26": "interview",
+      "q27_previousCommunity": "interview",
+      "q32_totalGrant32": "interview",
+      "q33_boardApproved[day]": "interview",
+      "q33_boardApproved[month]": "interview",
+      "q33_boardApproved[year]": "interview",
+      "q34_resolutionoffical": "interview",
+      "q46_projectserviceDescription46": "interview",
+      "q61_projectTitle": "interview",
+      "q72_contactName72[first]": "interview",
+      "q72_contactName72[last]": "interview",
+      "q76_municipality": "interview",
+      "q79_address[addr_line1]": "interview",
+      "q79_address[addr_line2]": "interview",
+      "q79_address[city]": "interview",
+      "q79_address[postal]": "interview",
+      "q79_address[state]": "interview",
+      "q7_dateOf[day]": "interview",
+      "q7_dateOf[month]": "interview",
+      "q7_dateOf[year]": "interview",
+      "q80_otherFunding": "interview",
+      "q8_organizationsocietyName": "interview",
+      "q90_name": "interview",
+      "q92_rdckElectoral92": "interview",
+      "q93_municipality93": "interview",
+      "q94_howWould": "interview",
+      "website": "interview"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

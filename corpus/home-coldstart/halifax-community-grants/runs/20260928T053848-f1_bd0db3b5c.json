@@ -1,0 +1,522 @@
+{
+  "channel": "pdf",
+  "fingerprint": "f1_bd0db3b5c9919c2e78e8bc4d",
+  "source": "corpus/pdf/halifax-community-grants.pdf",
+  "summary": {
+    "commit": {
+      "flattened": false,
+      "output": "corpus/out/coldstart/halifax-community-grants-coldstart.pdf",
+      "source": "corpus/pdf/halifax-community-grants.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "Applicant organization name",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Mailing address",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "Project location",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "Point of contact - name",
+        "read_back": "Avery Lindqvist",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "key": "Phone number",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "Email address",
+        "read_back": "avery@kootenayriversidearts.ca",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "key": "Joint Stock Registry #",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "Co-operative #",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "Incorporated NFP #",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "Charity #",
+        "read_back": "884215073RR0001",
+        "value": "884215073RR0001"
+      },
+      {
+        "key": "NS Incorporated NFP #",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "Funding category",
+        "read_back": "Community histories",
+        "value": "Community histories"
+      },
+      {
+        "key": "Describe the project",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "Amount requested",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "confirmed",
+        "read_back": "Yes",
+        "value": "Yes"
+      },
+      {
+        "key": "Source of funding #1",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "Amount ($) #1",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Source of funding #2",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "Amount ($) #2",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Source of funding #3",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "Amount ($) #3",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Source of funding #4",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "Amount ($) #4",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Source of funding #5",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "Amount ($) #5",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Source of funding #6",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "Amount ($) #6",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Amount ($) total",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Item descriptionRow1",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row1_2",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Item descriptionRow2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row2_2",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Item descriptionRow3",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row3_2",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Item descriptionRow4",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row4_2",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "Item descriptionRow5",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Amount Row5_2",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "fill_11",
+        "read_back": "KRAS",
+        "value": "KRAS"
+      },
+      {
+        "key": "Printed name",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Printed name 2",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Signing date_af_date",
+        "read_back": "2026-09-26",
+        "value": "2026-09-26"
+      },
+      {
+        "key": "Signing date 2_af_date",
+        "read_back": "2026-09-26",
+        "value": "2026-09-26"
+      }
+    ],
+    "form": {
+      "channel": "pdf",
+      "fields": 64,
+      "fingerprint": "f1_bd0db3b5c9919c2e78e8bc4d",
+      "source": "corpus/pdf/halifax-community-grants.pdf",
+      "title": "CC_FAM_CommunityGrantsProgram_TitlePage"
+    },
+    "needs_signature": [
+      "Digital Signature",
+      "Digital Signature 2"
+    ],
+    "ok": true,
+    "recognition_score": 1.0,
+    "recognized": true,
+    "render_evidence": {
+      "Amount ($) #1": {
+        "ok": true,
+        "page_shows": "1500 1500",
+        "wrote": "1500"
+      },
+      "Amount ($) #2": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount ($) #3": {
+        "ok": true,
+        "page_shows": "1500 1500",
+        "wrote": "1500"
+      },
+      "Amount ($) #4": {
+        "ok": true,
+        "page_shows": "1500 1500",
+        "wrote": "1500"
+      },
+      "Amount ($) #5": {
+        "ok": true,
+        "page_shows": "1500 1500",
+        "wrote": "1500"
+      },
+      "Amount ($) #6": {
+        "ok": true,
+        "page_shows": ") 1500",
+        "wrote": "1500"
+      },
+      "Amount ($) total": {
+        "ok": true,
+        "page_shows": ") 1500",
+        "wrote": "1500"
+      },
+      "Amount Row1_2": {
+        "ok": true,
+        "page_shows": "1500 1500",
+        "wrote": "1500"
+      },
+      "Amount Row2_2": {
+        "ok": true,
+        "page_shows": "1500 1500",
+        "wrote": "1500"
+      },
+      "Amount Row3_2": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Amount Row4_2": {
+        "ok": true,
+        "page_shows": "1500 1500",
+        "wrote": "1500"
+      },
+      "Amount Row5_2": {
+        "ok": true,
+        "page_shows": "$ 1500",
+        "wrote": "1500"
+      },
+      "Amount requested": {
+        "ok": true,
+        "page_shows": "1500",
+        "wrote": "1500"
+      },
+      "Applicant organization name": {
+        "ok": true,
+        "page_shows": "Registered name of the applicant organization: Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Charity #": {
+        "ok": true,
+        "page_shows": "anadian charity registered with the Canada Revenue Agency on-profit incorporated under an act of the Nova Scotia Societie 884215073RR0001",
+        "wrote": "884215073RR0001"
+      },
+      "Co-operative #": {
+        "ok": true,
+        "page_shows": "ompanies on-profit incorporated under the NFP Act with Corporations Ca S0071882",
+        "wrote": "S0071882"
+      },
+      "Describe the project": {
+        "ok": true,
+        "page_shows": "project aims to serve. Attach additional info/documents (max. three pages): 8. Amount requested from the 9. Will receive other funding Riverside Winter Concert Series",
+        "wrote": "Riverside Winter Concert Series"
+      },
+      "Email address": {
+        "ok": true,
+        "page_shows": "fit/charitable status registration number (if applicable): avery@kootenayriversidearts.ca",
+        "wrote": "avery@kootenayriversidearts.ca"
+      },
+      "Incorporated NFP #": {
+        "ok": true,
+        "page_shows": "on-profit incorporated under the NFP Act with Corporations Ca anadian charity registered with the Canada Revenue Agency S0071882",
+        "wrote": "S0071882"
+      },
+      "Item descriptionRow1": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Item descriptionRow2": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Item descriptionRow3": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Item descriptionRow4": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Item descriptionRow5": {
+        "ok": true,
+        "page_shows": "Total cost of project Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Joint Stock Registry #": {
+        "ok": true,
+        "page_shows": "ociety registered with the Nova Scotia Registry of Joint Stock C o-operative registered with the Nova Scotia Registry of Joint St S0071882",
+        "wrote": "S0071882"
+      },
+      "Mailing address": {
+        "ok": true,
+        "page_shows": "Organization’s mailing address: 412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "NS Incorporated NFP #": {
+        "ok": true,
+        "page_shows": "S0071882",
+        "wrote": "S0071882"
+      },
+      "Phone number": {
+        "ok": true,
+        "page_shows": "250-352-4417",
+        "wrote": "250-352-4417"
+      },
+      "Point of contact - name": {
+        "ok": true,
+        "page_shows": "Avery Lindqvist",
+        "wrote": "Avery Lindqvist"
+      },
+      "Printed name": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Printed name 2": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Project location": {
+        "ok": true,
+        "page_shows": "Point of contact for your organization Riverside Winter Concert Series",
+        "wrote": "Riverside Winter Concert Series"
+      },
+      "Signing date 2_af_date": {
+        "ok": true,
+        "page_shows": "2026-09-26 2026-09-26",
+        "wrote": "2026-09-26"
+      },
+      "Signing date_af_date": {
+        "ok": true,
+        "page_shows": "2026-09-26 2026-09-26",
+        "wrote": "2026-09-26"
+      },
+      "Source of funding #1": {
+        "ok": true,
+        "page_shows": "S0071882 S0071882",
+        "wrote": "S0071882"
+      },
+      "Source of funding #2": {
+        "ok": true,
+        "page_shows": "S0071882",
+        "wrote": "S0071882"
+      },
+      "Source of funding #3": {
+        "ok": true,
+        "page_shows": "S0071882 S0071882",
+        "wrote": "S0071882"
+      },
+      "Source of funding #4": {
+        "ok": true,
+        "page_shows": "S0071882 S0071882",
+        "wrote": "S0071882"
+      },
+      "Source of funding #5": {
+        "ok": true,
+        "page_shows": "S0071882 S0071882",
+        "wrote": "S0071882"
+      },
+      "Source of funding #6": {
+        "ok": true,
+        "page_shows": "Total project costs ($) S0071882",
+        "wrote": "S0071882"
+      },
+      "fill_11": {
+        "ok": true,
+        "page_shows": "KRAS",
+        "wrote": "KRAS"
+      }
+    },
+    "skipped": [
+      "Society registered with the Nova Scotia Registry of Joint Stock Companies",
+      "Cooperative registered with the Nova Scotia Registry of Joint Stocks",
+      "Nonprofit incorporated under the NFP Act with Corporations Canada",
+      "Canadian charity registered with the Canada Revenue Agency",
+      "Nonprofit incorporated under an act of the Nova Scotia Societies Act",
+      "Check Box 8",
+      "Check Box 9",
+      "Check Box 10",
+      "Check Box 11",
+      "Check Box 12",
+      "Check Box 13",
+      "Check Box 8B",
+      "Check Box 9B",
+      "Check Box 10B",
+      "Check Box 11B",
+      "Check Box12B",
+      "Check Box13B",
+      "Financial statements",
+      "Quotes for capital projects",
+      "Digital Signature",
+      "Digital Signature 2"
+    ],
+    "sources": {
+      "Amount ($) #1": "fact:form.amount__row_1",
+      "Amount ($) #2": "fact:form.amount__row_2",
+      "Amount ($) #3": "fact:form.amount__row_3",
+      "Amount ($) #4": "fact:form.amount__row_4",
+      "Amount ($) #5": "fact:form.amount__row_5",
+      "Amount ($) #6": "fact:form.amount__row_6",
+      "Amount ($) total": "fact:form.amount_total",
+      "Amount Row1_2": "fact:form.amount__row_1",
+      "Amount Row2_2": "fact:form.amount__row_2",
+      "Amount Row3_2": "fact:form.amount__row_3",
+      "Amount Row4_2": "fact:form.amount__row_4",
+      "Amount Row5_2": "fact:form.amount__row_5",
+      "Amount requested": "fact:form.8._amount_requested_from_the_community_grants_program",
+      "Applicant organization name": "fact:form.1._registered_name_of_the_applicant_organization",
+      "Charity #": "fact:form.charity",
+      "Co-operative #": "fact:form.co-operative",
+      "Describe the project": "fact:form.7._describe_the_project_your_organization_wants_to_do_and_the_people_the_project_aims_to_serve._attach_additional_info_documents_max._three_pages",
+      "Email address": "fact:person.email",
+      "Funding category": "fact:form.funding_category",
+      "Incorporated NFP #": "fact:form.incorporated_nfp",
+      "Item descriptionRow1": "fact:form.item_description_row_1",
+      "Item descriptionRow2": "fact:form.item_description_row_2",
+      "Item descriptionRow3": "fact:form.item_description_row_3",
+      "Item descriptionRow4": "fact:form.item_description_row_4",
+      "Item descriptionRow5": "fact:form.item_description_row_5",
+      "Joint Stock Registry #": "fact:form.joint_stock_registry",
+      "Mailing address": "fact:address.street",
+      "NS Incorporated NFP #": "fact:form.ns_incorporated_nfp",
+      "Phone number": "fact:person.phone",
+      "Point of contact - name": "fact:form.4._name",
+      "Printed name": "fact:form.printed_name",
+      "Printed name 2": "fact:form.printed_name_2",
+      "Project location": "fact:form.3._project_location",
+      "Signing date 2_af_date": "fact:form.signing_date_2_af_date",
+      "Signing date_af_date": "fact:form.signing_date_af_date",
+      "Source of funding #1": "fact:form.source_of_funding_row_1",
+      "Source of funding #2": "fact:form.source_of_funding_row_2",
+      "Source of funding #3": "fact:form.source_of_funding_row_3",
+      "Source of funding #4": "fact:form.source_of_funding_row_4",
+      "Source of funding #5": "fact:form.source_of_funding_row_5",
+      "Source of funding #6": "fact:form.source_of_funding_row_6",
+      "confirmed": "fact:form.confirmed",
+      "fill_11": "fact:form.undefined"
+    },
+    "submitted": true,
+    "warnings": []
+  }
+}

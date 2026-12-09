@@ -1,0 +1,7 @@
+{
+  "page": "https://ircc.canada.ca/english/visit/visas.asp",
+  "widgets": {
+    "https://canada.demdex.net/dest5.html": "goc-visa-check.widget0.html"
+  },
+  "assets": {}
+}

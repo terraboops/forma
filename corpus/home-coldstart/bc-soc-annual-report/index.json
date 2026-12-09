@@ -1,0 +1,14 @@
+{
+  "forms": {
+    "f1_76dbde227273fb1a341a4e14": {
+      "channel": "pdf",
+      "fills": 0,
+      "name": "Annual Report",
+      "sources": [
+        "corpus/out/bc-soc-annual-report-filled.pdf"
+      ],
+      "updated": 1790573936.1575859
+    }
+  },
+  "schema": 1
+}

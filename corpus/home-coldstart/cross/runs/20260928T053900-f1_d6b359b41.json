@@ -1,0 +1,698 @@
+{
+  "channel": "pdf",
+  "fingerprint": "f1_d6b359b413a2669a3e9adcc4",
+  "harvest": {
+    "counts": {
+      "conflict": 0,
+      "new": 64,
+      "same": 11
+    },
+    "empty_fields": 0,
+    "form": {
+      "channel": "pdf",
+      "fingerprint": "f1_d6b359b413a2669a3e9adcc4",
+      "source": "corpus/out/bc-es-talent-agency-filled.pdf",
+      "title": "Application for Talent Agency Licence"
+    },
+    "learned": [
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.currently_have_a_licence",
+        "field_key": "Currently have a licence?",
+        "label": "Currently have a licence?",
+        "status": "new",
+        "value": "Yes"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.licence_number_appears_on_the_licence_for_example_ba-2022-012345_or_er-012345",
+        "field_key": "Licence number appears on the licence  for example BA2022012345 or ER012345",
+        "label": "Licence number (appears on the licence – for example, “BA-2022-012345” or “ER-012345”)",
+        "status": "new",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.expiry_date",
+        "field_key": "Expiry date",
+        "label": "Expiry date",
+        "status": "new",
+        "value": "2028-06-30"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.what_type_of_business",
+        "field_key": "What type of business?",
+        "label": "What type of business?",
+        "status": "new",
+        "value": "Corporation"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.other",
+        "field_key": "Other_1",
+        "label": "Other",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.legal_business_or_organization_name",
+        "field_key": "Legal business or organization name",
+        "label": "Legal business or organization name",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.operating_name_if_different",
+        "field_key": "Operating name if different",
+        "label": "Operating name (if different)",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.b.c._registry_number_if_applicable",
+        "field_key": "BC registry number if applicable",
+        "label": "B.C. registry number (if applicable)",
+        "status": "new",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": "avery@kootenayriversidearts.ca",
+        "fact_key": "person.email",
+        "field_key": "Email address",
+        "label": "Email address",
+        "status": "same",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "accepted": true,
+        "existing_value": "250-352-4417",
+        "fact_key": "person.phone",
+        "field_key": "Telephone number",
+        "label": "Telephone number",
+        "status": "same",
+        "value": "250-352-4417"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.website_address",
+        "field_key": "Website address",
+        "label": "Website address",
+        "status": "new",
+        "value": "https://kootenayriversidearts.ca"
+      },
+      {
+        "accepted": true,
+        "existing_value": "412 Victoria Street",
+        "fact_key": "address.street",
+        "field_key": "Street address",
+        "label": "Street address",
+        "status": "same",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.apartment_suite_unit_floor_etc",
+        "field_key": "Apartment suite unit floor etc",
+        "label": "Apartment, suite, unit, floor etc.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.city",
+        "field_key": "City",
+        "label": "City",
+        "status": "new",
+        "value": "Nelson"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.province",
+        "field_key": "ProvinceTerritoryState",
+        "label": "Province/Territory/State",
+        "status": "new",
+        "value": "BC"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.country",
+        "field_key": "Country",
+        "label": "Country",
+        "status": "new",
+        "value": "Canada"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.postal_code",
+        "field_key": "Postal Code",
+        "label": "Postal Code",
+        "status": "new",
+        "value": "V1L 4K5"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "person.first_name",
+        "field_key": "First name",
+        "label": "First name",
+        "status": "new",
+        "value": "Avery"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.middle_name",
+        "field_key": "Middle name",
+        "label": "Middle name",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "person.last_name",
+        "field_key": "Last name",
+        "label": "Last name",
+        "status": "new",
+        "value": "Lindqvist"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.preference_for_being_addressed",
+        "field_key": "Preference for being addressed",
+        "label": "Preference for being addressed",
+        "status": "new",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.other_names_they_re_known_by",
+        "field_key": "Other names theyre known by",
+        "label": "Other names they’re known by",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": "avery@kootenayriversidearts.ca",
+        "fact_key": "person.email",
+        "field_key": "Email address_2",
+        "label": "Email address",
+        "status": "same",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "accepted": true,
+        "existing_value": "250-352-4417",
+        "fact_key": "person.phone",
+        "field_key": "Telephone number_2",
+        "label": "Telephone number",
+        "status": "same",
+        "value": "250-352-4417"
+      },
+      {
+        "accepted": true,
+        "existing_value": "412 Victoria Street",
+        "fact_key": "address.street",
+        "field_key": "Street address_2",
+        "label": "Street address",
+        "status": "same",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.apartment_suite_unit_floor_etc",
+        "field_key": "Apartment suite unit floor etc_2",
+        "label": "Apartment, suite, unit, floor etc.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.city",
+        "field_key": "City_2",
+        "label": "City",
+        "status": "new",
+        "value": "Nelson"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.province",
+        "field_key": "ProvinceTerritoryState_2",
+        "label": "Province/Territory/State",
+        "status": "new",
+        "value": "BC"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.country",
+        "field_key": "Country_2",
+        "label": "Country",
+        "status": "new",
+        "value": "Canada"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.postal_code",
+        "field_key": "Postal Code_2",
+        "label": "Postal Code",
+        "status": "new",
+        "value": "V1L 4K5"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "person.first_name",
+        "field_key": "First name_2",
+        "label": "First name",
+        "status": "new",
+        "value": "Avery"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.middle_name",
+        "field_key": "Middle name_2",
+        "label": "Middle name",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "person.last_name",
+        "field_key": "Last name_2",
+        "label": "Last name",
+        "status": "new",
+        "value": "Lindqvist"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.preference_for_being_addressed",
+        "field_key": "Preference for being addressed_2",
+        "label": "Preference for being addressed",
+        "status": "new",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.other_names_they_re_known_by",
+        "field_key": "Other names theyre known by_2",
+        "label": "Other names they’re known by",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.relationship_with_employer",
+        "field_key": "Relationship with employer",
+        "label": "Relationship with employer",
+        "status": "new",
+        "value": "Director"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.other",
+        "field_key": "Other_2",
+        "label": "Other",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": "avery@kootenayriversidearts.ca",
+        "fact_key": "person.email",
+        "field_key": "Email address_3",
+        "label": "Email address",
+        "status": "same",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "accepted": true,
+        "existing_value": "250-352-4417",
+        "fact_key": "person.phone",
+        "field_key": "Telephone number_3",
+        "label": "Telephone number",
+        "status": "same",
+        "value": "250-352-4417"
+      },
+      {
+        "accepted": true,
+        "existing_value": "412 Victoria Street",
+        "fact_key": "address.street",
+        "field_key": "Street address_3",
+        "label": "Street address",
+        "status": "same",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.apartment_suite_unit_floor_etc",
+        "field_key": "Apartment suite unit floor etc_3",
+        "label": "Apartment, suite, unit, floor etc.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.city",
+        "field_key": "City_3",
+        "label": "City",
+        "status": "new",
+        "value": "Nelson"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.province",
+        "field_key": "ProvinceTerritoryState_3",
+        "label": "Province/Territory/State",
+        "status": "new",
+        "value": "BC"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.country",
+        "field_key": "Country_3",
+        "label": "Country",
+        "status": "new",
+        "value": "Canada"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.postal_code",
+        "field_key": "Postal Code_3",
+        "label": "Postal Code",
+        "status": "new",
+        "value": "V1L 4K5"
+      },
+      {
+        "accepted": true,
+        "existing_value": "412 Victoria Street",
+        "fact_key": "address.street",
+        "field_key": "Street address_4",
+        "label": "Street address",
+        "status": "same",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.apartment_suite_unit_floor_etc",
+        "field_key": "Apartment suite unit floor etc_4",
+        "label": "Apartment, suite, unit, floor etc.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.city",
+        "field_key": "City_4",
+        "label": "City",
+        "status": "new",
+        "value": "Nelson"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.province",
+        "field_key": "ProvinceTerritoryState_4",
+        "label": "Province/Territory/State",
+        "status": "new",
+        "value": "BC"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.country",
+        "field_key": "Country_4",
+        "label": "Country",
+        "status": "new",
+        "value": "Canada"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.postal_code",
+        "field_key": "Postal Code_4",
+        "label": "Postal Code",
+        "status": "new",
+        "value": "V1L 4K5"
+      },
+      {
+        "accepted": true,
+        "existing_value": "412 Victoria Street",
+        "fact_key": "address.street",
+        "field_key": "Street address_5",
+        "label": "Street address",
+        "status": "same",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.apartment_suite_unit_floor_etc",
+        "field_key": "Apartment suite unit floor etc_5",
+        "label": "Apartment, suite, unit, floor etc.",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.city",
+        "field_key": "City_5",
+        "label": "City",
+        "status": "new",
+        "value": "Nelson"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.province",
+        "field_key": "ProvinceTerritoryState_5",
+        "label": "Province/Territory/State",
+        "status": "new",
+        "value": "BC"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.country",
+        "field_key": "Country_5",
+        "label": "Country",
+        "status": "new",
+        "value": "Canada"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.postal_code",
+        "field_key": "Postal Code_5",
+        "label": "Postal Code",
+        "status": "new",
+        "value": "V1L 4K5"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.working_with_children",
+        "field_key": "Working with children?",
+        "label": "Working with children?",
+        "status": "new",
+        "value": "Yes"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.describe_the_services_provided_by_the_talent_agency",
+        "field_key": "Describe the services provided by the talent agency",
+        "label": "Describe the services provided by the talent agency:",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.title",
+        "field_key": "Title",
+        "label": "Title",
+        "status": "new",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.application_signed_date",
+        "field_key": "Application signed date",
+        "label": "Application signed date",
+        "status": "new",
+        "value": "2026-09-26"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.director_officer_or_partner_name",
+        "field_key": "Director, officer or partner name",
+        "label": "Director, officer or partner name",
+        "status": "new",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.director_officer_or_partner_name_location_1",
+        "field_key": "Director, officer or partner name location 1",
+        "label": "Director, officer or partner name location 1",
+        "status": "new",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.talent_agency_name",
+        "field_key": "Talent agency name 1",
+        "label": "Talent agency name",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.application_date",
+        "field_key": "Application date 1",
+        "label": "Application date",
+        "status": "new",
+        "value": "2026-09-26"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.director_officer_or_partner_name_location_2",
+        "field_key": "Director, officer or partner name location 2",
+        "label": "Director, officer or partner name location 2",
+        "status": "new",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.declaration_date",
+        "field_key": "Declaration date 1",
+        "label": "Declaration date",
+        "status": "new",
+        "value": "2026-09-26"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.print_name_of_officer_director_partner_or_other",
+        "field_key": "Print name of Officer Director Partner or other",
+        "label": "Print name of Officer, Director, Partner or other",
+        "status": "new",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.talent_agent_name",
+        "field_key": "Talent agent name",
+        "label": "Talent agent name",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.talent_agent_location",
+        "field_key": "Talent agent location",
+        "label": "Talent agent location",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.talent_agency_name",
+        "field_key": "Talent agency name 2",
+        "label": "Talent agency name",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.application_date",
+        "field_key": "Application date 2",
+        "label": "Application date",
+        "status": "new",
+        "value": "2026-09-26"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.talent_agent_location_2",
+        "field_key": "Talent agent location 2",
+        "label": "Talent agent location 2",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.declaration_date",
+        "field_key": "Declaration date 2",
+        "label": "Declaration date",
+        "status": "new",
+        "value": "2026-09-26"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.print_name_of_talent_agent",
+        "field_key": "Print name of Talent Agent",
+        "label": "Print name of Talent Agent",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      }
+    ],
+    "rejected": [],
+    "reviewed": true
+  },
+  "source": "corpus/out/bc-es-talent-agency-filled.pdf"
+}

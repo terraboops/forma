@@ -1,0 +1,101 @@
+[
+  {
+    "form": "bc-coop-annual-report",
+    "ruler": "page art",
+    "vector_rules": 10,
+    "matched": 7,
+    "extra": 5,
+    "scan_miss": 3,
+    "vector_phantom": 0
+  },
+  {
+    "form": "bc-coop-director-change",
+    "ruler": "page art",
+    "vector_rules": 18,
+    "matched": 16,
+    "extra": 4,
+    "scan_miss": 2,
+    "vector_phantom": 0
+  },
+  {
+    "form": "bc-name-request",
+    "ruler": "page art",
+    "vector_rules": 2,
+    "matched": 2,
+    "extra": 0,
+    "scan_miss": 0,
+    "vector_phantom": 0
+  },
+  {
+    "form": "rc1-e",
+    "ruler": "fillable twin",
+    "vector_rules": 2,
+    "matched": 2,
+    "extra": 2,
+    "scan_miss": 0,
+    "vector_phantom": 0
+  },
+  {
+    "form": "rdck-redi-guide",
+    "ruler": "page art",
+    "vector_rules": 2,
+    "matched": 2,
+    "extra": 0,
+    "scan_miss": 0,
+    "vector_phantom": 0
+  },
+  {
+    "form": "t1044-e",
+    "ruler": "fillable twin",
+    "vector_rules": 69,
+    "matched": 59,
+    "extra": 8,
+    "scan_miss": 9,
+    "vector_phantom": 1
+  },
+  {
+    "form": "t1235-e",
+    "ruler": "page art",
+    "vector_rules": 10,
+    "matched": 0,
+    "extra": 1,
+    "scan_miss": 0,
+    "vector_phantom": 10
+  },
+  {
+    "form": "t1236-e",
+    "ruler": "page art",
+    "vector_rules": 73,
+    "matched": 46,
+    "extra": 30,
+    "scan_miss": 26,
+    "vector_phantom": 1
+  },
+  {
+    "form": "t2-e",
+    "ruler": "fillable twin",
+    "vector_rules": 41,
+    "matched": 37,
+    "extra": 13,
+    "scan_miss": 0,
+    "vector_phantom": 4
+  },
+  {
+    "form": "t3010-24e",
+    "ruler": "page art",
+    "vector_rules": 20,
+    "matched": 16,
+    "extra": 6,
+    "scan_miss": 3,
+    "vector_phantom": 1
+  },
+  {
+    "form": "victoria-foundation-guidelines",
+    "ruler": "page art",
+    "vector_rules": 2,
+    "matched": 0,
+    "extra": 6,
+    "scan_miss": 2,
+    "vector_phantom": 0
+  }
+]

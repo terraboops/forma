@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Form embedded in itself</title></head>
+<body>
+  <!-- A custom-widget iframe whose src resolves back to this very page, which
+       is what RDCK's community development application does. The browser
+       loads a second complete copy of the form inside the first. -->
+  <form action="/apply" method="post">
+    <label for="org">Organization</label>
+    <input id="org" name="org" type="text">
+    <label for="contact">Contact</label>
+    <input id="contact" name="contact" type="text">
+    <label for="amount">Amount requested</label>
+    <input id="amount" name="amount" type="text">
+  </form>
+  <iframe src="self_embed.html" title="widget" width="300" height="120"></iframe>
+</body>
+</html>

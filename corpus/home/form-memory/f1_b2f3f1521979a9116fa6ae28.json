@@ -1,0 +1,25 @@
+{
+  "channel": "web",
+  "created": 1790785526.674885,
+  "field_keys": [
+    "s",
+    "url"
+  ],
+  "fills": 1,
+  "fingerprint": "f1_b2f3f1521979a9116fa6ae28",
+  "geometry": [],
+  "mappings": {
+    "s": {
+      "fact_key": "form.search",
+      "hits": 1,
+      "label": "Search",
+      "updated": 1790785526.6842508
+    }
+  },
+  "name": "2026 Social and Community Development Grant Application Form | City of Kamloops",
+  "schema": 1,
+  "sources": [
+    "file://corpus/web/kamloops-scd-grant.html"
+  ],
+  "updated": 1790785526.684253
+}

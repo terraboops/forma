@@ -1,0 +1,81 @@
+{
+  "channel": "web",
+  "created": 1790785439.3124459,
+  "field_keys": [
+    "q36_whatBursary[]",
+    "q36_whatBursary[]#1",
+    "q36_whatBursary[]#2",
+    "q36_whatBursary[]#3",
+    "q36_whatBursary[]#4",
+    "q36_whatBursary[]#5",
+    "q7_ageEligibility7",
+    "q21_title21",
+    "q22_title22",
+    "q23_title23",
+    "q9_whatIs",
+    "q33_whatIs33",
+    "q24_title24",
+    "q77_areYou77",
+    "q62_didYou",
+    "q65_areYou",
+    "q67_doYou",
+    "q69_haveYou",
+    "q71_areYou71",
+    "q73_areYou73",
+    "q75_areYou75",
+    "q58_areYou58",
+    "q25_title25",
+    "q26_title26",
+    "q27_title27",
+    "q79_areYou79",
+    "q81_areYou81",
+    "website"
+  ],
+  "fills": 1,
+  "fingerprint": "f1_2a8ab4533504eb9c7593a11b",
+  "geometry": [],
+  "mappings": {
+    "q36_whatBursary[]": {
+      "fact_key": "form.college_bursaries_fe_advance_learner_loan_and_19",
+      "hits": 1,
+      "label": "College Bursaries (FE, Advance Learner Loan and 19+)",
+      "updated": 1790785439.3166761
+    },
+    "q36_whatBursary[]#1": {
+      "fact_key": "form.work_placement_support_application",
+      "hits": 1,
+      "label": "Work Placement Support Application",
+      "updated": 1790785439.320092
+    },
+    "q36_whatBursary[]#2": {
+      "fact_key": "form.higher_level_skills_progression_bursary",
+      "hits": 1,
+      "label": "Higher Level Skills Progression Bursary",
+      "updated": 1790785439.323765
+    },
+    "q36_whatBursary[]#3": {
+      "fact_key": "form.higher_level_skills_travel_bursary",
+      "hits": 1,
+      "label": "Higher Level Skills Travel Bursary",
+      "updated": 1790785439.327134
+    },
+    "q36_whatBursary[]#4": {
+      "fact_key": "form.higher_level_skills_hardship_fund",
+      "hits": 1,
+      "label": "Higher Level Skills Hardship Fund",
+      "updated": 1790785439.330366
+    },
+    "q36_whatBursary[]#5": {
+      "fact_key": "form.the_grand_prix_trust",
+      "hits": 1,
+      "label": "The Grand Prix Trust",
+      "updated": 1790785439.3335721
+    }
+  },
+  "name": "Bursary Application 2026/27",
+  "schema": 1,
+  "sources": [
+    "https://form.jotform.com/221434387839061"
+  ],
+  "updated": 1790785439.333573
+}

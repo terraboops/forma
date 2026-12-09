@@ -1,0 +1,222 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_b687e5bd7fbfaaa48c8b69b1",
+  "source": "corpus/mutation/rdck-redi-guide-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/rdck-redi-guide-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/rdck-redi-guide-scan-150.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "p1_slot",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p1_slot_2",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_3",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_4",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "guide",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "do",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "get_help",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "about",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot_5",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "can_apply",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "grants_coordinator_soon_possible_your_primary",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "do_2",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "apply_and_what_s_the_deadline",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "recurring_contractual_obligations",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "p2_slot",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_2",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot_3",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "applications_submitted_through_the_online",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "staff_receive_farge_volume_of_are",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "criteria",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "at_the",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "projects",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "or",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "costs",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "aren_t_eligible",
+        "read_back": false,
+        "value": false
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 25,
+      "fingerprint": "g1_b687e5bd7fbfaaa48c8b69b1",
+      "source": "corpus/mutation/rdck-redi-guide-scan-150.pdf",
+      "title": "rdck-redi-guide-scan-150"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {
+      "p1_slot": {
+        "changed": true,
+        "changed_pixels": 6173,
+        "key": "p1_slot",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          62.7,
+          705.2,
+          220.5,
+          721.2
+        ],
+        "similarity": 1.0
+      },
+      "recurring_contractual_obligations": {
+        "changed": true,
+        "changed_pixels": 6170,
+        "key": "recurring_contractual_obligations",
+        "legible": true,
+        "ocr_ink_only": "Kootenay Riverside Arts Society |",
+        "ocr_raw": "Kootenay Riverside Arts Society |",
+        "ocr_text": "Kootenay Riverside Arts Society |",
+        "ok": true,
+        "overprint": 0.0,
+        "overprinted": false,
+        "rect": [
+          62.7,
+          704.9,
+          220.5,
+          720.9
+        ],
+        "similarity": 1.0
+      }
+    },
+    "skipped": [],
+    "sources": {
+      "about": "interview",
+      "applications_submitted_through_the_online": "interview",
+      "apply_and_what_s_the_deadline": "interview",
+      "aren_t_eligible": "interview",
+      "at_the": "interview",
+      "can_apply": "interview",
+      "costs": "interview",
+      "criteria": "interview",
+      "do": "interview",
+      "do_2": "interview",
+      "get_help": "interview",
+      "grants_coordinator_soon_possible_your_primary": "interview",
+      "guide": "interview",
+      "or": "interview",
+      "p1_slot": "interview",
+      "p1_slot_2": "interview",
+      "p1_slot_3": "interview",
+      "p1_slot_4": "interview",
+      "p1_slot_5": "interview",
+      "p2_slot": "interview",
+      "p2_slot_2": "interview",
+      "p2_slot_3": "interview",
+      "projects": "interview",
+      "recurring_contractual_obligations": "interview",
+      "staff_receive_farge_volume_of_are": "interview"
+    },
+    "submitted": true,
+    "warnings": []
+  }
+}

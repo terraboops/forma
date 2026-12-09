@@ -1,0 +1,258 @@
+{
+  "channel": "pdf",
+  "created": 1790573934.81309,
+  "field_keys": [
+    "form1[0].#pageSet[0].Page1[0].ClearData_EN[0]",
+    "form1[0].#pageSet[0].Page1[1].ClearData_EN[0]",
+    "form1[0].Page2[0].NameAddress_subform[0].Taxpayer[0]",
+    "form1[0].Page2[0].NameAddress_subform[0].MailingAddress[0]",
+    "form1[0].Page2[0].NameAddress_subform[0].City[0]",
+    "form1[0].Page2[0].NameAddress_subform[0].ProvStateTerr[0]",
+    "form1[0].Page2[0].NameAddress_subform[0].ID_PostalCode[0]",
+    "form1[0].Page2[0].NameAddress_subform[0].Country[0]",
+    "form1[0].Page2[0].AcctNumber_subform[0].SIN_subform[0].SIN_Comb[0].SIN[0]",
+    "form1[0].Page2[0].AcctNumber_subform[0].Employer_subform[0].Employer_AcctNum[0].Account_Number_RT1[0]",
+    "form1[0].Page2[0].AcctNumber_subform[0].Employer_subform[0].Employer_AcctNum[0].Account_Number_RT[0]",
+    "form1[0].Page2[0].AcctNumber_subform[0].Employer_subform[0].Employer_AcctNum[0].Account_Number_RT2[0]",
+    "form1[0].Page2[0].AcctNumber_subform[0].GST_subform[0].GSTHST_registrant[0].Account_Number_RT1[0]",
+    "form1[0].Page2[0].AcctNumber_subform[0].GST_subform[0].GSTHST_registrant[0].Account_Number_RT[0]",
+    "form1[0].Page2[0].AcctNumber_subform[0].GST_subform[0].GSTHST_registrant[0].Account_Number_RT2[0]",
+    "form1[0].Page2[0].AcctNumber_subform[0].Corp_subform[0].GSTHST_AcctNum[0].Account_Number_RT1[0]",
+    "form1[0].Page2[0].AcctNumber_subform[0].Corp_subform[0].GSTHST_AcctNum[0].Account_Number_RT[0]",
+    "form1[0].Page2[0].AcctNumber_subform[0].Corp_subform[0].GSTHST_AcctNum[0].Account_Number_RT2[0]",
+    "form1[0].Page2[0].AcctNumber_subform[0].OtherAcctNumber[0]",
+    "form1[0].Page2[0].Telephone_subform[0].HomePhoneNumber_group[0].Home[0]",
+    "form1[0].Page2[0].Telephone_subform[0].WorkPhoneNumber_group[0].Work[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section1[0].PenaltyWaiver[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section1[0].Penalty[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section1[0].InterestWaiver[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section1[0].Interest[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].Error_chk[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].Disaster_chk[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].Delay_chk[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].Death_chk[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].Hardship_chk[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].Disturbance_chk[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].Other_chk[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].OtherSpecify1[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].OtherSpecify2[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].TaxationYear[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].PayPeriods[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].ReportingPeriods[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].PeriodInvolved[0]",
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section4[0].RadioButtonGroup[0]",
+    "form1[0].#pageSet[0].Page1[2].ClearData_EN[0]",
+    "form1[0].Page3[0].Describe_group[0].Describe[0]",
+    "form1[0].Page3[0].Section_3_sf[0].NameofRep[0]",
+    "form1[0].Page3[0].Section_3_sf[0].Title[0]",
+    "form1[0].Page3[0].Section_3_sf[0].NameofFirm[0]",
+    "form1[0].Page3[0].Section_3_sf[0].Address[0]",
+    "form1[0].Page3[0].Section_3_sf[0].Home_PhoneNumber_group[0].Home[0]",
+    "form1[0].Page3[0].Section_3_sf[0].Business_PhoneNumber_group[0].Home[1]",
+    "form1[0].Page3[0].Section_3_sf[0].Date_Comb[0].SignDate[0]",
+    "form1[0].#pageSet[0].Page1[3].ClearData_EN[0]"
+  ],
+  "fills": 0,
+  "fingerprint": "f1_d12ee208ea4cece20bd66887",
+  "geometry": [],
+  "mappings": {
+    "form1[0].#pageSet[0].Page1[0].ClearData_EN[0]": {
+      "fact_key": "form.clear_data",
+      "hits": 1,
+      "label": "Clear Data",
+      "updated": 1790573934.813091
+    },
+    "form1[0].#pageSet[0].Page1[1].ClearData_EN[0]": {
+      "fact_key": "form.clear_data",
+      "hits": 1,
+      "label": "Clear Data",
+      "updated": 1790573934.814068
+    },
+    "form1[0].#pageSet[0].Page1[2].ClearData_EN[0]": {
+      "fact_key": "form.clear_data",
+      "hits": 1,
+      "label": "Clear Data",
+      "updated": 1790573934.839524
+    },
+    "form1[0].#pageSet[0].Page1[3].ClearData_EN[0]": {
+      "fact_key": "form.clear_data",
+      "hits": 1,
+      "label": "Clear Data",
+      "updated": 1790573934.853326
+    },
+    "form1[0].Page2[0].AcctNumber_subform[0].Corp_subform[0].GSTHST_AcctNum[0].Account_Number_RT1[0]": {
+      "fact_key": "form.first_9_digits_of_the_corporation_account_number",
+      "hits": 1,
+      "label": "First 9 digits of the corporation account number.",
+      "updated": 1790573934.8237598
+    },
+    "form1[0].Page2[0].AcctNumber_subform[0].Employer_subform[0].Employer_AcctNum[0].Account_Number_RT1[0]": {
+      "fact_key": "form.first_9_digits_of_the_employer_account_number",
+      "hits": 1,
+      "label": "First 9 digits of the employer account number.",
+      "updated": 1790573934.821578
+    },
+    "form1[0].Page2[0].AcctNumber_subform[0].GST_subform[0].GSTHST_registrant[0].Account_Number_RT1[0]": {
+      "fact_key": "form.first_9_digits_of_the_gst_hst_registrant_account_number",
+      "hits": 1,
+      "label": "First 9 digits of the GST/HST registrant account number.",
+      "updated": 1790573934.822648
+    },
+    "form1[0].Page2[0].AcctNumber_subform[0].OtherAcctNumber[0]": {
+      "fact_key": "form.other_account_number_type_of_return_etcetera",
+      "hits": 1,
+      "label": "Other: account number, type of return, etcetera.",
+      "updated": 1790573934.825003
+    },
+    "form1[0].Page2[0].AcctNumber_subform[0].SIN_subform[0].SIN_Comb[0].SIN[0]": {
+      "fact_key": "form.individual._social_insurance_number._9_digits",
+      "hits": 1,
+      "label": "Individual. Social insurance number. 9 digits.",
+      "updated": 1790573934.820537
+    },
+    "form1[0].Page2[0].NameAddress_subform[0].City[0]": {
+      "fact_key": "form.taxpayer_s_mailing_address._city",
+      "hits": 1,
+      "label": "Taxpayer's mailing address. City.",
+      "updated": 1790573934.8167648
+    },
+    "form1[0].Page2[0].NameAddress_subform[0].Country[0]": {
+      "fact_key": "form.taxpayer_s_mailing_address._country_if_other_than_canada",
+      "hits": 1,
+      "label": "Taxpayer's mailing address. Country, if other than Canada.",
+      "updated": 1790573934.819513
+    },
+    "form1[0].Page2[0].NameAddress_subform[0].ID_PostalCode[0]": {
+      "fact_key": "form.taxpayer_s_mailing_address._postal_code_6_characters_or_zip_code_5_digits",
+      "hits": 1,
+      "label": "Taxpayer's mailing address. Postal code, 6 characters or zip code, 5 digits.",
+      "updated": 1790573934.818502
+    },
+    "form1[0].Page2[0].NameAddress_subform[0].MailingAddress[0]": {
+      "fact_key": "form.taxpayer_s_mailing_address",
+      "hits": 1,
+      "label": "Taxpayer's mailing address.",
+      "updated": 1790573934.815799
+    },
+    "form1[0].Page2[0].NameAddress_subform[0].ProvStateTerr[0]": {
+      "fact_key": "form.taxpayer_s_mailing_address._province_territory_or_state",
+      "hits": 1,
+      "label": "Taxpayer's mailing address. Province, territory or state.",
+      "updated": 1790573934.817633
+    },
+    "form1[0].Page2[0].NameAddress_subform[0].Taxpayer[0]": {
+      "fact_key": "form.taxpayer_name",
+      "hits": 1,
+      "label": "Taxpayer name.",
+      "updated": 1790573934.814935
+    },
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section1[0].Interest[0]": {
+      "fact_key": "form.interest_relief._specify_type_of_interest_and_amount_if_known",
+      "hits": 1,
+      "label": "Interest relief. Specify type of interest and amount, if known.",
+      "updated": 1790573934.8299232
+    },
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section1[0].Penalty[0]": {
+      "fact_key": "form.penalty_relief._specify_type_of_penalty_and_amount_if_known",
+      "hits": 1,
+      "label": "Penalty relief. Specify type of penalty and amount, if known.",
+      "updated": 1790573934.828598
+    },
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].OtherSpecify1[0]": {
+      "fact_key": "form.other_circumstances._specify",
+      "hits": 1,
+      "label": "Other circumstances. Specify.",
+      "updated": 1790573934.8314
+    },
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section2[0].OtherSpecify2[0]": {
+      "fact_key": "form.other_circumstances._specify._continued",
+      "hits": 1,
+      "label": "Other circumstances. Specify. Continued.",
+      "updated": 1790573934.832611
+    },
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].PayPeriods[0]": {
+      "fact_key": "form.years_s_period_s_involved._employers_indicate_the_pay_period_s_or_type_of_information_return_involved",
+      "hits": 1,
+      "label": "Years(s)/period(s) involved. Employers: indicate the pay period(s) or type of information return involved.",
+      "updated": 1790573934.835422
+    },
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].PeriodInvolved[0]": {
+      "fact_key": "form.years_s_period_s_involved._others_indicate_period_s_year_s_involved",
+      "hits": 1,
+      "label": "Years(s)/period(s) involved. Others: indicate period(s)/year(s) involved.",
+      "updated": 1790573934.838162
+    },
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].ReportingPeriods[0]": {
+      "fact_key": "form.years_s_period_s_involved._gst_hst_registrants_indicate_the_reporting_period_s_involved",
+      "hits": 1,
+      "label": "Years(s)/period(s) involved. GST/HST registrants: indicate the reporting period(s) involved.",
+      "updated": 1790573934.8367622
+    },
+    "form1[0].Page2[0].Section2_subform[0].Sub_Section3[0].TaxationYear[0]": {
+      "fact_key": "form.years_s_period_s_involved._individuals_corporations_indicate_the_taxation_year_s_taxation_year-end_s",
+      "hits": 1,
+      "label": "Years(s)/period(s) involved. Individuals/corporations: indicate the taxation year(s)/taxation year-end(s).",
+      "updated": 1790573934.833892
+    },
+    "form1[0].Page2[0].Telephone_subform[0].HomePhoneNumber_group[0].Home[0]": {
+      "fact_key": "form.home_telephone_number._10_digits_for_a_north_american_telephone_number_or_up_to_15_digits_for_an_international_number",
+      "hits": 1,
+      "label": "Home telephone number. 10 digits for a North American telephone number or up to 15 digits for an international number.",
+      "updated": 1790573934.8262882
+    },
+    "form1[0].Page2[0].Telephone_subform[0].WorkPhoneNumber_group[0].Work[0]": {
+      "fact_key": "form.work_telephone_number._10_digits_for_a_north_american_telephone_number_or_up_to_15_digits_for_an_international_number",
+      "hits": 1,
+      "label": "Work telephone number. 10 digits for a North American telephone number or up to 15 digits for an international number.",
+      "updated": 1790573934.8274
+    },
+    "form1[0].Page3[0].Describe_group[0].Describe[0]": {
+      "fact_key": "form.first_review_describe_all_the_circumstances_and_facts_supporting_your_request_for_relief_from_penalties_and_interest._explain_how_the_circumstances_prevented_you_from_meeting_your_tax_obligations._pr",
+      "hits": 1,
+      "label": "First review: Describe all the circumstances and facts supporting your request for relief from penalties and interest. Explain how the circumstances prevented you from meeting your tax obligations. Pr",
+      "updated": 1790573934.8412
+    },
+    "form1[0].Page3[0].Section_3_sf[0].Address[0]": {
+      "fact_key": "form.representative_s_address",
+      "hits": 1,
+      "label": "Representative's address.",
+      "updated": 1790573934.8481548
+    },
+    "form1[0].Page3[0].Section_3_sf[0].Business_PhoneNumber_group[0].Home[1]": {
+      "fact_key": "form.business_telephone_number._10_digits_for_a_north_american_telephone_number_or_up_to_15_digits_for_an_international_number",
+      "hits": 1,
+      "label": "Business telephone number. 10 digits for a North American telephone number or up to 15 digits for an international number.",
+      "updated": 1790573934.851528
+    },
+    "form1[0].Page3[0].Section_3_sf[0].Home_PhoneNumber_group[0].Home[0]": {
+      "fact_key": "form.home_telephone_number._10_digits_for_a_north_american_telephone_number_or_up_to_15_digits_for_an_international_number",
+      "hits": 1,
+      "label": "Home telephone number. 10 digits for a North American telephone number or up to 15 digits for an international number.",
+      "updated": 1790573934.84967
+    },
+    "form1[0].Page3[0].Section_3_sf[0].NameofFirm[0]": {
+      "fact_key": "form.representative_s_firm_if_applicable",
+      "hits": 1,
+      "label": "Representative's firm (if applicable).",
+      "updated": 1790573934.846266
+    },
+    "form1[0].Page3[0].Section_3_sf[0].NameofRep[0]": {
+      "fact_key": "form.name_of_taxpayer_or_representative",
+      "hits": 1,
+      "label": "Name of taxpayer or representative.",
+      "updated": 1790573934.842658
+    },
+    "form1[0].Page3[0].Section_3_sf[0].Title[0]": {
+      "fact_key": "form.title_of_representative_if_applicable",
+      "hits": 1,
+      "label": "Title of representative (if applicable).",
+      "updated": 1790573934.844317
+    }
+  },
+  "name": "Request for Taxpayer Relief – Cancel or Waive Penalties or Interest",
+  "schema": 1,
+  "sources": [
+    "corpus/out/rc4288-fill-filled.pdf"
+  ],
+  "updated": 1790573934.853963
+}

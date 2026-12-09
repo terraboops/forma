@@ -1,0 +1,129 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Awkward form</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem; }
+  .row { margin: .8rem 0; position: relative; }
+  /* a sticky banner that sits ON TOP of the first input, as real sites do */
+  .cover { position: absolute; inset: 0; z-index: 5; }
+  /* styled radios: the real input is underneath the drawn one */
+  .choice input { position: absolute; opacity: .01; pointer-events: none; }
+  .choice label { border: 1px solid #888; padding: .2rem .6rem; cursor: pointer; }
+  #step2 { display: none; }
+</style>
+
+<div class="row">
+  <label for="covered">Organisation</label>
+  <input id="covered" name="organisation">
+  <span class="cover"></span>
+</div>
+
+<div class="row">
+  <label for="participants">Participants</label>
+  <input id="participants" name="participants" type="number">
+</div>
+
+<div class="row">
+  <label for="phone">Phone</label>
+  <input id="phone" name="phone" type="tel">
+</div>
+
+<!-- A builder that advertises the shape only in an attribute, and rewrites
+     anything else to fit it (the RDCK extension request does exactly this). -->
+<div class="row">
+  <label for="projectNumber">Project Number</label>
+  <input id="projectNumber" name="projectNumber" type="text"
+         data-masked="true" maskvalue="#[#][#]-2025">
+</div>
+
+<!-- a section the form reveals only when the box above is ticked: the
+     commonest shape on the web corpus, and the reason 150 of its refusals
+     are "hidden by the form's own conditions" -->
+<div class="row" id="extra_row" style="display:none">
+  <label for="extra_detail">Details of the licensed area</label>
+  <input id="extra_detail" name="extra_detail" type="text">
+</div>
+
+
+<div class="row choice">
+  <span>Request type</span>
+  <input type="radio" id="req_scope" name="request" value="Change of scope">
+  <label for="req_scope">Change of scope</label>
+  <input type="radio" id="req_ext" name="request" value="Extension">
+  <label for="req_ext">Extension</label>
+</div>
+
+<div class="row choice">
+  <input type="checkbox" id="agree" name="agree">
+  <label for="agree">I agree</label>
+</div>
+
+<!-- a drawn combobox, the way a design system ships one: a button that opens
+     a listbox somewhere else in the DOM -->
+<div class="row">
+  <span id="stream_label">Funding stream</span>
+  <div id="stream" role="combobox" tabindex="0" aria-labelledby="stream_label"
+       aria-controls="stream_list" aria-expanded="false">Choose a stream</div>
+  <ul id="stream_list" role="listbox" hidden>
+    <li role="option" data-value="arts">Community Arts</li>
+    <li role="option" data-value="heritage">Heritage</li>
+    <li role="option" data-value="recreation">Recreation</li>
+  </ul>
+  <input type="hidden" id="stream_value" name="stream_value">
+</div>
+
+<!-- a contenteditable box, as rich-text editors use -->
+<div class="row">
+  <span id="summary_label">Project summary</span>
+  <div id="summary" contenteditable="true" aria-labelledby="summary_label"
+       style="border:1px solid #888;min-height:2.5rem;padding:.3rem"></div>
+</div>
+
+<div id="step2">
+  <div class="row">
+    <label for="later">Budget notes</label>
+    <input id="later" name="later">
+  </div>
+</div>
+
+<script>
+  // the combobox behaves like every drawn dropdown: click opens the listbox,
+  // clicking an option closes it and records the choice
+  const combo = document.getElementById('stream');
+  const list = document.getElementById('stream_list');
+  combo.addEventListener('click', () => {
+    const open = !list.hidden;
+    list.hidden = open;
+    combo.setAttribute('aria-expanded', String(!open));
+  });
+  list.querySelectorAll('[role="option"]').forEach(opt => {
+    opt.addEventListener('click', () => {
+      list.querySelectorAll('[role="option"]').forEach(o => o.setAttribute('aria-selected', 'false'));
+      opt.setAttribute('aria-selected', 'true');
+      combo.textContent = opt.textContent;
+      document.getElementById('stream_value').value = opt.dataset.value;
+      list.hidden = true;
+      combo.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // A phone mask, the way form builders ship one: it rewrites what you type.
+  const phone = document.getElementById('phone');
+  phone.addEventListener('change', () => {
+    const d = phone.value.replace(/\D/g, '');
+    if (d.length === 10) phone.value = `(${d.slice(0,3)}) ${d.slice(3,6)}-${d.slice(6)}`;
+  });
+</script>
+<script>
+  // bound after the page has parsed: the gate lives further down
+  document.addEventListener('DOMContentLoaded', function () {
+    var gate = document.getElementById('agree');
+    function syncExtra() {
+      document.getElementById('extra_row').style.display =
+        gate.checked ? '' : 'none';
+    }
+    gate.addEventListener('change', syncExtra);
+    gate.addEventListener('click', syncExtra);
+    document.addEventListener('click', syncExtra, true);
+  });
+</script>

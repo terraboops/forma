@@ -1,0 +1,241 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_107332642ea5ad107b4b94f7",
+  "source": "https://form.jotform.com/SWCFoundation/2026-2027-mini-grant-application",
+  "summary": {
+    "commit": {
+      "submitted": false,
+      "url": "https://form.jotform.com/SWCFoundation/2026-2027-mini-grant-application"
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "q9_projectCoordinator",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "q12_projectCoordinators",
+        "read_back": "avery@kootenayriversidearts.ca",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "key": "q76_secondaryContacts",
+        "read_back": "avery@kootenayriversidearts.ca",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "key": "q50_nameOf50",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "q48_isThis",
+        "read_back": "Yes (If approved, verification of Charter required)",
+        "value": "Yes (If approved, verification of Charter required)"
+      },
+      {
+        "key": "q80_projectDirector80",
+        "read_back": "Avery Lindqvist",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "key": "q81_emailOf",
+        "read_back": "grants@kootenayriversidearts.ca",
+        "value": "grants@kootenayriversidearts.ca"
+      },
+      {
+        "key": "q8_projectName",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "q51_typeOf[]",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q51_typeOf[]#9",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q51_typeOf[]#10",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q51_typeOf[]#11",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q51_typeOf[]#12",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q51_typeOf[]#13",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q51_typeOf[]#14",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q51_typeOf[other]",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q51_typeOf[other]#16",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "file",
+        "read_back": 1,
+        "value": "corpus/attachments/budget.pdf"
+      },
+      {
+        "key": "q56_pleaseProvide56",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "q52_requestedAmount",
+        "read_back": "1500",
+        "value": "1500"
+      },
+      {
+        "key": "q53_projectStart[month]",
+        "read_back": "09",
+        "value": "09"
+      },
+      {
+        "key": "q53_projectStart[day]",
+        "read_back": "26",
+        "value": "26"
+      },
+      {
+        "key": "q53_projectStart[year]",
+        "read_back": "2026",
+        "value": "2026"
+      },
+      {
+        "key": "q54_projectEnd[month]",
+        "read_back": "09",
+        "value": "09"
+      },
+      {
+        "key": "q54_projectEnd[day]",
+        "read_back": "26",
+        "value": "26"
+      },
+      {
+        "key": "q54_projectEnd[year]",
+        "read_back": "2026",
+        "value": "2026"
+      },
+      {
+        "key": "q72_pleaseProvide72",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "q57_whatSpecific57",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "q58_pleaseExplain",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "q59_pleaseProvide",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q60_ifThe",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q69_whatOther",
+        "read_back": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents.",
+        "value": "The Society will present six free winter concerts at the Riverside Hall, reaching an estimated 640 residents."
+      },
+      {
+        "key": "q61_ifThis",
+        "read_back": "Yes",
+        "value": "Yes"
+      },
+      {
+        "key": "q62_ifYes62",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "key": "q64_howWill64",
+        "read_back": "Riverside Winter Concert Series",
+        "value": "Riverside Winter Concert Series"
+      }
+    ],
+    "form": {
+      "channel": "web",
+      "fields": 35,
+      "fingerprint": "f1_107332642ea5ad107b4b94f7",
+      "source": "https://form.jotform.com/SWCFoundation/2026-2027-mini-grant-application",
+      "title": "2026-2027 Mini Grant Application Form"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.011,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "file": "attachment",
+      "q12_projectCoordinators": "interview",
+      "q48_isThis": "interview",
+      "q50_nameOf50": "interview",
+      "q51_typeOf[]": "interview",
+      "q51_typeOf[]#10": "interview",
+      "q51_typeOf[]#11": "interview",
+      "q51_typeOf[]#12": "interview",
+      "q51_typeOf[]#13": "interview",
+      "q51_typeOf[]#14": "interview",
+      "q51_typeOf[]#9": "interview",
+      "q51_typeOf[other]": "interview",
+      "q51_typeOf[other]#16": "interview",
+      "q52_requestedAmount": "interview",
+      "q53_projectStart[day]": "interview",
+      "q53_projectStart[month]": "interview",
+      "q53_projectStart[year]": "interview",
+      "q54_projectEnd[day]": "interview",
+      "q54_projectEnd[month]": "interview",
+      "q54_projectEnd[year]": "interview",
+      "q56_pleaseProvide56": "interview",
+      "q57_whatSpecific57": "interview",
+      "q58_pleaseExplain": "interview",
+      "q59_pleaseProvide": "interview",
+      "q60_ifThe": "interview",
+      "q61_ifThis": "interview",
+      "q62_ifYes62": "interview",
+      "q64_howWill64": "interview",
+      "q69_whatOther": "interview",
+      "q72_pleaseProvide72": "interview",
+      "q76_secondaryContacts": "interview",
+      "q80_projectDirector80": "interview",
+      "q81_emailOf": "interview",
+      "q8_projectName": "interview",
+      "q9_projectCoordinator": "interview"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

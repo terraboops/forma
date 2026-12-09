@@ -1,0 +1,7 @@
+{
+  "page": "https://demo.formstack.com/forms/contact_us",
+  "widgets": {
+    "https://recorder.jam.dev/capture": "formstack-contact-demo.widget0.html"
+  },
+  "assets": {}
+}

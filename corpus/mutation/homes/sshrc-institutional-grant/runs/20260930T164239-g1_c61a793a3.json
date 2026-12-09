@@ -1,0 +1,39 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_c61a793a348ae2a27404e83c",
+  "source": "corpus/mutation/sshrc-institutional-grant-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/sshrc-institutional-grant-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/sshrc-institutional-grant-scan-150.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "institutional_grant",
+        "read_back": false,
+        "value": false
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 1,
+      "fingerprint": "g1_c61a793a348ae2a27404e83c",
+      "source": "corpus/mutation/sshrc-institutional-grant-scan-150.pdf",
+      "title": "sshrc-institutional-grant-scan-150"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "institutional_grant": "interview"
+    },
+    "submitted": true,
+    "warnings": []
+  }
+}

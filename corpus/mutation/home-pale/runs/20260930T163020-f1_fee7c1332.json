@@ -1,0 +1,396 @@
+{
+  "channel": "pdf",
+  "fingerprint": "f1_fee7c1332127cb4e91ca0711",
+  "source": "corpus/mutation/bc-es-variance-cut.pdf",
+  "summary": {
+    "commit": {
+      "flattened": false,
+      "output": "corpus/mutation/bc-es-variance-cut-filled.pdf",
+      "source": "corpus/mutation/bc-es-variance-cut.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "Renewal Variance",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "New Variance",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "Legal Name Registered in BC",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Carrying on business as (Trade Name)",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Carrying on business as Trade Name",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "Primary address",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "Primary city and province",
+        "read_back": "BC",
+        "value": "BC"
+      },
+      {
+        "key": "Primary Postal Code",
+        "read_back": "V1L 4K5",
+        "value": "V1L 4K5"
+      },
+      {
+        "key": "Mailing address",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "Mailing city and province",
+        "read_back": "BC",
+        "value": "BC"
+      },
+      {
+        "key": "Mailing Postal Code",
+        "read_back": "V1L 4K5",
+        "value": "V1L 4K5"
+      },
+      {
+        "key": "Work site address",
+        "read_back": "412 Victoria Street",
+        "value": "412 Victoria Street"
+      },
+      {
+        "key": "Work site city and province",
+        "read_back": "BC",
+        "value": "BC"
+      },
+      {
+        "key": "Work Site Postal Code",
+        "read_back": "V1L 4K5",
+        "value": "V1L 4K5"
+      },
+      {
+        "key": "Telephone number",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "Fax number",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "Email address",
+        "read_back": "avery@kootenayriversidearts.ca",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "key": "Website",
+        "read_back": "https://kootenayriversidearts.ca",
+        "value": "https://kootenayriversidearts.ca"
+      },
+      {
+        "key": "Email",
+        "read_back": "avery@kootenayriversidearts.ca",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "key": "Telephone",
+        "read_back": "250-352-4417",
+        "value": "250-352-4417"
+      },
+      {
+        "key": "Name",
+        "read_back": "Avery",
+        "value": "Avery"
+      },
+      {
+        "key": "Section 171  paydays",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "Section 40   overtime wages for employees not on a",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "Section 25   special clothing",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "Section 371  number of weeks covered by an",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "Section 33   split shifts",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "Section 34   minimum daily hours",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "Section 64   notice and termination pay requirements for",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "Section 35   maximum hours of work",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "Section 36   hours free from work",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "Time period specified in the definition of temporary layoff",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "Please attach a schedule that shows a proposed shift cycle including proposed work",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "A summary of the proposed changes on the signup sheets",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "The names and job title of every employee who will be affected by the variance",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "Written signature personal phone number and email for employees in support of the variance",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "Length of time",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "key": "State your prior variance case number",
+        "read_back": "S0071882",
+        "value": "S0071882"
+      },
+      {
+        "key": "State your prior variance expiry date",
+        "read_back": "2028-06-30",
+        "value": "2028-06-30"
+      },
+      {
+        "key": "Detailed description",
+        "read_back": "Kootenay Riverside Arts Society",
+        "value": "Kootenay Riverside Arts Society"
+      }
+    ],
+    "form": {
+      "channel": "pdf",
+      "fields": 39,
+      "fingerprint": "f1_fee7c1332127cb4e91ca0711",
+      "source": "corpus/mutation/bc-es-variance-cut.pdf",
+      "title": "bc-es-variance-cut"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {
+      "Carrying on business as (Trade Name)": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Carrying on business as Trade Name": {
+        "ok": false,
+        "page_shows": "Ko",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Detailed description": {
+        "ok": true,
+        "page_shows": "Attach a separate page for additional text Kootenay Riverside Arts Society Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Email": {
+        "ok": true,
+        "page_shows": "______________________ avery@kootenayriversidearts.ca",
+        "wrote": "avery@kootenayriversidearts.ca"
+      },
+      "Email address": {
+        "ok": true,
+        "page_shows": "Email address: avery@kootenayriversidearts.ca",
+        "wrote": "avery@kootenayriversidearts.ca"
+      },
+      "Fax number": {
+        "ok": true,
+        "page_shows": "Fax number: S0071882",
+        "wrote": "S0071882"
+      },
+      "Legal Name Registered in BC": {
+        "ok": true,
+        "page_shows": "Kootenay Riverside Arts Society",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Length of time": {
+        "ok": false,
+        "page_shows": "r employe _______ Kootenay River Kootenay River",
+        "wrote": "Kootenay Riverside Arts Society"
+      },
+      "Mailing Postal Code": {
+        "ok": true,
+        "page_shows": "Postal Code: V1L 4K5",
+        "wrote": "V1L 4K5"
+      },
+      "Mailing address": {
+        "ok": true,
+        "page_shows": "Mailing address: 412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "Mailing city and province": {
+        "ok": true,
+        "page_shows": "City and province: BC",
+        "wrote": "BC"
+      },
+      "Name": {
+        "ok": true,
+        "page_shows": "entative to be contact __________________ Avery",
+        "wrote": "Avery"
+      },
+      "Primary Postal Code": {
+        "ok": true,
+        "page_shows": "Postal Code: V1L 4K5",
+        "wrote": "V1L 4K5"
+      },
+      "Primary address": {
+        "ok": true,
+        "page_shows": "Primary address: 412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "Primary city and province": {
+        "ok": true,
+        "page_shows": "City and province: BC",
+        "wrote": "BC"
+      },
+      "State your prior variance case number": {
+        "ok": true,
+        "page_shows": "__________________ S0071882 S0071882",
+        "wrote": "S0071882"
+      },
+      "State your prior variance expiry date": {
+        "ok": true,
+        "page_shows": "_____________________ 2028-06-30 2028-06-30",
+        "wrote": "2028-06-30"
+      },
+      "Telephone": {
+        "ok": true,
+        "page_shows": "this application: ________________ 250-352-4417",
+        "wrote": "250-352-4417"
+      },
+      "Telephone number": {
+        "ok": true,
+        "page_shows": "Telephone number: 250-352-4417",
+        "wrote": "250-352-4417"
+      },
+      "Website": {
+        "ok": true,
+        "page_shows": "Website: https://kootenayriversidearts.ca",
+        "wrote": "https://kootenayriversidearts.ca"
+      },
+      "Work Site Postal Code": {
+        "ok": true,
+        "page_shows": "V1L 4K5",
+        "wrote": "V1L 4K5"
+      },
+      "Work site address": {
+        "ok": true,
+        "page_shows": "Work site address**: 412 Victoria Street",
+        "wrote": "412 Victoria Street"
+      },
+      "Work site city and province": {
+        "ok": true,
+        "page_shows": "City and province: BC",
+        "wrote": "BC"
+      }
+    },
+    "skipped": [],
+    "sources": {
+      "A summary of the proposed changes on the signup sheets": "interview",
+      "Carrying on business as (Trade Name)": "interview",
+      "Carrying on business as Trade Name": "interview",
+      "Detailed description": "interview",
+      "Email": "interview",
+      "Email address": "interview",
+      "Fax number": "interview",
+      "Legal Name Registered in BC": "interview",
+      "Length of time": "interview",
+      "Mailing Postal Code": "interview",
+      "Mailing address": "interview",
+      "Mailing city and province": "interview",
+      "Name": "interview",
+      "New Variance": "interview",
+      "Please attach a schedule that shows a proposed shift cycle including proposed work": "interview",
+      "Primary Postal Code": "interview",
+      "Primary address": "interview",
+      "Primary city and province": "interview",
+      "Renewal Variance": "interview",
+      "Section 171  paydays": "interview",
+      "Section 25   special clothing": "interview",
+      "Section 33   split shifts": "interview",
+      "Section 34   minimum daily hours": "interview",
+      "Section 35   maximum hours of work": "interview",
+      "Section 36   hours free from work": "interview",
+      "Section 371  number of weeks covered by an": "interview",
+      "Section 40   overtime wages for employees not on a": "interview",
+      "Section 64   notice and termination pay requirements for": "interview",
+      "State your prior variance case number": "interview",
+      "State your prior variance expiry date": "interview",
+      "Telephone": "interview",
+      "Telephone number": "interview",
+      "The names and job title of every employee who will be affected by the variance": "interview",
+      "Time period specified in the definition of temporary layoff": "interview",
+      "Website": "interview",
+      "Work Site Postal Code": "interview",
+      "Work site address": "interview",
+      "Work site city and province": "interview",
+      "Written signature personal phone number and email for employees in support of the variance": "interview"
+    },
+    "submitted": true,
+    "warnings": [
+      {
+        "key": "Carrying on business as Trade Name",
+        "warning": "this field is only 2.2pt tall - the value is stored but will not print legibly"
+      },
+      {
+        "key": "Email",
+        "warning": "shrank text to 9.1pt to fit a 134pt box"
+      },
+      {
+        "key": "Length of time",
+        "warning": "value is too long for this field: 31 characters do not fit a 43pt box even at 6.0pt - check the printed form"
+      }
+    ]
+  }
+}

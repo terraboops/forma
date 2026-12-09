@@ -1,0 +1,26 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Nelson eServices - Permit</title>
+<body style="font:14px system-ui;margin:40px">
+<div id="app">loading…</div>
+<script>
+// A crude but honest stand-in for a portal behind a session cookie: without the
+// cookie you get the login screen, with it you get the form.
+const authed = document.cookie.includes('forma_session=ok');
+document.getElementById('app').innerHTML = authed ? `
+  <h1>Burn Permit Application</h1>
+  <form>
+    <label for="applicant">Applicant name</label>
+    <input id="applicant" name="applicant" type="text" required>
+    <label for="parcel">Parcel number</label>
+    <input id="parcel" name="parcel" type="text" required>
+    <button type="submit">Submit</button>
+  </form>` : `
+  <h1>Sign in</h1>
+  <form>
+    <label for="u">Username</label><input id="u" name="username" type="text">
+    <label for="p">Password</label><input id="p" name="password" type="password">
+    <button type="submit">Log in</button>
+  </form>`;
+</script>
+</body>

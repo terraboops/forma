@@ -1,0 +1,416 @@
+[
+ [
+  "bc-com-amalgamation",
+  "acroform",
+  "chkBCCompany",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "bc-com-amalgamation",
+  "acroform",
+  "chkBCUnlimitedLiabilityCompany",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "bc-com-amalgamation",
+  "acroform",
+  "optNameOfCompany",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "bc-com-director-change",
+  "acroform",
+  "Signature1",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "bc-coop-inspect-request",
+  "acroform",
+  "Signature Field 2",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "bc-es-complaint",
+  "acroform",
+  "Part 1 - No email",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "bc-es-complaint",
+  "acroform",
+  "Part 1 - No telephone",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "bc-es-domestic-worker",
+  "acroform",
+  "Same",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "bc-es-employment-agency",
+  "acroform",
+  "Signature",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "bc-es-farm-labour",
+  "acroform",
+  "Signature",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "bc-es-farm-labour",
+  "acroform",
+  "Rep_Signature",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "bc-es-farm-labour",
+  "acroform",
+  "Witness_Signature",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "bc-es-parent-declaration",
+  "acroform",
+  "Parentguardians signature",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "bc-es-variance",
+  "acroform",
+  "Written signature personal phone number and email for employees in support of the variance",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "bc-es-variance",
+  "acroform",
+  "Signature",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "bc-soc-address-change",
+  "acroform",
+  "Delivery method - other email",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "bc-soc-record-keeper",
+  "acroform",
+  "Signature Field 1",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "bc-soc-remove-director",
+  "acroform",
+  "Signature Field 4",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "bc-xca-annual-report",
+  "acroform",
+  "optAddressHOInsideBC",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "bc-xca-annual-report",
+  "acroform",
+  "optAddressHOOutsideBC",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "castlegar-grants-in-aid",
+  "acroform",
+  "Signature of Authorized Representative",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "cvrd-sport-scholarship-2026",
+  "acroform",
+  "Signature1_es_:signer:signature",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "cvrd-sport-scholarship-2026",
+  "acroform",
+  "Signature2_es_:signer:signature",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "gst44-fill",
+  "acroform",
+  "form1[0].P2[0].PartC[0].ElectionDate_sf[0].Date[0].DateYYYYMMDD_Comb[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "gst44-fill",
+  "acroform",
+  "form1[0].P2[0].PartC[0].Date_From_To[0].FromToDates_Comb_Adv_EN[0].FromDate[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "gst44-fill",
+  "acroform",
+  "form1[0].P2[0].PartC[0].Date_From_To[0].FromToDates_Comb_Adv_EN[0].ToDate[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "gst44-fill",
+  "acroform",
+  "form1[0].P2[0].PartD[0].Date[0].DateYYYYMMDD_Comb[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "gst44-fill",
+  "acroform",
+  "form1[0].P2[0].PartE[0].Date[0].DateYYYYMMDD_Comb[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "gst66-fill",
+  "acroform",
+  "form1[0].Page1[0].PartA[0].PartA_Date[0].Date[0].DateMMDD_Comb[0]",
+  "answer is 10 characters and this field holds 4 - left blank rather than clipped"
+ ],
+ [
+  "gst66-fill",
+  "acroform",
+  "form1[0].Page2[0].PartB[0].PartB_Dates[0].Dates[0].FromDate[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "gst66-fill",
+  "acroform",
+  "form1[0].Page2[0].PartB[0].PartB_Dates[0].Dates[0].ToDate[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "gst66-fill",
+  "acroform",
+  "form1[0].Page2[0].PartC[0].PartC_IfYesDate[0].DateYYYYMMDD_Comb[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "gst66-fill",
+  "acroform",
+  "form1[0].Page3[0].PartE[0].SignatureDate[0].DateYYYYMMDD_Comb[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "halifax-community-grants",
+  "acroform",
+  "Financial statements",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "halifax-community-grants",
+  "acroform",
+  "Digital Signature",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "halifax-community-grants",
+  "acroform",
+  "Digital Signature 2",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "mackenzie-community-grants",
+  "acroform",
+  "Applicant Signature",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "nanaimo-culture-project-grant",
+  "acroform",
+  "Signature",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "nanaimo-event-revitalization",
+  "acroform",
+  "Signature17",
+  "requires a hand signature - Forma will not sign for you"
+ ],
+ [
+  "rc1-e",
+  "flat",
+  "corporation",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "rc1-e",
+  "flat",
+  "society",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "rc1-e",
+  "flat",
+  "charity_3",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "rc1-e",
+  "flat",
+  "national_arts_service_organization_naso",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "rc1-e",
+  "flat",
+  "an_officer_of_a_non_profit_organization",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "rc1-fill",
+  "acroform",
+  "form1[0].Page7[0].PB2_sf[0].PB2_Ln3_sf[0].PB2_Ln3_grp[0].PB2_Ln3_grp_dt[0]",
+  "answer is 10 characters and this field holds 4 - left blank rather than clipped"
+ ],
+ [
+  "rc1-fill",
+  "acroform",
+  "form1[0].Page7[0].PB2_sf[0].PB2_Ln5_sf[0].PB2_Ln5_grp[0].PB2_Ln5_grp_dt[0]",
+  "answer is 10 characters and this field holds 4 - left blank rather than clipped"
+ ],
+ [
+  "rc1-fill",
+  "acroform",
+  "form1[0].Page7[0].PB2_sf[0].PB2_Ln6_sf[0].PB2_Ln6_grp[0].PB2_Ln6_grp_bx[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc1-fill",
+  "acroform",
+  "form1[0].Page9[0].PC2_sf[0].PC2_Ln5_sf[0].PC2_Ln5_grp[0].PC2_Ln5_grp_Date[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc1-fill",
+  "acroform",
+  "form1[0].Page10[0].PD2_sf[0].PD2_Ln2_sf[0].PD2_Ln2_grp1[0].PD2_Ln2_grp1_IncorporationDate[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc1-fill",
+  "acroform",
+  "form1[0].Page10[0].PD2_sf[0].PD2_Ln2_sf[0].PD2_Ln2_grp2[0].PD2_Ln2_grp2_AmalgamationDate[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc1-fill",
+  "acroform",
+  "form1[0].Page13[0].PG_sf[0].PG_Ln5_sf[0].PG_Ln5_grp[0].PG_Ln5_grp_bx[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc4288-fill",
+  "acroform",
+  "form1[0].Page3[0].Section_3_sf[0].Date_Comb[0].SignDate[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc66-fill",
+  "acroform",
+  "form1[0].Page1[0].Step1[0].DOB[0].DateYYYYMMDD_Comb[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc66-fill",
+  "acroform",
+  "form1[0].Page1[0].Step2[0].MailingAddress_sf[0].Date[0].DateYYYYMMDD_Comb[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc66-fill",
+  "acroform",
+  "form1[0].Page1[0].Step2[0].HomeAddress_sf[0].SameAddress[0]",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "rc66-fill",
+  "acroform",
+  "form1[0].Page2[0].Step3[0].Date[0].DateYYYYMMDD_Comb[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc66-fill",
+  "acroform",
+  "form1[0].Page2[0].Step3[0].DOB[0].DateYYYYMMDD_Comb[1]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc66-fill",
+  "acroform",
+  "form1[0].Page3[0].Step6[0].Child1[0].DOB[0].DateYYYYMMDD_Comb[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc66-fill",
+  "acroform",
+  "form1[0].Page3[0].Step6[0].Date1[0].DateYYYYMMDD_Comb[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc66-fill",
+  "acroform",
+  "form1[0].Page3[0].Step6[0].Date3[0].DateYYYYMMDD_Comb[1]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc66-fill",
+  "acroform",
+  "form1[0].Page4[0].Step6_ctnd[0].Child2[0].DOB[0].DateYYYYMMDD_Comb[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc66-fill",
+  "acroform",
+  "form1[0].Page4[0].Step6_ctnd[0].Date1[0].DateYYYYMMDD_Comb[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc66-fill",
+  "acroform",
+  "form1[0].Page4[0].Step6_ctnd[0].Date3[0].DateYYYYMMDD_Comb[1]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc66-fill",
+  "acroform",
+  "form1[0].Page4[0].Step7[0].Date1[0].DateYYYYMMDD_Comb[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "rc66-fill",
+  "acroform",
+  "form1[0].Page4[0].Step7[0].Date2[0].DateYYYYMMDD_Comb[1]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "t2-e",
+  "flat",
+  "corporation",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ],
+ [
+  "t2200-fill",
+  "acroform",
+  "form1[0].Page1[0].PartC[0].Q1[0].Dates[0].FromToDates_Comb_Adv_EN[0].FromDate[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "t2200-fill",
+  "acroform",
+  "form1[0].Page1[0].PartC[0].Q1[0].Dates[0].FromToDates_Comb_Adv_EN[0].ToDate[0]",
+  "answer is 10 characters and this field holds 8 - left blank rather than clipped"
+ ],
+ [
+  "t3010-24e",
+  "flat",
+  "telephone_tv_solicitations",
+  "this is a tick box: the answer can only be yes or no, and the answer given is not - left blank"
+ ]
+]

@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Application gated on an attachment</title>
+<form id="app" onsubmit="return false">
+  <label for="org">Organisation</label><input id="org" name="org" required>
+  <label for="budget">Budget (PDF, required)</label>
+  <input type="file" id="budget" name="budget" accept="application/pdf" required>
+  <p id="err" role="alert"></p>
+  <button type="button" class="next">Continue</button>
+  <div id="step2" style="display:none">
+    <label for="notes">Anything else?</label><input id="notes" name="notes">
+  </div>
+</form>
+<script>
+  // The shape this fixture stands for: the attachment IS the submission, and
+  // nothing moves until it is there.
+  document.querySelector('.next').addEventListener('click', () => {
+    const f = document.getElementById('budget');
+    const err = document.getElementById('err');
+    if (!f.files.length) { err.textContent = 'Budget: a file is required.'; return; }
+    err.textContent = '';
+    document.getElementById('step2').style.display = 'block';
+  });
+</script>

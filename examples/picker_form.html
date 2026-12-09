@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Form with a date picker</title>
+<label for="name">Organisation</label><input id="name" name="name">
+<label for="when">Event date</label>
+<!-- a picker component: it replaces whatever is typed with its own value,
+     exactly as Formstack's React picker does -->
+<input id="when" name="when" class="mui-datepicker-input" value="">
+<script>
+  const when = document.getElementById('when');
+  when.addEventListener('input', () => { setTimeout(() => { when.value = ''; }, 0); });
+</script>

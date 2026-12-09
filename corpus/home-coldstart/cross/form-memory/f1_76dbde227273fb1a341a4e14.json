@@ -1,0 +1,602 @@
+{
+  "channel": "pdf",
+  "created": 1790573941.0622,
+  "field_keys": [
+    "Text Field 386",
+    "Text Field 105",
+    "Text Field 387",
+    "Text Field 384",
+    "Text Field 388",
+    "Text Field 389",
+    "Check Box 38",
+    "Check Box 39",
+    "Check Box 40",
+    "Text Field 390",
+    "Text Field 392",
+    "Text Field 394",
+    "Text Field 391",
+    "Text Field 393",
+    "Text Field 395",
+    "Text Field 1025",
+    "Text Field 1044",
+    "Text Field 69",
+    "Text Field 70",
+    "Text Field 403",
+    "Text Field 406",
+    "Text Field 409",
+    "Text Field 71",
+    "Text Field 1026",
+    "Text Field 1045",
+    "Text Field 72",
+    "Text Field 73",
+    "Text Field 404",
+    "Text Field 407",
+    "Text Field 4010",
+    "Text Field 74",
+    "Text Field 1028",
+    "Text Field 208",
+    "Text Field 475",
+    "Text Field 1029",
+    "Text Field 209",
+    "Text Field 476",
+    "Text Field 1030",
+    "Text Field 2010",
+    "Text Field 477",
+    "Text Field 1031",
+    "Text Field 2011",
+    "Text Field 478",
+    "Text Field 415",
+    "Check Box 48",
+    "Check Box 47",
+    "Text Field 474",
+    "Check Box 46",
+    "Check Box 44",
+    "Check Box 45",
+    "Text Field 419",
+    "Check Box 43",
+    "Text Field 420",
+    "Text Field 421",
+    "Check Box 42",
+    "Check Box 41",
+    "Text Field 1058",
+    "Text Field 458",
+    "Text Field 459",
+    "Text Field 461",
+    "Text Field 460",
+    "Text Field 1027",
+    "Text Field 1046",
+    "Text Field 75",
+    "Text Field 76",
+    "Text Field 4011",
+    "Text Field 4012",
+    "Text Field 4013",
+    "Text Field 77",
+    "Text Field 1032",
+    "Text Field 1047",
+    "Text Field 78",
+    "Text Field 79",
+    "Text Field 4014",
+    "Text Field 4015",
+    "Text Field 4016",
+    "Text Field 80",
+    "Text Field 1033",
+    "Text Field 1048",
+    "Text Field 81",
+    "Text Field 82",
+    "Text Field 4017",
+    "Text Field 4018",
+    "Text Field 4019",
+    "Text Field 83",
+    "Text Field 1034",
+    "Text Field 1049",
+    "Text Field 84",
+    "Text Field 85",
+    "Text Field 4020",
+    "Text Field 4021",
+    "Text Field 4022",
+    "Text Field 86"
+  ],
+  "fills": 0,
+  "fingerprint": "f1_76dbde227273fb1a341a4e14",
+  "geometry": [],
+  "mappings": {
+    "Text Field 1025": {
+      "fact_key": "form.text_field_1025",
+      "hits": 1,
+      "label": "Text Field 1025",
+      "updated": 1790573941.112822
+    },
+    "Text Field 1026": {
+      "fact_key": "form.text_field_1026",
+      "hits": 1,
+      "label": "Text Field 1026",
+      "updated": 1790573941.148493
+    },
+    "Text Field 1027": {
+      "fact_key": "form.text_field_1027",
+      "hits": 1,
+      "label": "Text Field 1027",
+      "updated": 1790573941.2936928
+    },
+    "Text Field 1028": {
+      "fact_key": "form.text_field_1028",
+      "hits": 1,
+      "label": "Text Field 1028",
+      "updated": 1790573941.18456
+    },
+    "Text Field 1029": {
+      "fact_key": "form.text_field_1029",
+      "hits": 1,
+      "label": "Text Field 1029",
+      "updated": 1790573941.198981
+    },
+    "Text Field 1030": {
+      "fact_key": "form.text_field_1030",
+      "hits": 1,
+      "label": "Text Field 1030",
+      "updated": 1790573941.213523
+    },
+    "Text Field 1031": {
+      "fact_key": "form.text_field_1031",
+      "hits": 1,
+      "label": "Text Field 1031",
+      "updated": 1790573941.227627
+    },
+    "Text Field 1032": {
+      "fact_key": "form.text_field_1032",
+      "hits": 1,
+      "label": "Text Field 1032",
+      "updated": 1790573941.337085
+    },
+    "Text Field 1033": {
+      "fact_key": "form.text_field_1033",
+      "hits": 1,
+      "label": "Text Field 1033",
+      "updated": 1790573941.383059
+    },
+    "Text Field 1034": {
+      "fact_key": "form.text_field_1034",
+      "hits": 1,
+      "label": "Text Field 1034",
+      "updated": 1790573941.472626
+    },
+    "Text Field 1044": {
+      "fact_key": "form.text_field_1044",
+      "hits": 1,
+      "label": "Text Field 1044",
+      "updated": 1790573941.117145
+    },
+    "Text Field 1045": {
+      "fact_key": "form.text_field_1045",
+      "hits": 1,
+      "label": "Text Field 1045",
+      "updated": 1790573941.152864
+    },
+    "Text Field 1046": {
+      "fact_key": "form.text_field_1046",
+      "hits": 1,
+      "label": "Text Field 1046",
+      "updated": 1790573941.299298
+    },
+    "Text Field 1047": {
+      "fact_key": "form.text_field_1047",
+      "hits": 1,
+      "label": "Text Field 1047",
+      "updated": 1790573941.34267
+    },
+    "Text Field 1048": {
+      "fact_key": "form.text_field_1048",
+      "hits": 1,
+      "label": "Text Field 1048",
+      "updated": 1790573941.389121
+    },
+    "Text Field 1049": {
+      "fact_key": "form.text_field_1049",
+      "hits": 1,
+      "label": "Text Field 1049",
+      "updated": 1790573941.4787898
+    },
+    "Text Field 105": {
+      "fact_key": "form.text_field_105",
+      "hits": 1,
+      "label": "Text Field 105",
+      "updated": 1790573941.065899
+    },
+    "Text Field 1058": {
+      "fact_key": "form.text_field_1058",
+      "hits": 1,
+      "label": "Text Field 1058",
+      "updated": 1790573941.26785
+    },
+    "Text Field 2010": {
+      "fact_key": "form.text_field_2010",
+      "hits": 1,
+      "label": "Text Field 2010",
+      "updated": 1790573941.218198
+    },
+    "Text Field 2011": {
+      "fact_key": "form.text_field_2011",
+      "hits": 1,
+      "label": "Text Field 2011",
+      "updated": 1790573941.232515
+    },
+    "Text Field 208": {
+      "fact_key": "form.text_field_208",
+      "hits": 1,
+      "label": "Text Field 208",
+      "updated": 1790573941.1889431
+    },
+    "Text Field 209": {
+      "fact_key": "form.text_field_209",
+      "hits": 1,
+      "label": "Text Field 209",
+      "updated": 1790573941.2037172
+    },
+    "Text Field 384": {
+      "fact_key": "form.text_field_384",
+      "hits": 1,
+      "label": "Text Field 384",
+      "updated": 1790573941.073687
+    },
+    "Text Field 386": {
+      "fact_key": "form.text_field_386",
+      "hits": 1,
+      "label": "Text Field 386",
+      "updated": 1790573941.062201
+    },
+    "Text Field 387": {
+      "fact_key": "form.text_field_387",
+      "hits": 1,
+      "label": "Text Field 387",
+      "updated": 1790573941.0694668
+    },
+    "Text Field 388": {
+      "fact_key": "form.text_field_388",
+      "hits": 1,
+      "label": "Text Field 388",
+      "updated": 1790573941.0782552
+    },
+    "Text Field 389": {
+      "fact_key": "form.text_field_389",
+      "hits": 1,
+      "label": "Text Field 389",
+      "updated": 1790573941.0826979
+    },
+    "Text Field 390": {
+      "fact_key": "form.text_field_390",
+      "hits": 1,
+      "label": "Text Field 390",
+      "updated": 1790573941.086606
+    },
+    "Text Field 391": {
+      "fact_key": "form.text_field_391",
+      "hits": 1,
+      "label": "Text Field 391",
+      "updated": 1790573941.1001542
+    },
+    "Text Field 392": {
+      "fact_key": "form.text_field_392",
+      "hits": 1,
+      "label": "Text Field 392",
+      "updated": 1790573941.090293
+    },
+    "Text Field 393": {
+      "fact_key": "form.text_field_393",
+      "hits": 1,
+      "label": "Text Field 393",
+      "updated": 1790573941.104098
+    },
+    "Text Field 394": {
+      "fact_key": "form.text_field_394",
+      "hits": 1,
+      "label": "Text Field 394",
+      "updated": 1790573941.094697
+    },
+    "Text Field 395": {
+      "fact_key": "form.text_field_395",
+      "hits": 1,
+      "label": "Text Field 395",
+      "updated": 1790573941.108434
+    },
+    "Text Field 4010": {
+      "fact_key": "form.text_field_4010",
+      "hits": 1,
+      "label": "Text Field 4010",
+      "updated": 1790573941.175182
+    },
+    "Text Field 4011": {
+      "fact_key": "form.text_field_4011",
+      "hits": 1,
+      "label": "Text Field 4011",
+      "updated": 1790573941.315447
+    },
+    "Text Field 4012": {
+      "fact_key": "form.text_field_4012",
+      "hits": 1,
+      "label": "Text Field 4012",
+      "updated": 1790573941.32051
+    },
+    "Text Field 4013": {
+      "fact_key": "form.text_field_4013",
+      "hits": 1,
+      "label": "Text Field 4013",
+      "updated": 1790573941.3256488
+    },
+    "Text Field 4014": {
+      "fact_key": "form.text_field_4014",
+      "hits": 1,
+      "label": "Text Field 4014",
+      "updated": 1790573941.360369
+    },
+    "Text Field 4015": {
+      "fact_key": "form.text_field_4015",
+      "hits": 1,
+      "label": "Text Field 4015",
+      "updated": 1790573941.366223
+    },
+    "Text Field 4016": {
+      "fact_key": "form.text_field_4016",
+      "hits": 1,
+      "label": "Text Field 4016",
+      "updated": 1790573941.371695
+    },
+    "Text Field 4017": {
+      "fact_key": "form.text_field_4017",
+      "hits": 1,
+      "label": "Text Field 4017",
+      "updated": 1790573941.448714
+    },
+    "Text Field 4018": {
+      "fact_key": "form.text_field_4018",
+      "hits": 1,
+      "label": "Text Field 4018",
+      "updated": 1790573941.454837
+    },
+    "Text Field 4019": {
+      "fact_key": "form.text_field_4019",
+      "hits": 1,
+      "label": "Text Field 4019",
+      "updated": 1790573941.46073
+    },
+    "Text Field 4020": {
+      "fact_key": "form.text_field_4020",
+      "hits": 1,
+      "label": "Text Field 4020",
+      "updated": 1790573941.496883
+    },
+    "Text Field 4021": {
+      "fact_key": "form.text_field_4021",
+      "hits": 1,
+      "label": "Text Field 4021",
+      "updated": 1790573941.503276
+    },
+    "Text Field 4022": {
+      "fact_key": "form.text_field_4022",
+      "hits": 1,
+      "label": "Text Field 4022",
+      "updated": 1790573941.509505
+    },
+    "Text Field 403": {
+      "fact_key": "form.text_field_403",
+      "hits": 1,
+      "label": "Text Field 403",
+      "updated": 1790573941.131504
+    },
+    "Text Field 404": {
+      "fact_key": "form.text_field_404",
+      "hits": 1,
+      "label": "Text Field 404",
+      "updated": 1790573941.1662982
+    },
+    "Text Field 406": {
+      "fact_key": "form.text_field_406",
+      "hits": 1,
+      "label": "Text Field 406",
+      "updated": 1790573941.1355221
+    },
+    "Text Field 407": {
+      "fact_key": "form.text_field_407",
+      "hits": 1,
+      "label": "Text Field 407",
+      "updated": 1790573941.170453
+    },
+    "Text Field 409": {
+      "fact_key": "form.text_field_409",
+      "hits": 1,
+      "label": "Text Field 409",
+      "updated": 1790573941.139622
+    },
+    "Text Field 415": {
+      "fact_key": "form.text_field_415",
+      "hits": 1,
+      "label": "Text Field 415",
+      "updated": 1790573941.24279
+    },
+    "Text Field 419": {
+      "fact_key": "form.text_field_419",
+      "hits": 1,
+      "label": "Text Field 419",
+      "updated": 1790573941.252702
+    },
+    "Text Field 420": {
+      "fact_key": "form.text_field_420",
+      "hits": 1,
+      "label": "Text Field 420",
+      "updated": 1790573941.257441
+    },
+    "Text Field 421": {
+      "fact_key": "form.text_field_421",
+      "hits": 1,
+      "label": "Text Field 421",
+      "updated": 1790573941.262814
+    },
+    "Text Field 458": {
+      "fact_key": "form.text_field_458",
+      "hits": 1,
+      "label": "Text Field 458",
+      "updated": 1790573941.272686
+    },
+    "Text Field 459": {
+      "fact_key": "form.text_field_459",
+      "hits": 1,
+      "label": "Text Field 459",
+      "updated": 1790573941.278303
+    },
+    "Text Field 460": {
+      "fact_key": "form.text_field_460",
+      "hits": 1,
+      "label": "Text Field 460",
+      "updated": 1790573941.288269
+    },
+    "Text Field 461": {
+      "fact_key": "form.text_field_461",
+      "hits": 1,
+      "label": "Text Field 461",
+      "updated": 1790573941.283356
+    },
+    "Text Field 474": {
+      "fact_key": "form.text_field_474",
+      "hits": 1,
+      "label": "Text Field 474",
+      "updated": 1790573941.247921
+    },
+    "Text Field 475": {
+      "fact_key": "form.text_field_475",
+      "hits": 1,
+      "label": "Text Field 475",
+      "updated": 1790573941.1939478
+    },
+    "Text Field 476": {
+      "fact_key": "form.text_field_476",
+      "hits": 1,
+      "label": "Text Field 476",
+      "updated": 1790573941.208565
+    },
+    "Text Field 477": {
+      "fact_key": "form.text_field_477",
+      "hits": 1,
+      "label": "Text Field 477",
+      "updated": 1790573941.222665
+    },
+    "Text Field 478": {
+      "fact_key": "form.text_field_478",
+      "hits": 1,
+      "label": "Text Field 478",
+      "updated": 1790573941.2374232
+    },
+    "Text Field 69": {
+      "fact_key": "form.text_field_69",
+      "hits": 1,
+      "label": "Text Field 69",
+      "updated": 1790573941.122862
+    },
+    "Text Field 70": {
+      "fact_key": "form.text_field_70",
+      "hits": 1,
+      "label": "Text Field 70",
+      "updated": 1790573941.127289
+    },
+    "Text Field 71": {
+      "fact_key": "form.text_field_71",
+      "hits": 1,
+      "label": "Text Field 71",
+      "updated": 1790573941.144002
+    },
+    "Text Field 72": {
+      "fact_key": "form.text_field_72",
+      "hits": 1,
+      "label": "Text Field 72",
+      "updated": 1790573941.156896
+    },
+    "Text Field 73": {
+      "fact_key": "form.text_field_73",
+      "hits": 1,
+      "label": "Text Field 73",
+      "updated": 1790573941.161782
+    },
+    "Text Field 74": {
+      "fact_key": "form.text_field_74",
+      "hits": 1,
+      "label": "Text Field 74",
+      "updated": 1790573941.1799722
+    },
+    "Text Field 75": {
+      "fact_key": "form.text_field_75",
+      "hits": 1,
+      "label": "Text Field 75",
+      "updated": 1790573941.304477
+    },
+    "Text Field 76": {
+      "fact_key": "form.text_field_76",
+      "hits": 1,
+      "label": "Text Field 76",
+      "updated": 1790573941.31021
+    },
+    "Text Field 77": {
+      "fact_key": "form.text_field_77",
+      "hits": 1,
+      "label": "Text Field 77",
+      "updated": 1790573941.3311832
+    },
+    "Text Field 78": {
+      "fact_key": "form.text_field_78",
+      "hits": 1,
+      "label": "Text Field 78",
+      "updated": 1790573941.348604
+    },
+    "Text Field 79": {
+      "fact_key": "form.text_field_79",
+      "hits": 1,
+      "label": "Text Field 79",
+      "updated": 1790573941.354079
+    },
+    "Text Field 80": {
+      "fact_key": "form.text_field_80",
+      "hits": 1,
+      "label": "Text Field 80",
+      "updated": 1790573941.377509
+    },
+    "Text Field 81": {
+      "fact_key": "form.text_field_81",
+      "hits": 1,
+      "label": "Text Field 81",
+      "updated": 1790573941.39568
+    },
+    "Text Field 82": {
+      "fact_key": "form.text_field_82",
+      "hits": 1,
+      "label": "Text Field 82",
+      "updated": 1790573941.401681
+    },
+    "Text Field 83": {
+      "fact_key": "form.text_field_83",
+      "hits": 1,
+      "label": "Text Field 83",
+      "updated": 1790573941.466841
+    },
+    "Text Field 84": {
+      "fact_key": "form.text_field_84",
+      "hits": 1,
+      "label": "Text Field 84",
+      "updated": 1790573941.48524
+    },
+    "Text Field 85": {
+      "fact_key": "form.text_field_85",
+      "hits": 1,
+      "label": "Text Field 85",
+      "updated": 1790573941.4909
+    },
+    "Text Field 86": {
+      "fact_key": "form.text_field_86",
+      "hits": 1,
+      "label": "Text Field 86",
+      "updated": 1790573941.515657
+    }
+  },
+  "name": "Annual Report",
+  "schema": 1,
+  "sources": [
+    "corpus/out/bc-soc-annual-report-filled.pdf"
+  ],
+  "updated": 1790573941.516672
+}

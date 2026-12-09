@@ -1,0 +1,87 @@
+{
+  "channel": "flat",
+  "fingerprint": "g1_93d2d438610cd5a58c70000f",
+  "source": "corpus/mutation/cbt-program-coordinator-scan-150.pdf",
+  "summary": {
+    "commit": {
+      "output": "corpus/mutation/cbt-program-coordinator-scan-150-filled.pdf",
+      "overlay": true,
+      "source": "corpus/mutation/cbt-program-coordinator-scan-150.pdf",
+      "submitted": true
+    },
+    "failed": [],
+    "filled": [
+      {
+        "key": "basin_trust",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p1_slot",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "recommendations_and_carries_initiatives",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "2017",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "basin_trust_2",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "p2_slot",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "software_particularly_outlook",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "word",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "2017_2",
+        "read_back": false,
+        "value": false
+      }
+    ],
+    "form": {
+      "channel": "flat",
+      "fields": 9,
+      "fingerprint": "g1_93d2d438610cd5a58c70000f",
+      "source": "corpus/mutation/cbt-program-coordinator-scan-150.pdf",
+      "title": "cbt-program-coordinator-scan-150"
+    },
+    "needs_signature": [],
+    "ok": true,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "2017": "interview",
+      "2017_2": "interview",
+      "basin_trust": "interview",
+      "basin_trust_2": "interview",
+      "p1_slot": "interview",
+      "p2_slot": "interview",
+      "recommendations_and_carries_initiatives": "interview",
+      "software_particularly_outlook": "interview",
+      "word": "interview"
+    },
+    "submitted": true,
+    "warnings": []
+  }
+}

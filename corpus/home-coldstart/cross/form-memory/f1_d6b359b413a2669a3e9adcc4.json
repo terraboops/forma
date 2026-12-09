@@ -1,0 +1,542 @@
+{
+  "channel": "pdf",
+  "created": 1790573940.493603,
+  "field_keys": [
+    "Currently have a licence?",
+    "Licence number appears on the licence  for example BA2022012345 or ER012345",
+    "Expiry date",
+    "What type of business?",
+    "Other_1",
+    "Legal business or organization name",
+    "Operating name if different",
+    "BC registry number if applicable",
+    "Email address",
+    "Telephone number",
+    "Website address",
+    "Street address",
+    "Apartment suite unit floor etc",
+    "City",
+    "ProvinceTerritoryState",
+    "Country",
+    "Postal Code",
+    "First name",
+    "Middle name",
+    "Last name",
+    "Preference for being addressed",
+    "Other names theyre known by",
+    "Email address_2",
+    "Telephone number_2",
+    "Street address_2",
+    "Apartment suite unit floor etc_2",
+    "City_2",
+    "ProvinceTerritoryState_2",
+    "Country_2",
+    "Postal Code_2",
+    "First name_2",
+    "Middle name_2",
+    "Last name_2",
+    "Preference for being addressed_2",
+    "Other names theyre known by_2",
+    "Relationship with employer",
+    "Other_2",
+    "Email address_3",
+    "Telephone number_3",
+    "Street address_3",
+    "Apartment suite unit floor etc_3",
+    "City_3",
+    "ProvinceTerritoryState_3",
+    "Country_3",
+    "Postal Code_3",
+    "Street address_4",
+    "Apartment suite unit floor etc_4",
+    "City_4",
+    "ProvinceTerritoryState_4",
+    "Country_4",
+    "Postal Code_4",
+    "Street address_5",
+    "Apartment suite unit floor etc_5",
+    "City_5",
+    "ProvinceTerritoryState_5",
+    "Country_5",
+    "Postal Code_5",
+    "Working with children?",
+    "Describe the services provided by the talent agency",
+    "Title",
+    "Application signed date",
+    "Director, officer or partner name",
+    "Director, officer or partner name location 1",
+    "Talent agency name 1",
+    "Application date 1",
+    "Director, officer or partner name location 2",
+    "Declaration date 1",
+    "Print name of Officer Director Partner or other",
+    "Talent agent name",
+    "Talent agent location",
+    "Talent agency name 2",
+    "Application date 2",
+    "Talent agent location 2",
+    "Declaration date 2",
+    "Print name of Talent Agent"
+  ],
+  "fills": 0,
+  "fingerprint": "f1_d6b359b413a2669a3e9adcc4",
+  "geometry": [],
+  "mappings": {
+    "Apartment suite unit floor etc": {
+      "fact_key": "form.apartment_suite_unit_floor_etc",
+      "hits": 1,
+      "label": "Apartment, suite, unit, floor etc.",
+      "updated": 1790573940.516186
+    },
+    "Apartment suite unit floor etc_2": {
+      "fact_key": "form.apartment_suite_unit_floor_etc",
+      "hits": 1,
+      "label": "Apartment, suite, unit, floor etc.",
+      "updated": 1790573940.5427468
+    },
+    "Apartment suite unit floor etc_3": {
+      "fact_key": "form.apartment_suite_unit_floor_etc",
+      "hits": 1,
+      "label": "Apartment, suite, unit, floor etc.",
+      "updated": 1790573940.576131
+    },
+    "Apartment suite unit floor etc_4": {
+      "fact_key": "form.apartment_suite_unit_floor_etc",
+      "hits": 1,
+      "label": "Apartment, suite, unit, floor etc.",
+      "updated": 1790573940.590009
+    },
+    "Apartment suite unit floor etc_5": {
+      "fact_key": "form.apartment_suite_unit_floor_etc",
+      "hits": 1,
+      "label": "Apartment, suite, unit, floor etc.",
+      "updated": 1790573940.605165
+    },
+    "Application date 1": {
+      "fact_key": "form.application_date",
+      "hits": 1,
+      "label": "Application date",
+      "updated": 1790573940.635312
+    },
+    "Application date 2": {
+      "fact_key": "form.application_date",
+      "hits": 1,
+      "label": "Application date",
+      "updated": 1790573940.654326
+    },
+    "Application signed date": {
+      "fact_key": "form.application_signed_date",
+      "hits": 1,
+      "label": "Application signed date",
+      "updated": 1790573940.6247292
+    },
+    "BC registry number if applicable": {
+      "fact_key": "form.b.c._registry_number_if_applicable",
+      "hits": 1,
+      "label": "B.C. registry number (if applicable)",
+      "updated": 1790573940.506212
+    },
+    "City": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "City",
+      "updated": 1790573940.518055
+    },
+    "City_2": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "City",
+      "updated": 1790573940.544914
+    },
+    "City_3": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "City",
+      "updated": 1790573940.5785222
+    },
+    "City_4": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "City",
+      "updated": 1790573940.592782
+    },
+    "City_5": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "City",
+      "updated": 1790573940.607409
+    },
+    "Country": {
+      "fact_key": "address.country",
+      "hits": 1,
+      "label": "Country",
+      "updated": 1790573940.521733
+    },
+    "Country_2": {
+      "fact_key": "address.country",
+      "hits": 1,
+      "label": "Country",
+      "updated": 1790573940.549602
+    },
+    "Country_3": {
+      "fact_key": "address.country",
+      "hits": 1,
+      "label": "Country",
+      "updated": 1790573940.583371
+    },
+    "Country_4": {
+      "fact_key": "address.country",
+      "hits": 1,
+      "label": "Country",
+      "updated": 1790573940.597447
+    },
+    "Country_5": {
+      "fact_key": "address.country",
+      "hits": 1,
+      "label": "Country",
+      "updated": 1790573940.612319
+    },
+    "Currently have a licence?": {
+      "fact_key": "form.currently_have_a_licence",
+      "hits": 1,
+      "label": "Currently have a licence?",
+      "updated": 1790573940.4936042
+    },
+    "Declaration date 1": {
+      "fact_key": "form.declaration_date",
+      "hits": 1,
+      "label": "Declaration date",
+      "updated": 1790573940.640416
+    },
+    "Declaration date 2": {
+      "fact_key": "form.declaration_date",
+      "hits": 1,
+      "label": "Declaration date",
+      "updated": 1790573940.659799
+    },
+    "Describe the services provided by the talent agency": {
+      "fact_key": "form.describe_the_services_provided_by_the_talent_agency",
+      "hits": 1,
+      "label": "Describe the services provided by the talent agency:",
+      "updated": 1790573940.619593
+    },
+    "Director, officer or partner name": {
+      "fact_key": "form.director_officer_or_partner_name",
+      "hits": 1,
+      "label": "Director, officer or partner name",
+      "updated": 1790573940.6275892
+    },
+    "Director, officer or partner name location 1": {
+      "fact_key": "form.director_officer_or_partner_name_location_1",
+      "hits": 1,
+      "label": "Director, officer or partner name location 1",
+      "updated": 1790573940.6301298
+    },
+    "Director, officer or partner name location 2": {
+      "fact_key": "form.director_officer_or_partner_name_location_2",
+      "hits": 1,
+      "label": "Director, officer or partner name location 2",
+      "updated": 1790573940.637811
+    },
+    "Email address": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "Email address",
+      "updated": 1790573940.508171
+    },
+    "Email address_2": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "Email address",
+      "updated": 1790573940.536394
+    },
+    "Email address_3": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "Email address",
+      "updated": 1790573940.569453
+    },
+    "Expiry date": {
+      "fact_key": "form.expiry_date",
+      "hits": 1,
+      "label": "Expiry date",
+      "updated": 1790573940.497293
+    },
+    "First name": {
+      "fact_key": "person.first_name",
+      "hits": 1,
+      "label": "First name",
+      "updated": 1790573940.525944
+    },
+    "First name_2": {
+      "fact_key": "person.first_name",
+      "hits": 1,
+      "label": "First name",
+      "updated": 1790573940.553983
+    },
+    "Last name": {
+      "fact_key": "person.last_name",
+      "hits": 1,
+      "label": "Last name",
+      "updated": 1790573940.530061
+    },
+    "Last name_2": {
+      "fact_key": "person.last_name",
+      "hits": 1,
+      "label": "Last name",
+      "updated": 1790573940.558383
+    },
+    "Legal business or organization name": {
+      "fact_key": "form.legal_business_or_organization_name",
+      "hits": 1,
+      "label": "Legal business or organization name",
+      "updated": 1790573940.5026062
+    },
+    "Licence number appears on the licence  for example BA2022012345 or ER012345": {
+      "fact_key": "form.licence_number_appears_on_the_licence_for_example_ba-2022-012345_or_er-012345",
+      "hits": 1,
+      "label": "Licence number (appears on the licence – for example, “BA-2022-012345” or “ER-012345”)",
+      "updated": 1790573940.495253
+    },
+    "Middle name": {
+      "fact_key": "form.middle_name",
+      "hits": 1,
+      "label": "Middle name",
+      "updated": 1790573940.5279932
+    },
+    "Middle name_2": {
+      "fact_key": "form.middle_name",
+      "hits": 1,
+      "label": "Middle name",
+      "updated": 1790573940.5560808
+    },
+    "Operating name if different": {
+      "fact_key": "form.operating_name_if_different",
+      "hits": 1,
+      "label": "Operating name (if different)",
+      "updated": 1790573940.504355
+    },
+    "Other names theyre known by": {
+      "fact_key": "form.other_names_they_re_known_by",
+      "hits": 1,
+      "label": "Other names they’re known by",
+      "updated": 1790573940.5342941
+    },
+    "Other names theyre known by_2": {
+      "fact_key": "form.other_names_they_re_known_by",
+      "hits": 1,
+      "label": "Other names they’re known by",
+      "updated": 1790573940.562787
+    },
+    "Other_1": {
+      "fact_key": "form.other",
+      "hits": 1,
+      "label": "Other",
+      "updated": 1790573940.5009122
+    },
+    "Other_2": {
+      "fact_key": "form.other",
+      "hits": 1,
+      "label": "Other",
+      "updated": 1790573940.567272
+    },
+    "Postal Code": {
+      "fact_key": "address.postal_code",
+      "hits": 1,
+      "label": "Postal Code",
+      "updated": 1790573940.523585
+    },
+    "Postal Code_2": {
+      "fact_key": "address.postal_code",
+      "hits": 1,
+      "label": "Postal Code",
+      "updated": 1790573940.5518239
+    },
+    "Postal Code_3": {
+      "fact_key": "address.postal_code",
+      "hits": 1,
+      "label": "Postal Code",
+      "updated": 1790573940.5856209
+    },
+    "Postal Code_4": {
+      "fact_key": "address.postal_code",
+      "hits": 1,
+      "label": "Postal Code",
+      "updated": 1790573940.599939
+    },
+    "Postal Code_5": {
+      "fact_key": "address.postal_code",
+      "hits": 1,
+      "label": "Postal Code",
+      "updated": 1790573940.6146739
+    },
+    "Preference for being addressed": {
+      "fact_key": "form.preference_for_being_addressed",
+      "hits": 1,
+      "label": "Preference for being addressed",
+      "updated": 1790573940.532083
+    },
+    "Preference for being addressed_2": {
+      "fact_key": "form.preference_for_being_addressed",
+      "hits": 1,
+      "label": "Preference for being addressed",
+      "updated": 1790573940.560689
+    },
+    "Print name of Officer Director Partner or other": {
+      "fact_key": "form.print_name_of_officer_director_partner_or_other",
+      "hits": 1,
+      "label": "Print name of Officer, Director, Partner or other",
+      "updated": 1790573940.643296
+    },
+    "Print name of Talent Agent": {
+      "fact_key": "form.print_name_of_talent_agent",
+      "hits": 1,
+      "label": "Print name of Talent Agent",
+      "updated": 1790573940.662493
+    },
+    "ProvinceTerritoryState": {
+      "fact_key": "address.province",
+      "hits": 1,
+      "label": "Province/Territory/State",
+      "updated": 1790573940.519916
+    },
+    "ProvinceTerritoryState_2": {
+      "fact_key": "address.province",
+      "hits": 1,
+      "label": "Province/Territory/State",
+      "updated": 1790573940.5472739
+    },
+    "ProvinceTerritoryState_3": {
+      "fact_key": "address.province",
+      "hits": 1,
+      "label": "Province/Territory/State",
+      "updated": 1790573940.58094
+    },
+    "ProvinceTerritoryState_4": {
+      "fact_key": "address.province",
+      "hits": 1,
+      "label": "Province/Territory/State",
+      "updated": 1790573940.595229
+    },
+    "ProvinceTerritoryState_5": {
+      "fact_key": "address.province",
+      "hits": 1,
+      "label": "Province/Territory/State",
+      "updated": 1790573940.6099682
+    },
+    "Relationship with employer": {
+      "fact_key": "form.relationship_with_employer",
+      "hits": 1,
+      "label": "Relationship with employer",
+      "updated": 1790573940.5648792
+    },
+    "Street address": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "Street address",
+      "updated": 1790573940.514099
+    },
+    "Street address_2": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "Street address",
+      "updated": 1790573940.5404391
+    },
+    "Street address_3": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "Street address",
+      "updated": 1790573940.573647
+    },
+    "Street address_4": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "Street address",
+      "updated": 1790573940.5878022
+    },
+    "Street address_5": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "Street address",
+      "updated": 1790573940.602301
+    },
+    "Talent agency name 1": {
+      "fact_key": "form.talent_agency_name",
+      "hits": 1,
+      "label": "Talent agency name",
+      "updated": 1790573940.632704
+    },
+    "Talent agency name 2": {
+      "fact_key": "form.talent_agency_name",
+      "hits": 1,
+      "label": "Talent agency name",
+      "updated": 1790573940.651671
+    },
+    "Talent agent location": {
+      "fact_key": "form.talent_agent_location",
+      "hits": 1,
+      "label": "Talent agent location",
+      "updated": 1790573940.649038
+    },
+    "Talent agent location 2": {
+      "fact_key": "form.talent_agent_location_2",
+      "hits": 1,
+      "label": "Talent agent location 2",
+      "updated": 1790573940.6569579
+    },
+    "Talent agent name": {
+      "fact_key": "form.talent_agent_name",
+      "hits": 1,
+      "label": "Talent agent name",
+      "updated": 1790573940.6461399
+    },
+    "Telephone number": {
+      "fact_key": "person.phone",
+      "hits": 1,
+      "label": "Telephone number",
+      "updated": 1790573940.5101051
+    },
+    "Telephone number_2": {
+      "fact_key": "person.phone",
+      "hits": 1,
+      "label": "Telephone number",
+      "updated": 1790573940.5384169
+    },
+    "Telephone number_3": {
+      "fact_key": "person.phone",
+      "hits": 1,
+      "label": "Telephone number",
+      "updated": 1790573940.571584
+    },
+    "Title": {
+      "fact_key": "form.title",
+      "hits": 1,
+      "label": "Title",
+      "updated": 1790573940.6220841
+    },
+    "Website address": {
+      "fact_key": "form.website_address",
+      "hits": 1,
+      "label": "Website address",
+      "updated": 1790573940.5119512
+    },
+    "What type of business?": {
+      "fact_key": "form.what_type_of_business",
+      "hits": 1,
+      "label": "What type of business?",
+      "updated": 1790573940.4990919
+    },
+    "Working with children?": {
+      "fact_key": "form.working_with_children",
+      "hits": 1,
+      "label": "Working with children?",
+      "updated": 1790573940.6171489
+    }
+  },
+  "name": "Application for Talent Agency Licence",
+  "schema": 1,
+  "sources": [
+    "corpus/out/bc-es-talent-agency-filled.pdf"
+  ],
+  "updated": 1790573940.6633441
+}

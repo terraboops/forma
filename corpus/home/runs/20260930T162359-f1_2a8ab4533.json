@@ -1,0 +1,178 @@
+{
+  "channel": "web",
+  "fingerprint": "f1_2a8ab4533504eb9c7593a11b",
+  "source": "https://form.jotform.com/221434387839061",
+  "summary": {
+    "commit": {
+      "submitted": false,
+      "url": "https://form.jotform.com/221434387839061"
+    },
+    "failed": [
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q7_ageEligibility7"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q21_title21"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q22_title22"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q23_title23"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q9_whatIs"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q33_whatIs33"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q24_title24"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q77_areYou77"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q62_didYou"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q65_areYou"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q67_doYou"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q69_haveYou"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q71_areYou71"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q73_areYou73"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q75_areYou75"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q58_areYou58"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q25_title25"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q26_title26"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q27_title27"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q79_areYou79"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "q81_areYou81"
+      },
+      {
+        "error": "this field is hidden by the form's own conditions - it appears only for an applicant those conditions apply to, so there is nothing here to fill",
+        "key": "website"
+      }
+    ],
+    "filled": [
+      {
+        "key": "q36_whatBursary[]",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q36_whatBursary[]#1",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q36_whatBursary[]#2",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q36_whatBursary[]#3",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q36_whatBursary[]#4",
+        "read_back": false,
+        "value": false
+      },
+      {
+        "key": "q36_whatBursary[]#5",
+        "read_back": false,
+        "value": false
+      }
+    ],
+    "form": {
+      "channel": "web",
+      "fields": 28,
+      "fingerprint": "f1_2a8ab4533504eb9c7593a11b",
+      "source": "https://form.jotform.com/221434387839061",
+      "title": "Bursary Application 2026/27"
+    },
+    "needs_signature": [],
+    "ok": false,
+    "recognition_score": 0.0,
+    "recognized": false,
+    "render_evidence": {},
+    "skipped": [],
+    "sources": {
+      "q21_title21": "interview",
+      "q22_title22": "interview",
+      "q23_title23": "interview",
+      "q24_title24": "interview",
+      "q25_title25": "interview",
+      "q26_title26": "interview",
+      "q27_title27": "interview",
+      "q33_whatIs33": "interview",
+      "q36_whatBursary[]": "interview",
+      "q36_whatBursary[]#1": "interview",
+      "q36_whatBursary[]#2": "interview",
+      "q36_whatBursary[]#3": "interview",
+      "q36_whatBursary[]#4": "interview",
+      "q36_whatBursary[]#5": "interview",
+      "q58_areYou58": "interview",
+      "q62_didYou": "interview",
+      "q65_areYou": "interview",
+      "q67_doYou": "interview",
+      "q69_haveYou": "interview",
+      "q71_areYou71": "interview",
+      "q73_areYou73": "interview",
+      "q75_areYou75": "interview",
+      "q77_areYou77": "interview",
+      "q79_areYou79": "interview",
+      "q7_ageEligibility7": "interview",
+      "q81_areYou81": "interview",
+      "q9_whatIs": "interview",
+      "website": "interview"
+    },
+    "submitted": false,
+    "warnings": []
+  }
+}

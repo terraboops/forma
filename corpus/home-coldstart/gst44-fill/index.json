@@ -1,0 +1,14 @@
+{
+  "forms": {
+    "f1_96d38750a7514ad0b0c6dcce": {
+      "channel": "pdf",
+      "fills": 0,
+      "name": "GST/HST Election Concerning the Acquisition of a Business or Part of a Business",
+      "sources": [
+        "corpus/out/gst44-fill-filled.pdf"
+      ],
+      "updated": 1790573940.0574331
+    }
+  },
+  "schema": 1
+}

@@ -1,0 +1,410 @@
+{
+  "channel": "pdf",
+  "fingerprint": "f1_bd0db3b5c9919c2e78e8bc4d",
+  "harvest": {
+    "counts": {
+      "conflict": 0,
+      "new": 43,
+      "same": 0
+    },
+    "empty_fields": 19,
+    "form": {
+      "channel": "pdf",
+      "fingerprint": "f1_bd0db3b5c9919c2e78e8bc4d",
+      "source": "corpus/out/halifax-community-grants-filled.pdf",
+      "title": "CC_FAM_CommunityGrantsProgram_TitlePage"
+    },
+    "learned": [
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.1._registered_name_of_the_applicant_organization",
+        "field_key": "Applicant organization name",
+        "label": "1. Registered name of the applicant organization:",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "address.street",
+        "field_key": "Mailing address",
+        "label": "2. Organization’s mailing address:",
+        "status": "new",
+        "value": "412 Victoria Street"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.3._project_location",
+        "field_key": "Project location",
+        "label": "3. Project location:",
+        "status": "new",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.4._name",
+        "field_key": "Point of contact - name",
+        "label": "4. Name",
+        "status": "new",
+        "value": "Avery Lindqvist"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "person.phone",
+        "field_key": "Phone number",
+        "label": "4. a) Phone number.",
+        "status": "new",
+        "value": "250-352-4417"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "person.email",
+        "field_key": "Email address",
+        "label": "4. b) email address",
+        "status": "new",
+        "value": "avery@kootenayriversidearts.ca"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.joint_stock_registry",
+        "field_key": "Joint Stock Registry #",
+        "label": "Joint Stock Registry #",
+        "status": "new",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.co-operative",
+        "field_key": "Co-operative #",
+        "label": "Co-operative #",
+        "status": "new",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.incorporated_nfp",
+        "field_key": "Incorporated NFP #",
+        "label": "Incorporated NFP #",
+        "status": "new",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.charity",
+        "field_key": "Charity #",
+        "label": "Charity #",
+        "status": "new",
+        "value": "884215073RR0001"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.ns_incorporated_nfp",
+        "field_key": "NS Incorporated NFP #",
+        "label": "NS Incorporated NFP #",
+        "status": "new",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.funding_category",
+        "field_key": "Funding category",
+        "label": "Funding category",
+        "status": "new",
+        "value": "Community histories"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.7._describe_the_project_your_organization_wants_to_do_and_the_people_the_project_aims_to_serve._attach_additional_info_documents_max._three_pages",
+        "field_key": "Describe the project",
+        "label": "7. Describe the project your organization wants to do and the people the project aims to serve. Attach additional info/documents (max. three pages):",
+        "status": "new",
+        "value": "Riverside Winter Concert Series"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.8._amount_requested_from_the_community_grants_program",
+        "field_key": "Amount requested",
+        "label": "8. Amount requested from the Community Grants Program $:",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.confirmed",
+        "field_key": "confirmed",
+        "label": "confirmed",
+        "status": "new",
+        "value": "Yes"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.source_of_funding_row_1",
+        "field_key": "Source of funding #1",
+        "label": "Source of funding_Row_1",
+        "status": "new",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount ($) #1",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.source_of_funding_row_2",
+        "field_key": "Source of funding #2",
+        "label": "Source of funding_Row_2",
+        "status": "new",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_2",
+        "field_key": "Amount ($) #2",
+        "label": "Amount ($)_Row_2",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.source_of_funding_row_3",
+        "field_key": "Source of funding #3",
+        "label": "Source of funding_Row_3",
+        "status": "new",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_3",
+        "field_key": "Amount ($) #3",
+        "label": "Amount ($)_Row_3",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.source_of_funding_row_4",
+        "field_key": "Source of funding #4",
+        "label": "Source of funding_Row_4",
+        "status": "new",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_4",
+        "field_key": "Amount ($) #4",
+        "label": "Amount ($)_Row_4",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.source_of_funding_row_5",
+        "field_key": "Source of funding #5",
+        "label": "Source of funding_Row_5",
+        "status": "new",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_5",
+        "field_key": "Amount ($) #5",
+        "label": "Amount ($)_Row_5",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.source_of_funding_row_6",
+        "field_key": "Source of funding #6",
+        "label": "Source of funding_Row_6",
+        "status": "new",
+        "value": "S0071882"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_6",
+        "field_key": "Amount ($) #6",
+        "label": "Amount ($)_Row_6",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount_total",
+        "field_key": "Amount ($) total",
+        "label": "Amount ($) total",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.item_description_row_1",
+        "field_key": "Item descriptionRow1",
+        "label": "Item description_Row_1",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_1",
+        "field_key": "Amount Row1_2",
+        "label": "Amount ($)_Row_1",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.item_description_row_2",
+        "field_key": "Item descriptionRow2",
+        "label": "Item description_Row_2",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_2",
+        "field_key": "Amount Row2_2",
+        "label": "Amount ($)_Row_2",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.item_description_row_3",
+        "field_key": "Item descriptionRow3",
+        "label": "Item description_Row_3",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_3",
+        "field_key": "Amount Row3_2",
+        "label": "Amount ($)_Row_3",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.item_description_row_4",
+        "field_key": "Item descriptionRow4",
+        "label": "Item description_Row_4",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_4",
+        "field_key": "Amount Row4_2",
+        "label": "Amount ($)_Row_4",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.item_description_row_5",
+        "field_key": "Item descriptionRow5",
+        "label": "Item description_Row_5",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.amount__row_5",
+        "field_key": "Amount Row5_2",
+        "label": "Amount ($)_Row_5",
+        "status": "new",
+        "value": "1500"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.undefined",
+        "field_key": "fill_11",
+        "label": "undefined",
+        "status": "new",
+        "value": "KRAS"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.printed_name",
+        "field_key": "Printed name",
+        "label": "Printed name",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.printed_name_2",
+        "field_key": "Printed name 2",
+        "label": "Printed name 2",
+        "status": "new",
+        "value": "Kootenay Riverside Arts Society"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.signing_date_af_date",
+        "field_key": "Signing date_af_date",
+        "label": "Signing date_af_date",
+        "status": "new",
+        "value": "2026-09-26"
+      },
+      {
+        "accepted": true,
+        "existing_value": null,
+        "fact_key": "form.signing_date_2_af_date",
+        "field_key": "Signing date 2_af_date",
+        "label": "Signing date 2_af_date",
+        "status": "new",
+        "value": "2026-09-26"
+      }
+    ],
+    "rejected": [],
+    "reviewed": true
+  },
+  "source": "corpus/out/halifax-community-grants-filled.pdf"
+}

@@ -1,0 +1,346 @@
+{
+  "channel": "pdf",
+  "created": 1790573940.707765,
+  "field_keys": [
+    "Contact persons first name",
+    "Contact persons last name",
+    "Law firm or business requesting the search if applicable",
+    "Email address",
+    "Telephone number",
+    "Street address",
+    "Apartment suite unit floor etc",
+    "City",
+    "ProvinceTerritoryState",
+    "Country",
+    "Postal Code",
+    "Legal Name",
+    "Operating Name for reference only",
+    "Search1",
+    "Street address_2",
+    "Apartment suite unit floor etc_2",
+    "City_2",
+    "ProvinceTerritoryState_2",
+    "Country_2",
+    "Postal Code_2",
+    "Legal Name_2",
+    "Operating Name for reference only_2",
+    "Search2",
+    "Street address_3",
+    "Apartment suite unit floor etc_3",
+    "City_3",
+    "ProvinceTerritoryState_3",
+    "Country_3",
+    "Postal Code_3",
+    "Legal Name_3",
+    "Operating Name for reference only_3",
+    "Search3",
+    "Street address_4",
+    "Apartment suite unit floor etc_4",
+    "City_4",
+    "ProvinceTerritoryState_4",
+    "Country_4",
+    "Postal Code_4",
+    "Legal Name_4",
+    "Operating Name for reference only_4",
+    "Search4",
+    "Street address_5",
+    "Apartment suite unit floor etc_5",
+    "City_5",
+    "ProvinceTerritoryState_5",
+    "Country_5",
+    "Postal Code_5"
+  ],
+  "fills": 0,
+  "fingerprint": "f1_bac1cf78571bcb9f1a795463",
+  "geometry": [],
+  "mappings": {
+    "Apartment suite unit floor etc": {
+      "fact_key": "form.apartment_suite_unit_floor_etc",
+      "hits": 1,
+      "label": "Apartment, suite, unit, floor etc.",
+      "updated": 1790573940.722731
+    },
+    "Apartment suite unit floor etc_2": {
+      "fact_key": "form.apartment_suite_unit_floor_etc",
+      "hits": 1,
+      "label": "Apartment, suite, unit, floor etc.",
+      "updated": 1790573940.746378
+    },
+    "Apartment suite unit floor etc_3": {
+      "fact_key": "form.apartment_suite_unit_floor_etc",
+      "hits": 1,
+      "label": "Apartment, suite, unit, floor etc.",
+      "updated": 1790573940.770519
+    },
+    "Apartment suite unit floor etc_4": {
+      "fact_key": "form.apartment_suite_unit_floor_etc",
+      "hits": 1,
+      "label": "Apartment, suite, unit, floor etc.",
+      "updated": 1790573940.7948391
+    },
+    "Apartment suite unit floor etc_5": {
+      "fact_key": "form.apartment_suite_unit_floor_etc",
+      "hits": 1,
+      "label": "Apartment, suite, unit, floor etc.",
+      "updated": 1790573940.820618
+    },
+    "City": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "City",
+      "updated": 1790573940.7253618
+    },
+    "City_2": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "City",
+      "updated": 1790573940.749165
+    },
+    "City_3": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "City",
+      "updated": 1790573940.7731671
+    },
+    "City_4": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "City",
+      "updated": 1790573940.797648
+    },
+    "City_5": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "City",
+      "updated": 1790573940.823348
+    },
+    "Contact persons first name": {
+      "fact_key": "form.contact_person_s_first_name",
+      "hits": 1,
+      "label": "Contact person’s first name:",
+      "updated": 1790573940.707765
+    },
+    "Contact persons last name": {
+      "fact_key": "form.contact_person_s_last_name",
+      "hits": 1,
+      "label": "Contact person’s last name:",
+      "updated": 1790573940.71038
+    },
+    "Country": {
+      "fact_key": "address.country",
+      "hits": 1,
+      "label": "Country",
+      "updated": 1790573940.7307022
+    },
+    "Country_2": {
+      "fact_key": "address.country",
+      "hits": 1,
+      "label": "Country",
+      "updated": 1790573940.754463
+    },
+    "Country_3": {
+      "fact_key": "address.country",
+      "hits": 1,
+      "label": "Country",
+      "updated": 1790573940.778934
+    },
+    "Country_4": {
+      "fact_key": "address.country",
+      "hits": 1,
+      "label": "Country",
+      "updated": 1790573940.803083
+    },
+    "Country_5": {
+      "fact_key": "address.country",
+      "hits": 1,
+      "label": "Country",
+      "updated": 1790573940.829621
+    },
+    "Email address": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "Email address:",
+      "updated": 1790573940.715601
+    },
+    "Law firm or business requesting the search if applicable": {
+      "fact_key": "form.law_firm_or_business_requesting_the_search_if_applicable",
+      "hits": 1,
+      "label": "Law firm or business requesting the search (if applicable):",
+      "updated": 1790573940.713033
+    },
+    "Legal Name": {
+      "fact_key": "org.legal_name",
+      "hits": 1,
+      "label": "Legal Name",
+      "updated": 1790573940.735735
+    },
+    "Legal Name_2": {
+      "fact_key": "org.legal_name",
+      "hits": 1,
+      "label": "Legal Name",
+      "updated": 1790573940.759882
+    },
+    "Legal Name_3": {
+      "fact_key": "org.legal_name",
+      "hits": 1,
+      "label": "Legal Name",
+      "updated": 1790573940.7840362
+    },
+    "Legal Name_4": {
+      "fact_key": "org.legal_name",
+      "hits": 1,
+      "label": "Legal Name",
+      "updated": 1790573940.809197
+    },
+    "Operating Name for reference only": {
+      "fact_key": "form.operating_name_for_reference_only",
+      "hits": 1,
+      "label": "Operating Name (for reference only)",
+      "updated": 1790573940.7385778
+    },
+    "Operating Name for reference only_2": {
+      "fact_key": "form.operating_name_for_reference_only",
+      "hits": 1,
+      "label": "Operating Name (for reference only)",
+      "updated": 1790573940.7625878
+    },
+    "Operating Name for reference only_3": {
+      "fact_key": "form.operating_name_for_reference_only",
+      "hits": 1,
+      "label": "Operating Name (for reference only)",
+      "updated": 1790573940.7865632
+    },
+    "Operating Name for reference only_4": {
+      "fact_key": "form.operating_name_for_reference_only",
+      "hits": 1,
+      "label": "Operating Name (for reference only)",
+      "updated": 1790573940.812068
+    },
+    "Postal Code": {
+      "fact_key": "address.postal_code",
+      "hits": 1,
+      "label": "Postal Code",
+      "updated": 1790573940.733359
+    },
+    "Postal Code_2": {
+      "fact_key": "address.postal_code",
+      "hits": 1,
+      "label": "Postal Code",
+      "updated": 1790573940.756984
+    },
+    "Postal Code_3": {
+      "fact_key": "address.postal_code",
+      "hits": 1,
+      "label": "Postal Code",
+      "updated": 1790573940.781502
+    },
+    "Postal Code_4": {
+      "fact_key": "address.postal_code",
+      "hits": 1,
+      "label": "Postal Code",
+      "updated": 1790573940.806057
+    },
+    "Postal Code_5": {
+      "fact_key": "address.postal_code",
+      "hits": 1,
+      "label": "Postal Code",
+      "updated": 1790573940.8327308
+    },
+    "ProvinceTerritoryState": {
+      "fact_key": "address.province",
+      "hits": 1,
+      "label": "Province/Territory/State",
+      "updated": 1790573940.728122
+    },
+    "ProvinceTerritoryState_2": {
+      "fact_key": "address.province",
+      "hits": 1,
+      "label": "Province/Territory/State",
+      "updated": 1790573940.751837
+    },
+    "ProvinceTerritoryState_3": {
+      "fact_key": "address.province",
+      "hits": 1,
+      "label": "Province/Territory/State",
+      "updated": 1790573940.7761931
+    },
+    "ProvinceTerritoryState_4": {
+      "fact_key": "address.province",
+      "hits": 1,
+      "label": "Province/Territory/State",
+      "updated": 1790573940.800446
+    },
+    "ProvinceTerritoryState_5": {
+      "fact_key": "address.province",
+      "hits": 1,
+      "label": "Province/Territory/State",
+      "updated": 1790573940.826442
+    },
+    "Search1": {
+      "fact_key": "form.search1",
+      "hits": 1,
+      "label": "Search1",
+      "updated": 1790573940.741226
+    },
+    "Search2": {
+      "fact_key": "form.search2",
+      "hits": 1,
+      "label": "Search2",
+      "updated": 1790573940.765431
+    },
+    "Search3": {
+      "fact_key": "form.search3",
+      "hits": 1,
+      "label": "Search3",
+      "updated": 1790573940.789242
+    },
+    "Search4": {
+      "fact_key": "form.search4",
+      "hits": 1,
+      "label": "Search4",
+      "updated": 1790573940.814941
+    },
+    "Street address": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "Street address",
+      "updated": 1790573940.720354
+    },
+    "Street address_2": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "Street address",
+      "updated": 1790573940.743907
+    },
+    "Street address_3": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "Street address",
+      "updated": 1790573940.7679539
+    },
+    "Street address_4": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "Street address",
+      "updated": 1790573940.792159
+    },
+    "Street address_5": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "Street address",
+      "updated": 1790573940.817732
+    },
+    "Telephone number": {
+      "fact_key": "person.phone",
+      "hits": 1,
+      "label": "Telephone number:",
+      "updated": 1790573940.7179751
+    }
+  },
+  "name": "Due Diligence Search Request",
+  "schema": 1,
+  "sources": [
+    "corpus/out/bc-es-due-diligence-filled.pdf"
+  ],
+  "updated": 1790573940.8335638
+}

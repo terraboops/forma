@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Grant application with site chrome</title></head>
+<body>
+  <!-- site chrome: the same search box in the header, the sidebar and the
+       footer. Three separate <form> elements, one shared action. -->
+  <header><form action="/site/search" method="get">
+    <input type="text" name="q" aria-label="Search"></form></header>
+  <aside><form action="/site/search" method="get">
+    <input type="text" name="q" aria-label="Search"></form></aside>
+
+  <!-- the form the page is actually for -->
+  <form action="/grants/apply" method="post">
+    <label for="org">Organization name</label>
+    <input id="org" name="org" type="text">
+    <label for="contact">Contact person</label>
+    <input id="contact" name="contact" type="text">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email">
+  </form>
+
+  <footer><form action="/site/search" method="get">
+    <input type="text" name="q" aria-label="Search"></form></footer>
+</body>
+</html>

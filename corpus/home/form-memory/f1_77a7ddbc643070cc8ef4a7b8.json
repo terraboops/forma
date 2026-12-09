@@ -1,0 +1,200 @@
+{
+  "channel": "web",
+  "created": 1790785408.965027,
+  "field_keys": [
+    "field178644319-first",
+    "field178644319-last",
+    "field178644320",
+    "field178644321",
+    "field178644322-address",
+    "field178644322-address2",
+    "field178644322-city",
+    "field178644322-state",
+    "field178644322-zip",
+    "field178645277",
+    "field178645413",
+    "field178644323-address",
+    "field178644323-address2",
+    "field178644323-city",
+    "field178644323-state",
+    "field178644323-zip",
+    "field178644324",
+    "field178644325",
+    "field178644326",
+    "file-upload-field178644327",
+    "field178644328",
+    "field178644329",
+    "field178644330[]",
+    "Month",
+    "Day",
+    "Year",
+    "field178644332-muiPickersPrimary-native",
+    "Hours",
+    "Minutes",
+    "Meridiem",
+    "field178644332-time-native",
+    "field178644333",
+    "field178644370"
+  ],
+  "fills": 1,
+  "fingerprint": "f1_77a7ddbc643070cc8ef4a7b8",
+  "geometry": [],
+  "mappings": {
+    "field178644319-first": {
+      "fact_key": "person.first_name",
+      "hits": 1,
+      "label": "First Name",
+      "updated": 1790785408.9683042
+    },
+    "field178644319-last": {
+      "fact_key": "person.last_name",
+      "hits": 1,
+      "label": "Last Name",
+      "updated": 1790785408.9710011
+    },
+    "field178644320": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "Email Address*",
+      "updated": 1790785408.9737759
+    },
+    "field178644321": {
+      "fact_key": "person.phone",
+      "hits": 1,
+      "label": "Phone Number",
+      "updated": 1790785408.976393
+    },
+    "field178644322-address": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "Address Line 1",
+      "updated": 1790785408.979043
+    },
+    "field178644322-address2": {
+      "fact_key": "form.address_line_2",
+      "hits": 1,
+      "label": "Address Line 2",
+      "updated": 1790785408.9818702
+    },
+    "field178644322-city": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "City",
+      "updated": 1790785408.984586
+    },
+    "field178644322-state": {
+      "fact_key": "address.province",
+      "hits": 1,
+      "label": "State",
+      "updated": 1790785408.987436
+    },
+    "field178644322-zip": {
+      "fact_key": "address.postal_code",
+      "hits": 1,
+      "label": "ZIP Code",
+      "updated": 1790785408.990027
+    },
+    "field178644323-address": {
+      "fact_key": "address.street",
+      "hits": 1,
+      "label": "Address Line 1",
+      "updated": 1790785408.995679
+    },
+    "field178644323-address2": {
+      "fact_key": "form.address_line_2",
+      "hits": 1,
+      "label": "Address Line 2",
+      "updated": 1790785408.998392
+    },
+    "field178644323-city": {
+      "fact_key": "address.city",
+      "hits": 1,
+      "label": "City",
+      "updated": 1790785409.0011368
+    },
+    "field178644323-state": {
+      "fact_key": "address.province",
+      "hits": 1,
+      "label": "State",
+      "updated": 1790785409.0039182
+    },
+    "field178644323-zip": {
+      "fact_key": "address.postal_code",
+      "hits": 1,
+      "label": "ZIP Code",
+      "updated": 1790785409.0067708
+    },
+    "field178644324": {
+      "fact_key": "form.inquiry_type_general_inquiryproduct_supporttechnical_issuebilling_questionother",
+      "hits": 1,
+      "label": "Inquiry Type*General InquiryProduct SupportTechnical IssueBilling QuestionOther",
+      "updated": 1790785409.009592
+    },
+    "field178644325": {
+      "fact_key": "form.subject",
+      "hits": 1,
+      "label": "Subject*",
+      "updated": 1790785409.012327
+    },
+    "field178644326": {
+      "fact_key": "form.message",
+      "hits": 1,
+      "label": "Message*",
+      "updated": 1790785409.015025
+    },
+    "field178644328": {
+      "fact_key": "form.how_did_you_hear_about_us_social_mediasearch_enginereferraladvertisementother",
+      "hits": 1,
+      "label": "How did you hear about us?Social MediaSearch EngineReferralAdvertisementOther",
+      "updated": 1790785409.018062
+    },
+    "field178644329": {
+      "fact_key": "person.email",
+      "hits": 1,
+      "label": "Email",
+      "updated": 1790785409.021131
+    },
+    "field178644330[]": {
+      "fact_key": "form.yes_i_would_like_to_subscribe",
+      "hits": 1,
+      "label": "Yes, I would like to subscribe",
+      "updated": 1790785409.024021
+    },
+    "field178644332-muiPickersPrimary-native": {
+      "fact_key": "form.date_field_for_date_of_inquiry",
+      "hits": 1,
+      "label": "Date field for Date of Inquiry",
+      "updated": 1790785409.0269089
+    },
+    "field178644332-time-native": {
+      "fact_key": "form.time_field_for_date_of_inquiry",
+      "hits": 1,
+      "label": "Time field for Date of Inquiry",
+      "updated": 1790785409.029967
+    },
+    "field178644333": {
+      "fact_key": "form.company_name",
+      "hits": 1,
+      "label": "Company Name",
+      "updated": 1790785409.032864
+    },
+    "field178644370": {
+      "fact_key": "form.i_consent",
+      "hits": 1,
+      "label": "I Consent",
+      "updated": 1790785409.0358431
+    },
+    "field178645277": {
+      "fact_key": "form.yes",
+      "hits": 1,
+      "label": "Yes",
+      "updated": 1790785408.992773
+    }
+  },
+  "name": "Contact Us - Intellistack",
+  "schema": 1,
+  "sources": [
+    "https://demo.formstack.com/forms/contact_us"
+  ],
+  "updated": 1790785409.0358431
+}
